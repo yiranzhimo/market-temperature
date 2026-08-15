@@ -3,7 +3,7 @@
   "name": "iShares Russell 2000 ETF",
   "name_cn": "罗素2000",
   "category": "Market",
-  "updated_at": "2026-08-15T08:45:22.055900+00:00",
+  "updated_at": "2026-08-15T10:36:18.382285+00:00",
   "is_stale": false,
   "fallback_reason": null,
   "data_source": "Yahoo Finance via yfinance",
@@ -3014,15 +3014,15 @@
     "day_low": 302.74,
     "day_high": 305.18,
     "volume": 13150100.0,
-    "net_assets": null,
-    "nav": null,
+    "net_assets": 80105422848.0,
+    "nav": 303.3986,
     "ytd_daily_total_return_pct": 23.94,
     "beta_5y_monthly": null,
     "expense_ratio_net_pct": null,
-    "yield_pct": null
+    "yield_pct": 0.91
   },
   "profile": {
-    "description": null,
+    "description": "The underlying index is a float-adjusted capitalization-weighted index of equity securities issued by the approximately 1,933 smallest issuers in the Russell 3000 Index. The fund may use derivatives to gain or reduce exposure to the components of the underlying index or exposure to one or more market risk factors associated with such components.",
     "sector": null,
     "industry": null,
     "country": null,

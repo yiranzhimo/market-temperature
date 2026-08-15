@@ -3,7 +3,7 @@
   "name": "ICE BofAML MOVE Index",
   "name_cn": "债券波动率",
   "category": "Macro",
-  "updated_at": "2026-08-15T08:45:23.544723+00:00",
+  "updated_at": "2026-08-15T10:36:19.828819+00:00",
   "is_stale": true,
   "fallback_reason": "最新上游观测比仪表盘最新行情滞后 28 天。",
   "data_source": "Yahoo Finance via yfinance",

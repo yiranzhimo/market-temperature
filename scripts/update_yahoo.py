@@ -205,7 +205,7 @@ def cached_detail_history(display_ticker: str) -> pd.DataFrame:
     return frame[["Open", "High", "Low", "Close", "Volume"]]
 
 
-def fetch_sp500_constituents() -> List[str]:
+def fetch_sp500_constituents() -> Dict[str, Dict[str, str]]:
     try:
         response = requests.get(
             WIKIPEDIA_SP500,
@@ -214,7 +214,14 @@ def fetch_sp500_constituents() -> List[str]:
         )
         response.raise_for_status()
         table = pd.read_html(StringIO(response.text), match="Symbol")[0]
-        symbols = [str(symbol).strip().replace(".", "-") for symbol in table["Symbol"]]
+        members = {
+            str(row["Symbol"]).strip().replace(".", "-"): {
+                "sector": str(row["GICS Sector"]).strip(),
+                "sub_industry": str(row["GICS Sub-Industry"]).strip(),
+            }
+            for _, row in table.iterrows()
+        }
+        symbols = list(members)
         if len(symbols) < 480:
             raise RuntimeError(f"unexpected S&P 500 membership count: {len(symbols)}")
         write_json(
@@ -223,18 +230,31 @@ def fetch_sp500_constituents() -> List[str]:
                 "source": WIKIPEDIA_SP500,
                 "updated_at": utc_now().isoformat(),
                 "symbols": symbols,
+                "members": [
+                    {"symbol": symbol, **classification}
+                    for symbol, classification in members.items()
+                ],
             },
         )
-        return symbols
+        return members
     except Exception as exc:
         if CONSTITUENTS_PATH.exists():
             print(f"Membership refresh failed; using cached list: {exc}", file=sys.stderr)
-            return read_json(CONSTITUENTS_PATH)["symbols"]
+            cached = read_json(CONSTITUENTS_PATH)
+            if cached.get("members"):
+                return {
+                    item["symbol"]: {
+                        "sector": item.get("sector", "Unknown"),
+                        "sub_industry": item.get("sub_industry", "Unknown"),
+                    }
+                    for item in cached["members"]
+                }
+            return {symbol: {"sector": "Unknown", "sub_industry": "Unknown"} for symbol in cached["symbols"]}
         raise
 
 
-def download_breadth_closes(symbols: List[str]) -> pd.DataFrame:
-    closes: List[pd.Series] = []
+def download_constituent_histories(symbols: List[str]) -> Dict[str, pd.DataFrame]:
+    histories: Dict[str, pd.DataFrame] = {}
     failures: List[str] = []
     chunk_size = 100
     for start in range(0, len(symbols), chunk_size):
@@ -256,12 +276,93 @@ def download_breadth_closes(symbols: List[str]) -> pd.DataFrame:
             if frame.empty:
                 failures.append(symbol)
                 continue
-            series = frame["Close"].rename(symbol)
-            closes.append(series)
-    if len(closes) < 400:
-        raise RuntimeError(f"Yahoo breadth coverage too low: {len(closes)}/{len(symbols)}")
-    print(f"Yahoo breadth coverage: {len(closes)}/{len(symbols)} ({len(failures)} unavailable)")
-    return pd.concat(closes, axis=1).sort_index()
+            histories[symbol] = frame
+    if len(histories) < 400:
+        raise RuntimeError(f"Yahoo constituent coverage too low: {len(histories)}/{len(symbols)}")
+    print(f"Yahoo constituent coverage: {len(histories)}/{len(symbols)} ({len(failures)} unavailable)")
+    return histories
+
+
+def constituent_closes(histories: Dict[str, pd.DataFrame]) -> pd.DataFrame:
+    return pd.concat(
+        [frame["Close"].rename(symbol) for symbol, frame in histories.items()],
+        axis=1,
+    ).sort_index()
+
+
+def sector_pressure_snapshot(
+    histories: Dict[str, pd.DataFrame],
+    membership: Dict[str, Dict[str, str]],
+) -> Dict[str, Any]:
+    grouped: Dict[str, List[Tuple[str, pd.Series, pd.Series, float]]] = {}
+    latest_dates: List[pd.Timestamp] = []
+    for symbol, history in histories.items():
+        if history.empty or len(history) < 22:
+            continue
+        required = history[["High", "Low", "Close", "Volume"]].dropna()
+        if len(required) < 22:
+            continue
+        price_range = required["High"] - required["Low"]
+        close_location = ((2 * required["Close"] - required["High"] - required["Low"]) / price_range.replace(0, np.nan)).fillna(0).clip(-1, 1)
+        turnover = (required["Close"] * required["Volume"]).rename(symbol)
+        pressure = (close_location * turnover).rename(symbol)
+        daily_return = required["Close"].pct_change().iloc[-1] * 100
+        sector = membership.get(symbol, {}).get("sector") or "Unknown"
+        grouped.setdefault(sector, []).append((symbol, pressure, turnover, float(daily_return)))
+        latest_dates.append(pd.Timestamp(required.index[-1]))
+
+    rows: List[Dict[str, Any]] = []
+    for sector, items in grouped.items():
+        if sector == "Unknown" or len(items) < 2:
+            continue
+        pressures = pd.concat([item[1] for item in items], axis=1).sum(axis=1, min_count=1).dropna()
+        turnovers = pd.concat([item[2] for item in items], axis=1).sum(axis=1, min_count=1).dropna()
+        common = pressures.index.intersection(turnovers.index)
+        pressures, turnovers = pressures.loc[common], turnovers.loc[common]
+        if len(common) < 20:
+            continue
+
+        def ratio(window: int) -> Optional[float]:
+            denominator = float(turnovers.tail(window).sum())
+            return float(pressures.tail(window).sum()) / denominator * 100 if denominator else None
+
+        returns = [item[3] for item in items if math.isfinite(item[3])]
+        today_turnover = float(turnovers.iloc[-1])
+        baseline = float(turnovers.iloc[-21:-1].mean()) if len(turnovers) > 20 else None
+        contributors = sorted(
+            (
+                {"symbol": symbol, "pressure": rounded(pressure.iloc[-1], 0)}
+                for symbol, pressure, _, _ in items
+                if not pressure.empty
+            ),
+            key=lambda item: float(item["pressure"] or 0),
+        )
+        rows.append(
+            {
+                "sector": sector,
+                "constituents": len(items),
+                "advancers": sum(value > 0 for value in returns),
+                "decliners": sum(value < 0 for value in returns),
+                "median_return_1d": rounded(np.median(returns) if returns else None),
+                "turnover_1d": rounded(today_turnover, 0),
+                "activity_vs_20d": rounded(today_turnover / baseline if baseline else None),
+                "pressure_amount_1d": rounded(pressures.iloc[-1], 0),
+                "pressure_ratio_1d": rounded(ratio(1)),
+                "pressure_ratio_5d": rounded(ratio(5)),
+                "pressure_ratio_20d": rounded(ratio(20)),
+                "top_positive": list(reversed(contributors[-3:])),
+                "top_negative": contributors[:3],
+            }
+        )
+    rows.sort(key=lambda item: float(item.get("pressure_ratio_1d") or 0), reverse=True)
+    return {
+        "universe": "S&P 500 constituents",
+        "classification": "GICS sectors",
+        "currency": "USD",
+        "as_of": max(latest_dates).date().isoformat() if latest_dates else None,
+        "method": "Close-location value × price × volume; a transparent trading-pressure estimate, not actual net capital flow.",
+        "sectors": rows,
+    }
 
 
 def breadth_snapshot(closes: pd.DataFrame) -> Dict[str, Any]:
@@ -539,17 +640,23 @@ def main() -> None:
         histories["FRED:DGS2"] = cached_us2y
         fred_was_cached = True
 
-    members = fetch_sp500_constituents()
+    membership = fetch_sp500_constituents()
+    members = list(membership)
     breadth_was_cached = False
+    stock_flow_was_cached = False
     try:
-        breadth = breadth_snapshot(download_breadth_closes(members))
+        constituent_histories = download_constituent_histories(members)
+        breadth = breadth_snapshot(constituent_closes(constituent_histories))
+        stock_flow = sector_pressure_snapshot(constituent_histories, membership)
     except Exception as exc:
-        print(f"Breadth refresh failed; carrying previous breadth: {exc}", file=sys.stderr)
+        print(f"Constituent analytics refresh failed; carrying previous snapshot: {exc}", file=sys.stderr)
         breadth = previous["broad_market"]
+        stock_flow = previous.get("stock_flow")
         breadth_was_cached = True
+        stock_flow_was_cached = True
 
     snapshots: List[Dict[str, Any]] = []
-    failures: List[str] = ["S&P 500 breadth"] if breadth_was_cached else []
+    failures: List[str] = ["S&P 500 breadth/sector pressure"] if breadth_was_cached or stock_flow_was_cached else []
     previous_by_ticker = {item["ticker"]: item for item in previous["tickers"]}
     for meta in universe:
         display = meta["ticker"]
@@ -677,6 +784,7 @@ def main() -> None:
             ],
         },
         "broad_market": breadth,
+        "stock_flow": stock_flow,
         "tickers": snapshots,
     }
     write_json(MARKET_PATH, output)

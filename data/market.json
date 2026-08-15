@@ -6,9 +6,9 @@
     "us_2y_yield": "Federal Reserve FRED DGS2",
     "sp500_membership": "Wikipedia; constituent prices from Yahoo Finance"
   },
-  "fetched_at": "2026-08-15T08:45:23.567240+00:00",
-  "updated_at": "2026-08-15T08:45:23.567240+00:00",
-  "prices_refreshed_at": "2026-08-15T08:45:23.567240+00:00",
+  "fetched_at": "2026-08-15T10:36:19.850933+00:00",
+  "updated_at": "2026-08-15T10:36:19.850933+00:00",
+  "prices_refreshed_at": "2026-08-15T10:36:19.850933+00:00",
   "market_state": "closed",
   "data_quality": {
     "source_status": "degraded",
@@ -74,6 +74,466 @@
         "value": 74.45,
         "change": -0.4,
         "sample_size": 501
+      }
+    ]
+  },
+  "stock_flow": {
+    "universe": "S&P 500 constituents",
+    "classification": "GICS sectors",
+    "currency": "USD",
+    "as_of": "2026-08-14",
+    "method": "Close-location value × price × volume; a transparent trading-pressure estimate, not actual net capital flow.",
+    "sectors": [
+      {
+        "sector": "Utilities",
+        "constituents": 31,
+        "advancers": 27,
+        "decliners": 3,
+        "median_return_1d": 0.57,
+        "turnover_1d": 6902886234.0,
+        "activity_vs_20d": 0.66,
+        "pressure_amount_1d": 1914065915.0,
+        "pressure_ratio_1d": 27.73,
+        "pressure_ratio_5d": 11.34,
+        "pressure_ratio_20d": -9.08,
+        "top_positive": [
+          {
+            "symbol": "PCG",
+            "pressure": 376248111.0
+          },
+          {
+            "symbol": "WEC",
+            "pressure": 183315698.0
+          },
+          {
+            "symbol": "NRG",
+            "pressure": 181033845.0
+          }
+        ],
+        "top_negative": [
+          {
+            "symbol": "CEG",
+            "pressure": -240654768.0
+          },
+          {
+            "symbol": "SRE",
+            "pressure": -197109791.0
+          },
+          {
+            "symbol": "SO",
+            "pressure": -150779394.0
+          }
+        ]
+      },
+      {
+        "sector": "Energy",
+        "constituents": 21,
+        "advancers": 19,
+        "decliners": 2,
+        "median_return_1d": 1.48,
+        "turnover_1d": 10476680255.0,
+        "activity_vs_20d": 0.84,
+        "pressure_amount_1d": 1994087731.0,
+        "pressure_ratio_1d": 19.03,
+        "pressure_ratio_5d": 45.74,
+        "pressure_ratio_20d": 10.44,
+        "top_positive": [
+          {
+            "symbol": "WMB",
+            "pressure": 436365528.0
+          },
+          {
+            "symbol": "SLB",
+            "pressure": 403187378.0
+          },
+          {
+            "symbol": "DVN",
+            "pressure": 349507606.0
+          }
+        ],
+        "top_negative": [
+          {
+            "symbol": "XOM",
+            "pressure": -252546339.0
+          },
+          {
+            "symbol": "VLO",
+            "pressure": -189045653.0
+          },
+          {
+            "symbol": "MPC",
+            "pressure": -177582908.0
+          }
+        ]
+      },
+      {
+        "sector": "Materials",
+        "constituents": 25,
+        "advancers": 12,
+        "decliners": 13,
+        "median_return_1d": -0.05,
+        "turnover_1d": 6144056522.0,
+        "activity_vs_20d": 0.68,
+        "pressure_amount_1d": 1151957583.0,
+        "pressure_ratio_1d": 18.75,
+        "pressure_ratio_5d": -3.58,
+        "pressure_ratio_20d": 2.66,
+        "top_positive": [
+          {
+            "symbol": "LIN",
+            "pressure": 503566220.0
+          },
+          {
+            "symbol": "ALB",
+            "pressure": 187035829.0
+          },
+          {
+            "symbol": "VMC",
+            "pressure": 177419583.0
+          }
+        ],
+        "top_negative": [
+          {
+            "symbol": "NUE",
+            "pressure": -198220829.0
+          },
+          {
+            "symbol": "STLD",
+            "pressure": -190844583.0
+          },
+          {
+            "symbol": "MOS",
+            "pressure": -87773228.0
+          }
+        ]
+      },
+      {
+        "sector": "Health Care",
+        "constituents": 59,
+        "advancers": 21,
+        "decliners": 38,
+        "median_return_1d": -0.43,
+        "turnover_1d": 25063716834.0,
+        "activity_vs_20d": 0.7,
+        "pressure_amount_1d": 1731491434.0,
+        "pressure_ratio_1d": 6.91,
+        "pressure_ratio_5d": 18.88,
+        "pressure_ratio_20d": 7.78,
+        "top_positive": [
+          {
+            "symbol": "MRK",
+            "pressure": 838537444.0
+          },
+          {
+            "symbol": "UNH",
+            "pressure": 784540834.0
+          },
+          {
+            "symbol": "CVS",
+            "pressure": 709797879.0
+          }
+        ],
+        "top_negative": [
+          {
+            "symbol": "LLY",
+            "pressure": -952959798.0
+          },
+          {
+            "symbol": "ISRG",
+            "pressure": -699407551.0
+          },
+          {
+            "symbol": "BSX",
+            "pressure": -673670663.0
+          }
+        ]
+      },
+      {
+        "sector": "Industrials",
+        "constituents": 83,
+        "advancers": 38,
+        "decliners": 44,
+        "median_return_1d": -0.06,
+        "turnover_1d": 28878214325.0,
+        "activity_vs_20d": 0.66,
+        "pressure_amount_1d": 1047014332.0,
+        "pressure_ratio_1d": 3.63,
+        "pressure_ratio_5d": -9.38,
+        "pressure_ratio_20d": -2.98,
+        "top_positive": [
+          {
+            "symbol": "GE",
+            "pressure": 997998106.0
+          },
+          {
+            "symbol": "GEV",
+            "pressure": 857086627.0
+          },
+          {
+            "symbol": "VRT",
+            "pressure": 630546431.0
+          }
+        ],
+        "top_negative": [
+          {
+            "symbol": "CAT",
+            "pressure": -606542596.0
+          },
+          {
+            "symbol": "UNP",
+            "pressure": -571652309.0
+          },
+          {
+            "symbol": "UPS",
+            "pressure": -418473792.0
+          }
+        ]
+      },
+      {
+        "sector": "Consumer Staples",
+        "constituents": 34,
+        "advancers": 21,
+        "decliners": 12,
+        "median_return_1d": 0.29,
+        "turnover_1d": 11944383005.0,
+        "activity_vs_20d": 0.69,
+        "pressure_amount_1d": 210411325.0,
+        "pressure_ratio_1d": 1.76,
+        "pressure_ratio_5d": 24.64,
+        "pressure_ratio_20d": 9.08,
+        "top_positive": [
+          {
+            "symbol": "PG",
+            "pressure": 541548573.0
+          },
+          {
+            "symbol": "PM",
+            "pressure": 515034621.0
+          },
+          {
+            "symbol": "KO",
+            "pressure": 260844673.0
+          }
+        ],
+        "top_negative": [
+          {
+            "symbol": "WMT",
+            "pressure": -508123203.0
+          },
+          {
+            "symbol": "TGT",
+            "pressure": -444628822.0
+          },
+          {
+            "symbol": "CL",
+            "pressure": -209379256.0
+          }
+        ]
+      },
+      {
+        "sector": "Real Estate",
+        "constituents": 31,
+        "advancers": 13,
+        "decliners": 16,
+        "median_return_1d": -0.03,
+        "turnover_1d": 6119451068.0,
+        "activity_vs_20d": 0.73,
+        "pressure_amount_1d": 35113076.0,
+        "pressure_ratio_1d": 0.57,
+        "pressure_ratio_5d": 1.14,
+        "pressure_ratio_20d": -3.26,
+        "top_positive": [
+          {
+            "symbol": "EQIX",
+            "pressure": 397564893.0
+          },
+          {
+            "symbol": "VTR",
+            "pressure": 237002001.0
+          },
+          {
+            "symbol": "WELL",
+            "pressure": 207247321.0
+          }
+        ],
+        "top_negative": [
+          {
+            "symbol": "O",
+            "pressure": -189981706.0
+          },
+          {
+            "symbol": "VICI",
+            "pressure": -169463862.0
+          },
+          {
+            "symbol": "SPG",
+            "pressure": -130822657.0
+          }
+        ]
+      },
+      {
+        "sector": "Financials",
+        "constituents": 76,
+        "advancers": 40,
+        "decliners": 35,
+        "median_return_1d": 0.08,
+        "turnover_1d": 34145338341.0,
+        "activity_vs_20d": 0.78,
+        "pressure_amount_1d": -155123293.0,
+        "pressure_ratio_1d": -0.45,
+        "pressure_ratio_5d": 7.46,
+        "pressure_ratio_20d": 9.97,
+        "top_positive": [
+          {
+            "symbol": "BAC",
+            "pressure": 1180291696.0
+          },
+          {
+            "symbol": "MA",
+            "pressure": 784240847.0
+          },
+          {
+            "symbol": "WFC",
+            "pressure": 751654142.0
+          }
+        ],
+        "top_negative": [
+          {
+            "symbol": "BRK-B",
+            "pressure": -1804386694.0
+          },
+          {
+            "symbol": "HOOD",
+            "pressure": -1228639190.0
+          },
+          {
+            "symbol": "V",
+            "pressure": -920577558.0
+          }
+        ]
+      },
+      {
+        "sector": "Information Technology",
+        "constituents": 73,
+        "advancers": 30,
+        "decliners": 43,
+        "median_return_1d": -0.3,
+        "turnover_1d": 208891224183.0,
+        "activity_vs_20d": 0.85,
+        "pressure_amount_1d": -2435326032.0,
+        "pressure_ratio_1d": -1.17,
+        "pressure_ratio_5d": -5.38,
+        "pressure_ratio_20d": 0.37,
+        "top_positive": [
+          {
+            "symbol": "SNDK",
+            "pressure": 16743632135.0
+          },
+          {
+            "symbol": "AMD",
+            "pressure": 12873959662.0
+          },
+          {
+            "symbol": "MU",
+            "pressure": 3028484881.0
+          }
+        ],
+        "top_negative": [
+          {
+            "symbol": "NVDA",
+            "pressure": -9495224028.0
+          },
+          {
+            "symbol": "INTC",
+            "pressure": -7928109756.0
+          },
+          {
+            "symbol": "AVGO",
+            "pressure": -7238920370.0
+          }
+        ]
+      },
+      {
+        "sector": "Consumer Discretionary",
+        "constituents": 47,
+        "advancers": 20,
+        "decliners": 26,
+        "median_return_1d": -0.23,
+        "turnover_1d": 39621780980.0,
+        "activity_vs_20d": 0.83,
+        "pressure_amount_1d": -10376245345.0,
+        "pressure_ratio_1d": -26.19,
+        "pressure_ratio_5d": -9.4,
+        "pressure_ratio_20d": -5.27,
+        "top_positive": [
+          {
+            "symbol": "F",
+            "pressure": 516267390.0
+          },
+          {
+            "symbol": "HLT",
+            "pressure": 409239821.0
+          },
+          {
+            "symbol": "TPR",
+            "pressure": 370638820.0
+          }
+        ],
+        "top_negative": [
+          {
+            "symbol": "AMZN",
+            "pressure": -6171326557.0
+          },
+          {
+            "symbol": "TSLA",
+            "pressure": -1998608583.0
+          },
+          {
+            "symbol": "NKE",
+            "pressure": -898404369.0
+          }
+        ]
+      },
+      {
+        "sector": "Communication Services",
+        "constituents": 23,
+        "advancers": 14,
+        "decliners": 8,
+        "median_return_1d": 0.73,
+        "turnover_1d": 24639052577.0,
+        "activity_vs_20d": 0.56,
+        "pressure_amount_1d": -9684519126.0,
+        "pressure_ratio_1d": -39.31,
+        "pressure_ratio_5d": -11.85,
+        "pressure_ratio_20d": -3.74,
+        "top_positive": [
+          {
+            "symbol": "DIS",
+            "pressure": 666813112.0
+          },
+          {
+            "symbol": "FOXA",
+            "pressure": 414124394.0
+          },
+          {
+            "symbol": "T",
+            "pressure": 397840049.0
+          }
+        ],
+        "top_negative": [
+          {
+            "symbol": "META",
+            "pressure": -4691436225.0
+          },
+          {
+            "symbol": "GOOGL",
+            "pressure": -3251065425.0
+          },
+          {
+            "symbol": "GOOG",
+            "pressure": -1908717811.0
+          }
+        ]
       }
     ]
   },

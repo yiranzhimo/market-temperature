@@ -103,6 +103,88 @@ function renderBreadth(breadth) {
   }
 }
 
+const sectorLabels = {
+  "Communication Services": "通信服务",
+  "Consumer Discretionary": "可选消费",
+  "Consumer Staples": "日常消费",
+  Energy: "能源",
+  Financials: "金融",
+  "Health Care": "医疗保健",
+  Industrials: "工业",
+  "Information Technology": "信息技术",
+  Materials: "原材料",
+  "Real Estate": "房地产",
+  Utilities: "公用事业",
+};
+
+function compactMoney(value, currency = "USD") {
+  const parsed = Number(value);
+  if (!Number.isFinite(parsed)) return "—";
+  return new Intl.NumberFormat("zh-CN", {
+    style: "currency",
+    currency,
+    notation: "compact",
+    maximumFractionDigits: 1,
+  }).format(parsed);
+}
+
+function flowContributors(row) {
+  const positive = (row.top_positive ?? []).slice(0, 2).map((item) => item.symbol).join("、");
+  const negative = (row.top_negative ?? []).slice(0, 2).map((item) => item.symbol).join("、");
+  return `${positive || "—"} / ${negative || "—"}`;
+}
+
+function renderFlowBoard(root, snapshot) {
+  root.replaceChildren();
+  const rows = snapshot?.sectors ?? [];
+  if (!rows.length) {
+    const empty = document.createElement("p");
+    empty.className = "flow-empty";
+    empty.textContent = "当前快照尚无可用的股票成交压力数据。";
+    root.append(empty);
+    return;
+  }
+  const table = document.createElement("table");
+  table.className = "flow-table";
+  table.innerHTML = `<thead><tr><th>板块</th><th>1日压力</th><th>5日压力</th><th>20日压力</th><th>成交活跃度</th><th>中位涨跌</th><th>上涨 / 下跌</th><th>估算成交额</th><th>正向 / 负向贡献</th></tr></thead>`;
+  const body = document.createElement("tbody");
+  rows.forEach((row, index) => {
+    const signal = Number(row.pressure_ratio_1d);
+    const activity = Number(row.activity_vs_20d);
+    const tr = document.createElement("tr");
+    tr.innerHTML = `
+      <td><div class="flow-sector"><span class="flow-rank">${String(index + 1).padStart(2, "0")}</span><strong>${sectorLabels[row.sector] || row.sector}</strong><span class="flow-count">${number(row.constituents, 0)}只</span></div></td>
+      <td><span class="flow-signal ${trendClass(signal)}">${signed(signal)}</span></td>
+      <td class="${trendClass(row.pressure_ratio_5d)}">${signed(row.pressure_ratio_5d)}</td>
+      <td class="${trendClass(row.pressure_ratio_20d)}">${signed(row.pressure_ratio_20d)}</td>
+      <td>${Number.isFinite(activity) ? `${activity.toFixed(2)}×` : "—"}</td>
+      <td class="${trendClass(row.median_return_1d)}">${signed(row.median_return_1d)}</td>
+      <td>${number(row.advancers, 0)} / ${number(row.decliners, 0)}</td>
+      <td>${compactMoney(row.turnover_1d, snapshot.currency)}</td>
+      <td class="flow-contributors" title="正向 / 负向贡献个股">${flowContributors(row)}</td>`;
+    body.append(tr);
+  });
+  table.append(body);
+  root.append(table);
+}
+
+function renderStockFlow(stockFlow) {
+  const primary = stockFlow?.primary ?? stockFlow;
+  const secondary = stockFlow?.secondary;
+  $("#flow-universe").textContent = primary?.universe || "股票样本";
+  $("#flow-date").textContent = primary?.as_of ? `行情 ${primary.as_of}` : "—";
+  $("#flow-method").textContent = primary
+    ? `分类：${primary.classification}。公式：收盘位置值 × 价格 × 成交量；表中压力为压力额占成交额的比例。`
+    : "当前快照尚未包含股票成交压力。";
+  renderFlowBoard($("#flow-primary"), primary);
+  const secondaryWrap = $("#flow-secondary-wrap");
+  secondaryWrap.hidden = !secondary;
+  if (secondary) {
+    $("#flow-secondary-title").textContent = `${secondary.universe} · 小盘补充`;
+    renderFlowBoard($("#flow-secondary"), secondary);
+  }
+}
+
 function detailSpark(values, width = 88, height = 31) {
   if (!Array.isArray(values) || values.length < 2) return { line: "", area: "", rising: true };
   const min = Math.min(...values);
@@ -703,6 +785,7 @@ function render(data) {
   $("#long-breadth").textContent = number(data.broad_market?.long_term, 1);
 
   renderBreadth(data.broad_market);
+  renderStockFlow(data.stock_flow);
   detailTickers = data.tickers ?? [];
   renderMarketDetail();
   if (!initialDetailHandled) {

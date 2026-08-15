@@ -3,7 +3,7 @@
   "name": "Cboe SP500 Dispersion Index",
   "name_cn": "离散度",
   "category": "Macro",
-  "updated_at": "2026-08-15T08:45:23.405392+00:00",
+  "updated_at": "2026-08-15T10:36:19.687063+00:00",
   "is_stale": false,
   "fallback_reason": null,
   "data_source": "Yahoo Finance via yfinance",

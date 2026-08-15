@@ -124,6 +124,25 @@ def mover_text(rows: Iterable[Dict[str, Any]]) -> str:
     return "、".join(f"{item['ticker']} {signed(item.get('change_1d'))}" for item in rows) or "无"
 
 
+def primary_flow(market: Dict[str, Any]) -> Dict[str, Any]:
+    flow = market.get("stock_flow") or {}
+    return flow.get("primary") or flow
+
+
+def flow_leaders(market: Dict[str, Any], count: int = 4) -> Tuple[List[Dict[str, Any]], List[Dict[str, Any]]]:
+    rows = [row for row in primary_flow(market).get("sectors", []) if finite(row.get("pressure_ratio_1d")) is not None]
+    ordered = sorted(rows, key=lambda row: float(row["pressure_ratio_1d"]), reverse=True)
+    return ordered[:count], list(reversed(ordered[-count:]))
+
+
+def flow_line(row: Dict[str, Any]) -> str:
+    return (
+        f"{row.get('sector', '—')}：1日 {signed(row.get('pressure_ratio_1d'))} · "
+        f"5日 {signed(row.get('pressure_ratio_5d'))} · 活跃度 {number(row.get('activity_vs_20d'))}x · "
+        f"上涨/下跌 {row.get('advancers', '—')}/{row.get('decliners', '—')}"
+    )
+
+
 def build_text(market: Dict[str, Any], site_url: str) -> str:
     tickers = ticker_map(market)
     components = market.get("score_components", {})
@@ -184,6 +203,14 @@ def build_text(market: Dict[str, Any], site_url: str) -> str:
     lines.extend(["", "【风格轮动 · 当日相对表现】"])
     lines.extend(f"{label}: {signed(value, suffix='个百分点')}" for label, value in rotations)
 
+    flow_up, flow_down = flow_leaders(market)
+    flow = primary_flow(market)
+    lines.extend(["", f"【股票成交资金压力 · {flow.get('universe', 'S&P 500')}】", "压力靠前："])
+    lines.extend(flow_line(row) for row in flow_up)
+    lines.append("压力靠后：")
+    lines.extend(flow_line(row) for row in flow_down)
+    lines.append("口径：收盘位置值 × 价格 × 成交量；这是成交压力估算，不是真实资金净流入。")
+
     lines.extend(
         [
             "",
@@ -217,6 +244,23 @@ def html_movers(rows: Iterable[Dict[str, Any]]) -> str:
     return "".join(cells) or "无"
 
 
+def html_flow_rows(rows: Iterable[Dict[str, Any]]) -> str:
+    result = []
+    for row in rows:
+        value = finite(row.get("pressure_ratio_1d"))
+        color = "#1f6a4d" if value is not None and value >= 0 else "#b64634"
+        result.append(
+            "<tr>"
+            f"<td><b>{html.escape(str(row.get('sector', '—')))}</b></td>"
+            f"<td style=\"color:{color}\"><b>{signed(value)}</b></td>"
+            f"<td>{signed(row.get('pressure_ratio_5d'))}</td>"
+            f"<td>{number(row.get('activity_vs_20d'))}x</td>"
+            f"<td>{row.get('advancers', '—')}/{row.get('decliners', '—')}</td>"
+            "</tr>"
+        )
+    return "".join(result)
+
+
 def build_html(market: Dict[str, Any], site_url: str) -> str:
     tickers = ticker_map(market)
     components = market.get("score_components", {})
@@ -226,6 +270,8 @@ def build_html(market: Dict[str, Any], site_url: str) -> str:
     industry_up, industry_down = top_movers(market, "Industries")
     level = LEVEL_ZH.get(market.get("exposure_level"), market.get("exposure_level", "—"))
     stale = quality.get("stale_series") or []
+    flow_up, flow_down = flow_leaders(market)
+    flow = primary_flow(market)
 
     breadth_html = "".join(
         "<tr>"
@@ -273,6 +319,11 @@ def build_html(market: Dict[str, Any], site_url: str) -> str:
 
     <h2 style="margin-top:28px;font-size:17px">主要指数</h2>
     <table style="width:100%;border-collapse:collapse;font-size:13px"><thead><tr style="text-align:left;color:#777"><th>指数</th><th>1日</th><th>1周</th><th>1月</th><th>距52周高</th></tr></thead><tbody>{index_html}</tbody></table>
+
+    <h2 style="margin-top:28px;font-size:17px">股票成交资金压力</h2>
+    <p style="color:#777;font-size:12px">{html.escape(str(flow.get('universe', 'S&P 500')))}；以下分别列出压力靠前与靠后的板块。</p>
+    <table style="width:100%;border-collapse:collapse;font-size:13px"><thead><tr style="text-align:left;color:#777"><th>板块</th><th>1日</th><th>5日</th><th>活跃度</th><th>涨/跌</th></tr></thead><tbody>{html_flow_rows(flow_up)}{html_flow_rows(flow_down)}</tbody></table>
+    <p style="color:#777;font-size:11px">收盘位置值 × 价格 × 成交量；属于成交压力估算，不是真实资金净流入。</p>
 
     <h2 style="margin-top:28px;font-size:17px">波动率</h2>
     <p>VIX <b>{number(market.get('vix'))}</b> · DSPX <b>{number(market.get('dspx'))}</b> · COR1M <b>{number(market.get('cor1m'))}</b> · MOVE <b>{number(market.get('move'))}</b></p>
