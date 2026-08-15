@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="一页读懂美股市场环境：市场温度、广度、波动率与四大指数趋势。"
+    />
+    <meta name="theme-color" content="#f3f0e8" />
+    <title>Market Weather · 美股市场温度</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="module" src="./app.js"></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <a class="brand" href="./" aria-label="Market Weather 首页">
+          <span class="brand-mark" aria-hidden="true">M/W</span>
+          <span>MARKET WEATHER</span>
+        </a>
+        <div class="header-meta">
+          <span class="live-dot" aria-hidden="true"></span>
+          <span id="market-state">数据载入中</span>
+          <span class="header-divider"></span>
+          <span id="updated-at">—</span>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero-grid" aria-labelledby="page-title">
+          <div class="hero-copy">
+            <p class="eyebrow">DAILY US MARKET READ</p>
+            <h1 id="page-title">今天的市场，<br /><em id="temperature-word">正在读数</em></h1>
+            <p id="market-summary" class="hero-summary">
+              正在把市场广度、指数动量和波动率拼成一张可读的每日快照。
+            </p>
+            <div id="driver-list" class="driver-list" aria-label="市场主要驱动"></div>
+          </div>
+
+          <div class="temperature-card">
+            <div class="card-heading">
+              <span>MARKET EXPOSURE</span>
+              <span id="quality-badge" class="quality-badge">CHECKING</span>
+            </div>
+            <div class="gauge-wrap">
+              <svg class="gauge" viewBox="0 0 320 200" role="img" aria-label="市场温度计">
+                <defs>
+                  <linearGradient id="heat-gradient" x1="0" x2="1">
+                    <stop offset="0%" stop-color="#4867a8" />
+                    <stop offset="48%" stop-color="#d1a845" />
+                    <stop offset="100%" stop-color="#d45f42" />
+                  </linearGradient>
+                </defs>
+                <path class="gauge-track" d="M 40 170 A 120 120 0 0 1 280 170" />
+                <path id="gauge-value" class="gauge-value" d="M 40 170 A 120 120 0 0 1 280 170" />
+              </svg>
+              <div class="gauge-number">
+                <strong id="temperature-score">—</strong><span>/100</span>
+                <small id="temperature-level">等待数据</small>
+              </div>
+            </div>
+            <div class="gauge-scale" aria-hidden="true">
+              <span>防御</span><span>中性</span><span>积极</span>
+            </div>
+            <p class="temperature-note">
+              这是市场环境描述，不是仓位建议。分数直接采用数据源的 exposure score。
+            </p>
+          </div>
+        </section>
+
+        <section class="metrics-grid" aria-label="核心市场指标">
+          <article class="metric-card metric-card--wide">
+            <div class="card-heading">
+              <span>MARKET BREADTH</span><span>标普 500 成分股</span>
+            </div>
+            <div id="breadth-bars" class="breadth-bars"></div>
+          </article>
+
+          <article class="metric-card">
+            <div class="card-heading"><span>VOLATILITY</span><span>VIX</span></div>
+            <div class="metric-bigline">
+              <strong id="vix-value">—</strong>
+              <span id="vix-regime" class="metric-pill">—</span>
+            </div>
+            <p id="vix-description" class="metric-description">等待数据</p>
+          </article>
+
+          <article class="metric-card">
+            <div class="card-heading"><span>POSITIONING</span><span>广度敞口</span></div>
+            <div class="metric-bigline">
+              <strong id="long-breadth">—</strong><span class="metric-unit">%</span>
+            </div>
+            <p class="metric-description">长期趋势仍在线上的市场占比</p>
+          </article>
+        </section>
+
+        <section class="indices-section" aria-labelledby="indices-title">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">THE TAPE</p>
+              <h2 id="indices-title">四大指数</h2>
+            </div>
+            <p>30 个交易日趋势 · 数据收盘后更新</p>
+          </div>
+          <div id="index-grid" class="index-grid"></div>
+        </section>
+
+        <section class="method-section" aria-labelledby="method-title">
+          <div>
+            <p class="eyebrow">HOW TO READ</p>
+            <h2 id="method-title">先看环境，<br />再谈观点。</h2>
+          </div>
+          <div class="method-grid">
+            <article>
+              <span>01</span>
+              <h3>广度</h3>
+              <p>上涨由多少股票共同参与。少数大盘股托举指数时，指数与广度会出现背离。</p>
+            </article>
+            <article>
+              <span>02</span>
+              <h3>动量</h3>
+              <p>用不同时间窗的指数表现识别趋势质量，而不是把单日涨跌放大成结论。</p>
+            </article>
+            <article>
+              <span>03</span>
+              <h3>波动</h3>
+              <p>VIX 描述期权市场对未来 30 天波动的定价，是风险环境的一块拼图。</p>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <footer>
+        <p>
+          数据源：<a href="https://lite.marketgrep.com/" rel="noreferrer">MarketGrep</a>
+          公开 API（CC BY 4.0）。仅作信息展示，不构成投资建议。
+        </p>
+        <p>BUILT FOR GITHUB PAGES · <span id="fetched-at">—</span></p>
+      </footer>
+    </div>
+
+    <template id="index-card-template">
+      <article class="index-card">
+        <div class="index-card-top">
+          <div><span class="ticker"></span><h3></h3></div>
+          <span class="day-change"></span>
+        </div>
+        <div class="index-price-row"><strong class="index-price"></strong><span>USD</span></div>
+        <svg class="sparkline" viewBox="0 0 320 94" role="img" aria-label="30 日价格趋势">
+          <path class="sparkline-area"></path>
+          <path class="sparkline-line"></path>
+        </svg>
+        <div class="index-stats">
+          <div><span>1 周</span><strong data-period="week"></strong></div>
+          <div><span>1 月</span><strong data-period="month"></strong></div>
+          <div><span>今年</span><strong data-period="ytd"></strong></div>
+        </div>
+      </article>
+    </template>
+  </body>
+</html>
