@@ -16,7 +16,6 @@ if (!response.ok) {
 }
 
 const source = await response.json();
-const wanted = new Set(["SPY", "QQQ", "DIA", "IWM"]);
 const snapshot = {
   source: "MarketGrep public API",
   source_url: API_URL,
@@ -37,13 +36,13 @@ const snapshot = {
   insight: source.insight,
   broad_market: source.broad_market,
   tickers: source.tickers
-    .filter((item) => wanted.has(item.ticker))
-    .map(({ ticker, name, name_cn, price, change_1d, change_1w, change_1m, change_ytd, pct_from_52w_high, trend_30d, sma }) => ({
-      ticker, name, name_cn, price, change_1d, change_1w, change_1m, change_ytd, pct_from_52w_high, trend_30d, sma,
+    .map(({ ticker, name, name_cn, category, price, change_1d, change_1w, change_1m, change_qtd, change_ytd, change_1y, pct_from_52w_high, trend_30d, sma, is_carried }) => ({
+      ticker, name, name_cn, category, price, change_1d, change_1w, change_1m, change_qtd, change_ytd, change_1y,
+      pct_from_52w_high, trend_30d, sma, is_carried,
     })),
 };
 
-if (snapshot.tickers.length !== wanted.size || !Number.isFinite(snapshot.exposure_score)) {
+if (snapshot.tickers.length < 40 || !Number.isFinite(snapshot.exposure_score)) {
   throw new Error("API payload is incomplete; keeping the previous snapshot.");
 }
 
