@@ -1,6 +1,6 @@
 # Market Weather · 美股市场温度
 
-一个可直接部署到 GitHub Pages 的美股市场环境仪表盘。它把公开市场数据压缩成一页：市场敞口、标普 500 广度、VIX、四大指数趋势，以及 61 项指数、板块、行业、主题 ETF、宏观和商品明细。
+一个可直接部署到 GitHub Pages 的美股市场环境仪表盘。它把公开市场数据压缩成一页：市场敞口、标普 500 广度、VIX、四大指数趋势，以及 61 项指数、板块、行业、主题 ETF、宏观和商品明细。点击任一明细可查看多周期图表、行情指标、简介与 ETF 前十大持仓。
 
 ## 为什么这样做
 
@@ -23,7 +23,7 @@ scripts/update-data.mjs ──► data/market.json
 
 - 前端：零依赖的 HTML / CSS / JavaScript，无需打包。
 - 数据：`https://lite.marketgrep.com/api/market-overview`。
-- 自动化：GitHub Actions 每周二至周六 02:15 UTC 拉取前一个美股交易日的收盘数据。
+- 自动化：GitHub Actions 每周二至周六 02:15 UTC 拉取收盘数据与 61 个标的的压缩详情快照。
 - 部署：同一工作流发布 GitHub Pages，并将每日快照提交回仓库。
 
 ## 本地预览

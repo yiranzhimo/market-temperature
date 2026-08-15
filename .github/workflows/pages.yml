@@ -32,6 +32,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Keep the compact headline history in Git. Detail files are refreshed
+          # into the Pages artifact but not committed daily (about 3 MB/run).
           git add data/market.json
           if ! git diff --cached --quiet; then
             git commit -m "data: refresh market snapshot"
