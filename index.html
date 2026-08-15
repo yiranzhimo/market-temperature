@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="一页读懂美股市场环境：市场温度、广度、波动率与四大指数趋势。"
+      content="一页读懂美股市场环境：市场温度、广度、波动率与市场明细。"
     />
     <meta name="theme-color" content="#f3f0e8" />
     <title>Market Weather · 美股市场温度</title>
@@ -70,7 +70,7 @@
               <span>防御</span><span>中性</span><span>积极</span>
             </div>
             <p class="temperature-note">
-              透明公式：50% 市场广度 + 30% 指数动量 + 20% 逆向 VIX。仅描述环境，不是仓位建议。
+              本站实验性模型：50% 市场广度 + 30% 指数动量 + 20% 逆向 VIX。权重未经回测验证。
             </p>
           </div>
         </section>
@@ -93,23 +93,12 @@
           </article>
 
           <article class="metric-card">
-            <div class="card-heading"><span>POSITIONING</span><span>广度敞口</span></div>
+            <div class="card-heading"><span>LONG-TERM BREADTH</span><span>长期广度</span></div>
             <div class="metric-bigline">
               <strong id="long-breadth">—</strong><span class="metric-unit">%</span>
             </div>
             <p class="metric-description">长期趋势仍在线上的市场占比</p>
           </article>
-        </section>
-
-        <section class="indices-section" aria-labelledby="indices-title">
-          <div class="section-heading">
-            <div>
-              <p class="eyebrow">THE TAPE</p>
-              <h2 id="indices-title">四大指数</h2>
-            </div>
-            <p>30 个交易日趋势 · 数据收盘后更新</p>
-          </div>
-          <div id="index-grid" class="index-grid"></div>
         </section>
 
         <section class="detail-section" aria-labelledby="detail-title">
@@ -159,25 +148,6 @@
         <p>BUILT FOR GITHUB PAGES · <span id="fetched-at">—</span></p>
       </footer>
     </div>
-
-    <template id="index-card-template">
-      <article class="index-card">
-        <div class="index-card-top">
-          <div><span class="ticker"></span><h3></h3></div>
-          <span class="day-change"></span>
-        </div>
-        <div class="index-price-row"><strong class="index-price"></strong><span>USD</span></div>
-        <svg class="sparkline" viewBox="0 0 320 94" role="img" aria-label="30 日价格趋势">
-          <path class="sparkline-area"></path>
-          <path class="sparkline-line"></path>
-        </svg>
-        <div class="index-stats">
-          <div><span>1 周</span><strong data-period="week"></strong></div>
-          <div><span>1 月</span><strong data-period="month"></strong></div>
-          <div><span>今年</span><strong data-period="ytd"></strong></div>
-        </div>
-      </article>
-    </template>
 
     <div id="ticker-modal" class="ticker-modal-overlay" hidden>
       <section class="ticker-modal" role="dialog" aria-modal="true" aria-labelledby="ticker-modal-title">

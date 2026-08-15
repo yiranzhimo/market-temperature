@@ -87,22 +87,6 @@ function vixReading(vix) {
   return ["压力", "隐含波动进入压力区间，价格波动可能显著放大。"];
 }
 
-function sparkPaths(values) {
-  if (!Array.isArray(values) || values.length < 2) return { line: "", area: "" };
-  const width = 320;
-  const height = 86;
-  const min = Math.min(...values);
-  const max = Math.max(...values);
-  const spread = max - min || 1;
-  const points = values.map((value, index) => {
-    const x = (index / (values.length - 1)) * width;
-    const y = 7 + ((max - value) / spread) * (height - 14);
-    return [x, y];
-  });
-  const line = points.map(([x, y], index) => `${index ? "L" : "M"}${x.toFixed(1)},${y.toFixed(1)}`).join(" ");
-  return { line, area: `${line} L${width},94 L0,94 Z` };
-}
-
 function renderBreadth(breadth) {
   const root = $("#breadth-bars");
   root.replaceChildren();
@@ -116,40 +100,6 @@ function renderBreadth(breadth) {
     `;
     root.append(row);
     requestAnimationFrame(() => { $(".breadth-fill", row).style.width = `${Math.max(0, Math.min(100, item.value))}%`; });
-  }
-}
-
-function renderIndices(tickers) {
-  const root = $("#index-grid");
-  const template = $("#index-card-template");
-  root.replaceChildren();
-
-  for (const ticker of tickers ?? []) {
-    const fragment = template.content.cloneNode(true);
-    const card = $(".index-card", fragment);
-    $(".ticker", card).textContent = ticker.ticker;
-    $("h3", card).textContent = ticker.name_cn || ticker.name;
-    $(".index-price", card).textContent = number(ticker.price);
-
-    const day = $(".day-change", card);
-    day.textContent = signed(ticker.change_1d);
-    day.classList.add(trendClass(ticker.change_1d));
-
-    const paths = sparkPaths(ticker.trend_30d);
-    $(".sparkline-line", card).setAttribute("d", paths.line);
-    $(".sparkline-area", card).setAttribute("d", paths.area);
-
-    const stats = [
-      ["week", ticker.change_1w],
-      ["month", ticker.change_1m],
-      ["ytd", ticker.change_ytd],
-    ];
-    for (const [period, value] of stats) {
-      const target = $(`[data-period="${period}"]`, card);
-      target.textContent = signed(value);
-      target.classList.add(trendClass(value));
-    }
-    root.append(fragment);
   }
 }
 
@@ -753,7 +703,6 @@ function render(data) {
   $("#long-breadth").textContent = number(data.broad_market?.long_term, 1);
 
   renderBreadth(data.broad_market);
-  renderIndices(data.tickers?.filter((item) => ["SPY", "QQQ", "DIA", "IWM"].includes(item.ticker)));
   detailTickers = data.tickers ?? [];
   renderMarketDetail();
   if (!initialDetailHandled) {
