@@ -1,11 +1,12 @@
 {
   "ticker": "HYG",
-  "name": "US HY Bond ETF",
+  "name": "iShares iBoxx $ High Yield Corporate Bond ETF",
   "name_cn": "美高收益债ETF",
   "category": "Macro",
-  "updated_at": "2026-08-15T07:48:47.335652Z",
+  "updated_at": "2026-08-15T08:23:17.536272+00:00",
   "is_stale": false,
   "fallback_reason": null,
+  "data_source": "Yahoo Finance via yfinance",
   "chart": {
     "1W": [
       {
@@ -188,7 +189,7 @@
       },
       {
         "ts": "2026-01-09",
-        "close": 81
+        "close": 81.0
       },
       {
         "ts": "2026-01-12",
@@ -300,7 +301,7 @@
       },
       {
         "ts": "2026-02-20",
-        "close": 81
+        "close": 81.0
       },
       {
         "ts": "2026-02-23",
@@ -1198,7 +1199,7 @@
       },
       {
         "ts": "2026-01-09",
-        "close": 81
+        "close": 81.0
       },
       {
         "ts": "2026-01-12",
@@ -1310,7 +1311,7 @@
       },
       {
         "ts": "2026-02-20",
-        "close": 81
+        "close": 81.0
       },
       {
         "ts": "2026-02-23",
@@ -1812,7 +1813,7 @@
       },
       {
         "ts": "2021-09-02",
-        "close": 88
+        "close": 88.0
       },
       {
         "ts": "2021-09-09",
@@ -1944,7 +1945,7 @@
       },
       {
         "ts": "2022-03-22",
-        "close": 82
+        "close": 82.0
       },
       {
         "ts": "2022-03-28",
@@ -3006,22 +3007,18 @@
     "high_52w": 81.36,
     "low_52w": 78.57,
     "current_price": 79.71,
-    "drawdown_52w_pct": -2.03,
-    "avg_volume": 32460742,
-    "previous_close": 79.91,
+    "drawdown_52w_pct": -1.98,
+    "avg_volume": 32717146.0,
+    "previous_close": 79.79,
     "open_price": 79.8,
-    "bid_price": 79.6,
-    "bid_size": 101800,
-    "ask_price": 79.73,
-    "ask_size": 25400,
     "day_low": 79.66,
     "day_high": 79.82,
-    "volume": 26608900,
-    "net_assets": 17113127936,
-    "nav": 79.64,
-    "ytd_daily_total_return_pct": 1.36,
-    "beta_5y_monthly": 0.33,
-    "expense_ratio_net_pct": 49,
+    "volume": 26608900.0,
+    "net_assets": 17113127936.0,
+    "nav": 79.6443,
+    "ytd_daily_total_return_pct": -1.14,
+    "beta_5y_monthly": null,
+    "expense_ratio_net_pct": null,
     "yield_pct": 5.94
   },
   "profile": {
@@ -3039,8 +3036,8 @@
     {
       "symbol": "XTSLA",
       "name": "BlackRock Cash Funds Treasury SL Agency",
-      "name_cn": "",
-      "weight_pct": 1.04
+      "name_cn": null,
+      "weight_pct": 1.0397
     }
   ]
 }

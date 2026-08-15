@@ -1,11 +1,12 @@
 {
   "ticker": "BLOK",
-  "name": "Crypto",
+  "name": "Amplify Blockchain Technology ETF",
   "name_cn": "加密货币区块链",
   "category": "Industries",
-  "updated_at": "2026-08-15T07:48:38.461350Z",
+  "updated_at": "2026-08-15T08:23:16.908425+00:00",
   "is_stale": false,
-  "fallback_reason": "Top holdings are unavailable from the current upstream source.",
+  "fallback_reason": null,
+  "data_source": "Yahoo Finance via yfinance",
   "chart": {
     "1W": [
       {
@@ -934,7 +935,7 @@
       },
       {
         "ts": "2025-10-06",
-        "close": 72
+        "close": 72.0
       },
       {
         "ts": "2025-10-07",
@@ -1018,7 +1019,7 @@
       },
       {
         "ts": "2025-11-04",
-        "close": 67
+        "close": 67.0
       },
       {
         "ts": "2025-11-05",
@@ -1816,7 +1817,7 @@
       },
       {
         "ts": "2021-09-09",
-        "close": 50
+        "close": 50.0
       },
       {
         "ts": "2021-09-15",
@@ -2012,7 +2013,7 @@
       },
       {
         "ts": "2022-07-05",
-        "close": 19
+        "close": 19.0
       },
       {
         "ts": "2022-07-11",
@@ -2112,7 +2113,7 @@
       },
       {
         "ts": "2022-12-01",
-        "close": 17
+        "close": 17.0
       },
       {
         "ts": "2022-12-07",
@@ -2452,7 +2453,7 @@
       },
       {
         "ts": "2024-05-06",
-        "close": 33
+        "close": 33.0
       },
       {
         "ts": "2024-05-10",
@@ -2572,7 +2573,7 @@
       },
       {
         "ts": "2024-11-01",
-        "close": 40
+        "close": 40.0
       },
       {
         "ts": "2024-11-08",
@@ -3006,26 +3007,22 @@
     "high_52w": 75.89,
     "low_52w": 46.9,
     "current_price": 60.73,
-    "drawdown_52w_pct": -19.98,
-    "avg_volume": 148080,
-    "previous_close": 63,
+    "drawdown_52w_pct": -18.04,
+    "avg_volume": 271005.0,
+    "previous_close": 60.35,
     "open_price": 60.44,
-    "bid_price": 60.68,
-    "bid_size": 100,
-    "ask_price": 60.76,
-    "ask_size": 200,
     "day_low": 59.88,
     "day_high": 60.85,
-    "volume": 171900,
-    "net_assets": 1062335170,
-    "nav": 60.73,
-    "ytd_daily_total_return_pct": 4.32,
-    "beta_5y_monthly": 1.78,
-    "expense_ratio_net_pct": 70,
-    "yield_pct": 0
+    "volume": 171900.0,
+    "net_assets": 1062335168.0,
+    "nav": 60.3728,
+    "ytd_daily_total_return_pct": 6.75,
+    "beta_5y_monthly": null,
+    "expense_ratio_net_pct": null,
+    "yield_pct": 0.82
   },
   "profile": {
-    "description": null,
+    "description": "The fund is an actively managed ETF that seeks to provide total return by investing at least 80% of its net assets (plus borrowings for investment purposes) in the equity securities of companies actively involved in the development and utilization of blockchain technologies.",
     "sector": null,
     "industry": null,
     "country": null,
@@ -3034,6 +3031,67 @@
     "market_cap": null,
     "quote_type": "ETF"
   },
-  "holdings_status": "unavailable",
-  "holdings_top10": []
+  "holdings_status": "available",
+  "holdings_top10": [
+    {
+      "symbol": "CIFR",
+      "name": "Cipher Digital Inc",
+      "name_cn": null,
+      "weight_pct": 4.2514
+    },
+    {
+      "symbol": "HUT",
+      "name": "Hut 8 Corp",
+      "name_cn": null,
+      "weight_pct": 3.6177
+    },
+    {
+      "symbol": "OPRA",
+      "name": "Opera Ltd ADR",
+      "name_cn": null,
+      "weight_pct": 3.3051
+    },
+    {
+      "symbol": "GLXY",
+      "name": "Galaxy Digital Inc Ordinary Shares - Class A",
+      "name_cn": null,
+      "weight_pct": 3.262
+    },
+    {
+      "symbol": "HOOD",
+      "name": "Robinhood Markets Inc Class A",
+      "name_cn": null,
+      "weight_pct": 3.2572
+    },
+    {
+      "symbol": "WULF",
+      "name": "TeraWulf Inc",
+      "name_cn": null,
+      "weight_pct": 3.2512
+    },
+    {
+      "symbol": "FIGR",
+      "name": "Figure Technology Solutions Inc Ordinary Shares-Class A",
+      "name_cn": null,
+      "weight_pct": 3.2208
+    },
+    {
+      "symbol": "BBBY",
+      "name": "Bed Bath & Beyond Inc",
+      "name_cn": null,
+      "weight_pct": 3.1246
+    },
+    {
+      "symbol": "DELL",
+      "name": "Dell Technologies Inc Ordinary Shares - Class C",
+      "name_cn": null,
+      "weight_pct": 3.0853
+    },
+    {
+      "symbol": "AMD",
+      "name": "Advanced Micro Devices Inc",
+      "name_cn": null,
+      "weight_pct": 2.8848
+    }
+  ]
 }

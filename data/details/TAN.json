@@ -1,11 +1,12 @@
 {
   "ticker": "TAN",
-  "name": "Solar",
+  "name": "Invesco Solar ETF",
   "name_cn": "太阳能",
   "category": "Industries",
-  "updated_at": "2026-08-15T07:48:38.362862Z",
+  "updated_at": "2026-08-15T08:23:16.858944+00:00",
   "is_stale": false,
-  "fallback_reason": "Top holdings are unavailable from the current upstream source.",
+  "fallback_reason": null,
+  "data_source": "Yahoo Finance via yfinance",
   "chart": {
     "1W": [
       {
@@ -320,7 +321,7 @@
       },
       {
         "ts": "2026-02-27",
-        "close": 55
+        "close": 55.0
       },
       {
         "ts": "2026-03-02",
@@ -802,7 +803,7 @@
       },
       {
         "ts": "2025-08-19",
-        "close": 41
+        "close": 41.0
       },
       {
         "ts": "2025-08-20",
@@ -1330,7 +1331,7 @@
       },
       {
         "ts": "2026-02-27",
-        "close": 55
+        "close": 55.0
       },
       {
         "ts": "2026-03-02",
@@ -1808,7 +1809,7 @@
       },
       {
         "ts": "2021-08-26",
-        "close": 83
+        "close": 83.0
       },
       {
         "ts": "2021-09-02",
@@ -1936,7 +1937,7 @@
       },
       {
         "ts": "2022-03-10",
-        "close": 75
+        "close": 75.0
       },
       {
         "ts": "2022-03-16",
@@ -2080,7 +2081,7 @@
       },
       {
         "ts": "2022-10-14",
-        "close": 66
+        "close": 66.0
       },
       {
         "ts": "2022-10-20",
@@ -2548,7 +2549,7 @@
       },
       {
         "ts": "2024-09-27",
-        "close": 43
+        "close": 43.0
       },
       {
         "ts": "2024-10-03",
@@ -3004,28 +3005,24 @@
     "trailing_pe": 23.19,
     "forward_pe": null,
     "high_52w": 75.6,
-    "low_52w": 39.36,
+    "low_52w": 36.11,
     "current_price": 51.97,
-    "drawdown_52w_pct": -31.26,
-    "avg_volume": 1122460,
-    "previous_close": 52.73,
+    "drawdown_52w_pct": -29.7,
+    "avg_volume": 1390003.0,
+    "previous_close": 52.47,
     "open_price": 52.04,
-    "bid_price": 51.01,
-    "bid_size": 200,
-    "ask_price": 52.07,
-    "ask_size": 800,
     "day_low": 51.8,
     "day_high": 52.93,
-    "volume": 503500,
-    "net_assets": 1353043460,
-    "nav": 51.97,
-    "ytd_daily_total_return_pct": 26.44,
-    "beta_5y_monthly": 1.21,
-    "expense_ratio_net_pct": 70,
-    "yield_pct": 0
+    "volume": 503500.0,
+    "net_assets": 1353043456.0,
+    "nav": 52.53,
+    "ytd_daily_total_return_pct": 5.8,
+    "beta_5y_monthly": null,
+    "expense_ratio_net_pct": null,
+    "yield_pct": 0.0
   },
   "profile": {
-    "description": null,
+    "description": "The fund will generally invest at least 90% of its total assets in the securities that comprise the underlying index. Strictly in accordance with its guidelines and mandated procedures, MAC Indexing LLC, has contracted with S&P DJI Netherlands B.V. to calculate and administer the underlying index, which seeks to track the performance of companies in global solar energy businesses. The fund is non-diversified.",
     "sector": null,
     "industry": null,
     "country": null,
@@ -3034,6 +3031,67 @@
     "market_cap": null,
     "quote_type": "ETF"
   },
-  "holdings_status": "unavailable",
-  "holdings_top10": []
+  "holdings_status": "available",
+  "holdings_top10": [
+    {
+      "symbol": "FSLR",
+      "name": "First Solar Inc",
+      "name_cn": null,
+      "weight_pct": 9.9645
+    },
+    {
+      "symbol": "NXT",
+      "name": "Nextpower Inc Class A",
+      "name_cn": null,
+      "weight_pct": 9.3069
+    },
+    {
+      "symbol": "ENLT.TA",
+      "name": "Enlight Renewable Energy Ltd",
+      "name_cn": null,
+      "weight_pct": 7.5681
+    },
+    {
+      "symbol": "ENPH",
+      "name": "Enphase Energy Inc",
+      "name_cn": null,
+      "weight_pct": 6.5115
+    },
+    {
+      "symbol": "DORL.TA",
+      "name": "Doral Group Renewable Eneryy Resources Ltd Ordinary Shares",
+      "name_cn": null,
+      "weight_pct": 4.6455
+    },
+    {
+      "symbol": "SEDG",
+      "name": "SolarEdge Technologies Inc",
+      "name_cn": null,
+      "weight_pct": 4.3224
+    },
+    {
+      "symbol": "HASI",
+      "name": "HA Sustainable Infrastructure Capital Inc",
+      "name_cn": null,
+      "weight_pct": 4.268
+    },
+    {
+      "symbol": "RUN",
+      "name": "Sunrun Inc",
+      "name_cn": null,
+      "weight_pct": 4.1894
+    },
+    {
+      "symbol": "CWEN",
+      "name": "Clearway Energy Inc Class C",
+      "name_cn": null,
+      "weight_pct": 3.5304
+    },
+    {
+      "symbol": "3800.HK",
+      "name": "GCL Technology Holdings Ltd",
+      "name_cn": null,
+      "weight_pct": 3.4142
+    }
+  ]
 }

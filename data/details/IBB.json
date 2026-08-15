@@ -1,11 +1,12 @@
 {
   "ticker": "IBB",
-  "name": "Biotech",
+  "name": "iShares Biotechnology ETF",
   "name_cn": "生物科技",
   "category": "Industries",
-  "updated_at": "2026-08-15T07:48:35.675930Z",
+  "updated_at": "2026-08-15T08:23:16.645681+00:00",
   "is_stale": false,
   "fallback_reason": null,
+  "data_source": "Yahoo Finance via yfinance",
   "chart": {
     "1W": [
       {
@@ -52,7 +53,7 @@
       },
       {
         "ts": "2026-07-22",
-        "close": 187
+        "close": 187.0
       },
       {
         "ts": "2026-07-23",
@@ -168,7 +169,7 @@
     "YTD": [
       {
         "ts": "2026-01-02",
-        "close": 169
+        "close": 169.0
       },
       {
         "ts": "2026-01-05",
@@ -520,7 +521,7 @@
       },
       {
         "ts": "2026-05-11",
-        "close": 170
+        "close": 170.0
       },
       {
         "ts": "2026-05-12",
@@ -632,7 +633,7 @@
       },
       {
         "ts": "2026-06-22",
-        "close": 177
+        "close": 177.0
       },
       {
         "ts": "2026-06-23",
@@ -716,7 +717,7 @@
       },
       {
         "ts": "2026-07-22",
-        "close": 187
+        "close": 187.0
       },
       {
         "ts": "2026-07-23",
@@ -882,7 +883,7 @@
       },
       {
         "ts": "2025-09-17",
-        "close": 141
+        "close": 141.0
       },
       {
         "ts": "2025-09-18",
@@ -930,7 +931,7 @@
       },
       {
         "ts": "2025-10-03",
-        "close": 151
+        "close": 151.0
       },
       {
         "ts": "2025-10-06",
@@ -1178,7 +1179,7 @@
       },
       {
         "ts": "2026-01-02",
-        "close": 169
+        "close": 169.0
       },
       {
         "ts": "2026-01-05",
@@ -1530,7 +1531,7 @@
       },
       {
         "ts": "2026-05-11",
-        "close": 170
+        "close": 170.0
       },
       {
         "ts": "2026-05-12",
@@ -1642,7 +1643,7 @@
       },
       {
         "ts": "2026-06-22",
-        "close": 177
+        "close": 177.0
       },
       {
         "ts": "2026-06-23",
@@ -1726,7 +1727,7 @@
       },
       {
         "ts": "2026-07-22",
-        "close": 187
+        "close": 187.0
       },
       {
         "ts": "2026-07-23",
@@ -1812,7 +1813,7 @@
       },
       {
         "ts": "2021-09-02",
-        "close": 176
+        "close": 176.0
       },
       {
         "ts": "2021-09-09",
@@ -1860,7 +1861,7 @@
       },
       {
         "ts": "2021-11-12",
-        "close": 154
+        "close": 154.0
       },
       {
         "ts": "2021-11-18",
@@ -1936,7 +1937,7 @@
       },
       {
         "ts": "2022-03-10",
-        "close": 123
+        "close": 123.0
       },
       {
         "ts": "2022-03-16",
@@ -2564,7 +2565,7 @@
       },
       {
         "ts": "2024-10-22",
-        "close": 144
+        "close": 144.0
       },
       {
         "ts": "2024-10-28",
@@ -2592,7 +2593,7 @@
       },
       {
         "ts": "2024-12-03",
-        "close": 140
+        "close": 140.0
       },
       {
         "ts": "2024-12-10",
@@ -2716,7 +2717,7 @@
       },
       {
         "ts": "2025-06-12",
-        "close": 129
+        "close": 129.0
       },
       {
         "ts": "2025-06-20",
@@ -2960,7 +2961,7 @@
       },
       {
         "ts": "2026-06-22",
-        "close": 177
+        "close": 177.0
       },
       {
         "ts": "2026-06-26",
@@ -2980,7 +2981,7 @@
       },
       {
         "ts": "2026-07-22",
-        "close": 187
+        "close": 187.0
       },
       {
         "ts": "2026-07-28",
@@ -3004,24 +3005,20 @@
     "trailing_pe": 25.72,
     "forward_pe": null,
     "high_52w": 201.72,
-    "low_52w": 136.89,
+    "low_52w": 135.68,
     "current_price": 198.26,
-    "drawdown_52w_pct": -1.72,
-    "avg_volume": 1580834,
-    "previous_close": 198.8,
+    "drawdown_52w_pct": -1.23,
+    "avg_volume": 1573478.0,
+    "previous_close": 198.94,
     "open_price": 198.15,
-    "bid_price": 185.09,
-    "bid_size": 1,
-    "ask_price": 197.12,
-    "ask_size": 1,
     "day_low": 195.67,
     "day_high": 198.28,
-    "volume": 583400,
-    "net_assets": 9212572672,
-    "nav": 198.94,
-    "ytd_daily_total_return_pct": 10.58,
-    "beta_5y_monthly": 0.84,
-    "expense_ratio_net_pct": 44,
+    "volume": 583400.0,
+    "net_assets": 9212572672.0,
+    "nav": 198.9408,
+    "ytd_daily_total_return_pct": 17.47,
+    "beta_5y_monthly": null,
+    "expense_ratio_net_pct": null,
     "yield_pct": 0.22
   },
   "profile": {
@@ -3039,62 +3036,62 @@
     {
       "symbol": "AMGN",
       "name": "Amgen Inc",
-      "name_cn": "安进",
-      "weight_pct": 8.51
+      "name_cn": null,
+      "weight_pct": 8.5102
     },
     {
       "symbol": "VRTX",
       "name": "Vertex Pharmaceuticals Inc",
-      "name_cn": "福泰制药",
-      "weight_pct": 7.93
+      "name_cn": null,
+      "weight_pct": 7.933
     },
     {
       "symbol": "GILD",
       "name": "Gilead Sciences Inc",
-      "name_cn": "吉利德",
-      "weight_pct": 7.21
+      "name_cn": null,
+      "weight_pct": 7.2079
     },
     {
       "symbol": "REGN",
       "name": "Regeneron Pharmaceuticals Inc",
-      "name_cn": "再生元",
-      "weight_pct": 6.13
+      "name_cn": null,
+      "weight_pct": 6.1337
     },
     {
       "symbol": "ARGX",
       "name": "argenx SE ADR",
-      "name_cn": "",
-      "weight_pct": 3.54
+      "name_cn": null,
+      "weight_pct": 3.5358
     },
     {
       "symbol": "NTRA",
       "name": "Natera Inc",
-      "name_cn": "",
-      "weight_pct": 2.91
+      "name_cn": null,
+      "weight_pct": 2.9144
     },
     {
       "symbol": "RVMD",
       "name": "Revolution Medicines Inc Ordinary Shares",
-      "name_cn": "",
-      "weight_pct": 2.85
+      "name_cn": null,
+      "weight_pct": 2.8457
     },
     {
       "symbol": "ILMN",
       "name": "Illumina Inc",
-      "name_cn": "因美纳",
-      "weight_pct": 2.47
+      "name_cn": null,
+      "weight_pct": 2.4669
     },
     {
       "symbol": "BIIB",
       "name": "Biogen Inc",
-      "name_cn": "渤健",
-      "weight_pct": 2.37
+      "name_cn": null,
+      "weight_pct": 2.3676
     },
     {
       "symbol": "ALNY",
       "name": "Alnylam Pharmaceuticals Inc",
-      "name_cn": "",
-      "weight_pct": 2.18
+      "name_cn": null,
+      "weight_pct": 2.1779
     }
   ]
 }

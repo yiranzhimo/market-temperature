@@ -1,11 +1,12 @@
 {
   "ticker": "CIBR",
-  "name": "Cybersecurity",
+  "name": "First Trust NASDAQ Cybersecurity ETF",
   "name_cn": "网络安全",
   "category": "Industries",
-  "updated_at": "2026-08-15T07:48:35.895262Z",
+  "updated_at": "2026-08-15T08:23:16.622641+00:00",
   "is_stale": false,
   "fallback_reason": null,
+  "data_source": "Yahoo Finance via yfinance",
   "chart": {
     "1W": [
       {
@@ -340,7 +341,7 @@
       },
       {
         "ts": "2026-03-06",
-        "close": 66
+        "close": 66.0
       },
       {
         "ts": "2026-03-09",
@@ -384,7 +385,7 @@
       },
       {
         "ts": "2026-03-23",
-        "close": 65
+        "close": 65.0
       },
       {
         "ts": "2026-03-24",
@@ -862,7 +863,7 @@
       },
       {
         "ts": "2025-09-10",
-        "close": 75
+        "close": 75.0
       },
       {
         "ts": "2025-09-11",
@@ -1350,7 +1351,7 @@
       },
       {
         "ts": "2026-03-06",
-        "close": 66
+        "close": 66.0
       },
       {
         "ts": "2026-03-09",
@@ -1394,7 +1395,7 @@
       },
       {
         "ts": "2026-03-23",
-        "close": 65
+        "close": 65.0
       },
       {
         "ts": "2026-03-24",
@@ -1872,7 +1873,7 @@
       },
       {
         "ts": "2021-12-01",
-        "close": 50
+        "close": 50.0
       },
       {
         "ts": "2021-12-08",
@@ -1908,7 +1909,7 @@
       },
       {
         "ts": "2022-01-26",
-        "close": 45
+        "close": 45.0
       },
       {
         "ts": "2022-02-01",
@@ -2004,7 +2005,7 @@
       },
       {
         "ts": "2022-06-22",
-        "close": 40
+        "close": 40.0
       },
       {
         "ts": "2022-06-28",
@@ -2044,7 +2045,7 @@
       },
       {
         "ts": "2022-08-22",
-        "close": 44
+        "close": 44.0
       },
       {
         "ts": "2022-08-26",
@@ -2460,7 +2461,7 @@
       },
       {
         "ts": "2024-05-16",
-        "close": 56
+        "close": 56.0
       },
       {
         "ts": "2024-05-22",
@@ -3006,22 +3007,18 @@
     "high_52w": 102.35,
     "low_52w": 60.07,
     "current_price": 99.6,
-    "drawdown_52w_pct": -2.69,
-    "avg_volume": 1624455,
-    "previous_close": 102.58,
-    "open_price": 102.12,
-    "bid_price": 99.03,
-    "bid_size": 1,
-    "ask_price": 99.41,
-    "ask_size": 1,
+    "drawdown_52w_pct": -2.54,
+    "avg_volume": 1625744.0,
+    "previous_close": 102.2,
+    "open_price": 102.125,
     "day_low": 99.41,
     "day_high": 102.35,
-    "volume": 1294600,
-    "net_assets": 14314468352,
+    "volume": 1294600.0,
+    "net_assets": 14314468352.0,
     "nav": 102.23,
-    "ytd_daily_total_return_pct": 28.81,
-    "beta_5y_monthly": 1.12,
-    "expense_ratio_net_pct": 58,
+    "ytd_daily_total_return_pct": 39.4,
+    "beta_5y_monthly": null,
+    "expense_ratio_net_pct": null,
     "yield_pct": 0.43
   },
   "profile": {
@@ -3039,62 +3036,62 @@
     {
       "symbol": "PANW",
       "name": "Palo Alto Networks Inc",
-      "name_cn": "Palo Alto 网络",
-      "weight_pct": 9.16
+      "name_cn": null,
+      "weight_pct": 9.1558
     },
     {
       "symbol": "FTNT",
       "name": "Fortinet Inc",
-      "name_cn": "Fortinet",
-      "weight_pct": 8.85
+      "name_cn": null,
+      "weight_pct": 8.8535
     },
     {
       "symbol": "CRWD",
       "name": "CrowdStrike Holdings Inc Class A",
-      "name_cn": "CrowdStrike",
-      "weight_pct": 8.03
+      "name_cn": null,
+      "weight_pct": 8.0261
     },
     {
       "symbol": "CSCO",
       "name": "Cisco Systems Inc",
-      "name_cn": "思科",
-      "weight_pct": 7.47
+      "name_cn": null,
+      "weight_pct": 7.4679
     },
     {
       "symbol": "AVGO",
       "name": "Broadcom Inc",
-      "name_cn": "博通",
-      "weight_pct": 6.87
+      "name_cn": null,
+      "weight_pct": 6.8746
     },
     {
       "symbol": "NET",
       "name": "Cloudflare Inc",
-      "name_cn": "Cloudflare",
-      "weight_pct": 4.64
+      "name_cn": null,
+      "weight_pct": 4.6402
     },
     {
       "symbol": "OKTA",
       "name": "Okta Inc Class A",
-      "name_cn": "Okta",
-      "weight_pct": 3.61
+      "name_cn": null,
+      "weight_pct": 3.6074
     },
     {
       "symbol": "ZS",
       "name": "Zscaler Inc",
-      "name_cn": "Zscaler",
-      "weight_pct": 3.19
+      "name_cn": null,
+      "weight_pct": 3.1876
     },
     {
       "symbol": "FFIV",
       "name": "F5 Inc",
-      "name_cn": "",
-      "weight_pct": 3.17
+      "name_cn": null,
+      "weight_pct": 3.1745
     },
     {
       "symbol": "AKAM",
       "name": "Akamai Technologies Inc",
-      "name_cn": "",
-      "weight_pct": 2.72
+      "name_cn": null,
+      "weight_pct": 2.7215
     }
   ]
 }

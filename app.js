@@ -1,5 +1,5 @@
 const DATA_URL = "./data/market.json";
-const DETAIL_API_BASE = "https://lite.marketgrep.com/api/ticker-detail";
+const YAHOO_QUOTE_BASE = "https://finance.yahoo.com/quote";
 const DETAIL_DATA_BASE = "./data/details";
 
 const zhLevel = {
@@ -640,7 +640,9 @@ function renderTickerDetail(data, ticker) {
   if (data.fallback_reason) {
     const notice = document.createElement("p");
     notice.className = "ticker-modal-error";
-    notice.textContent = "实时详情暂不可用，以下显示本地收盘快照。";
+    notice.textContent = data.is_stale
+      ? `数据时效提示：${data.fallback_reason}`
+      : "实时详情暂不可用，以下显示本地收盘快照。";
     body.append(notice);
   }
   body.append(renderChartShell(data));
@@ -652,7 +654,11 @@ function renderTickerDetail(data, ticker) {
   if (holdings) body.append(holdings);
   const source = document.createElement("div");
   source.className = "detail-source-line";
-  source.innerHTML = `<span>数据可能延迟，仅描述市场环境，不构成投资建议。</span><a href="${DETAIL_API_BASE}/${encodeURIComponent(ticker.ticker)}" target="_blank" rel="noreferrer">MarketGrep 公开详情 API ↗</a>`;
+  const sourceUrl = ticker.ticker === "US2Y"
+    ? "https://fred.stlouisfed.org/series/DGS2"
+    : `${YAHOO_QUOTE_BASE}/${encodeURIComponent(ticker.source_symbol || ticker.ticker)}`;
+  const sourceName = ticker.ticker === "US2Y" ? "FRED DGS2" : "Yahoo Finance";
+  source.innerHTML = `<span>数据可能延迟，仅描述市场环境，不构成投资建议。</span><a href="${sourceUrl}" target="_blank" rel="noreferrer">${sourceName} ↗</a>`;
   body.append(source);
 }
 
@@ -717,7 +723,10 @@ function render(data) {
   $("#market-state").textContent = data.market_state === "open" ? "市场交易中" : "最近收盘快照";
   $("#updated-at").textContent = dateTime(data.prices_refreshed_at || data.updated_at);
   $("#fetched-at").textContent = `SNAPSHOT ${dateTime(data.fetched_at)}`;
-  $("#quality-badge").textContent = quality.toUpperCase();
+  const qualityBadge = $("#quality-badge");
+  qualityBadge.textContent = quality.toUpperCase();
+  const staleSeries = data.data_quality?.stale_series || [];
+  qualityBadge.title = staleSeries.length ? `上游数据滞后：${staleSeries.join("、")}` : "所有主要序列均为最新可用值";
   $("#temperature-score").textContent = number(score, 1);
   $("#temperature-level").textContent = level;
   $("#temperature-word").textContent = level;

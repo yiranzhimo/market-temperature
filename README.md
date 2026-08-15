@@ -4,27 +4,39 @@
 
 ## 为什么这样做
 
-MarketGrep 的启发不只是一个“温度数字”，而是把复杂市场拆成可以逐层核对的信号：广度、动量、波动率和趋势。这个版本采用原创界面，并直接标明每个读数的含义和数据出处。
+MarketGrep 的启发不只是一个“温度数字”，而是把复杂市场拆成可以逐层核对的信号：广度、动量、波动率和趋势。这个版本采用原创界面、Yahoo Finance 优先的数据管线，并直接标明每个读数的含义、公式和数据出处。
 
 ## 架构
 
 ```text
-MarketGrep 公开 API
-        │
-        ▼
-scripts/update-data.mjs ──► data/market.json
-                                  │
-                                  ▼
-                         HTML + CSS + JavaScript
-                                  │
-                                  ▼
-                            GitHub Pages
+Yahoo Finance ──────────────┐
+FRED DGS2（2年美债）────────┼─► scripts/update_yahoo.py
+Wikipedia（标普成分名单）───┘              │
+                                          ├─► data/market.json
+                                          └─► data/details/*.json
+                                                       │
+                                                       ▼
+                                             GitHub Pages 静态前端
 ```
 
 - 前端：零依赖的 HTML / CSS / JavaScript，无需打包。
-- 数据：`https://lite.marketgrep.com/api/market-overview`。
-- 自动化：GitHub Actions 每周二至周六 02:15 UTC 拉取收盘数据与 61 个标的的压缩详情快照。
-- 部署：同一工作流发布 GitHub Pages，并将每日快照提交回仓库。
+- 行情：[Yahoo Finance](https://finance.yahoo.com/)，通过 [`yfinance`](https://ericpien.github.io/yfinance/) 下载价格、波动率指数、估值、简介和 ETF 持仓。
+- 广度：从 [Wikipedia 的标普 500 成分表](https://en.wikipedia.org/wiki/List_of_S%26P_500_companies)获取成分名单，但 20/50/200 日计算所用价格全部来自 Yahoo Finance。
+- 例外：Yahoo 没有可靠的 2 年期美债收益率序列，因此使用美联储 FRED [`DGS2`](https://fred.stlouisfed.org/series/DGS2)。
+- 自动化：GitHub Actions 每周二至周六 02:15 UTC（美股前一交易日收盘后）重新计算并发布。
+- 部署：定时任务直接把新快照放入 Pages artifact，不进行每日 3 MB 的详情文件提交，避免 Git 历史膨胀。
+
+## 市场温度公式
+
+温度分数完全由本站计算，不再使用第三方黑箱分数：
+
+```text
+温度 = 50% × 广度 + 30% × 动量 + 20% × 逆向 VIX
+```
+
+- 广度：标普 500 成分股高于 20、50、200 日均线的比例，分别按 25%、35%、40% 汇总。
+- 动量：SPY、QQQ、DIA、IWM 的 20/50/200 日趋势状态与一个月平均收益。
+- 逆向 VIX：VIX ≤ 12 计为 100 分，VIX ≥ 35 计为 0 分，中间线性插值。
 
 ## 本地预览
 
@@ -41,18 +53,17 @@ python3 -m http.server 8080
 1. 新建 GitHub 仓库并把本目录推送到 `main`。
 2. 打开仓库的 **Settings → Pages**。
 3. 在 **Build and deployment** 中把 Source 设为 **GitHub Actions**。
-4. 运行一次 **Refresh data and deploy Pages** 工作流，或等待首次 `push` 自动运行。
+4. 首次 `push` 会发布仓库内快照；手动运行一次工作流可立即抓取 Yahoo 最新数据。以后每个美股交易日自动更新。
 
 ## 数据与方法边界
 
-- **事实**：MarketGrep 页面公开说明其前端为客户端 JavaScript 应用、后端提供公开 JSON API；API 响应包含 `exposure_score`、市场广度、VIX 和指数趋势等字段。
-- **来源报告**：其方法文档称市场脉动综合观察广度、动量、波动率体制与情绪，并强调不是可交易信号。
-- **未知**：`exposure_score` 的精确权重和校准公式未公开。因此本站只展示该字段，不把它包装成自行验证过的预测模型。
-- **许可**：页面的 Dataset JSON-LD 将公开数据集标为 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。本站保留来源链接与署名。
+- **事实**：本站直接通过 `yfinance` 读取 Yahoo Finance；MarketGrep 不再参与每日数据生成。
+- **事实**：2 年期美债使用美联储 H.15 经 FRED 发布的日频 `DGS2`，单位为百分比。
+- **方法**：温度公式和各项权重已在上文公开，但这些阈值是本站的解释框架，不是经验证的预测模型。
+- **限制**：`yfinance` 是非官方 Yahoo 客户端，Yahoo 可能限流、修改接口或延迟数据；项目与 Yahoo 无隶属关系，使用时应遵守 Yahoo 条款。
 - **风险提示**：本站是描述性信息面板，不构成投资建议；数据可能延迟、缺失或被上游修订。
 
 ## 下一步可演进
 
-- 用自有行情源重算 20 / 50 / 200 日市场广度，去掉上游 API 依赖。
 - 增加历史快照与“指数上涨但广度下降”的背离提示。
-- 加入全球市场、MOVE 债券波动率及跨资产相关性，但应继续分开展示，避免黑箱总分。
+- 为 Yahoo 限流准备第二行情源，但只在 Yahoo 失败时启用并明确标记。

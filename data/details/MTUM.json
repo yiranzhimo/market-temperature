@@ -1,11 +1,12 @@
 {
   "ticker": "MTUM",
-  "name": "Momentum",
+  "name": "iShares MSCI USA Momentum Factor ETF",
   "name_cn": "动量",
   "category": "Managed ETFs",
-  "updated_at": "2026-08-15T07:48:41.199326Z",
+  "updated_at": "2026-08-15T08:23:17.054750+00:00",
   "is_stale": false,
   "fallback_reason": null,
+  "data_source": "Yahoo Finance via yfinance",
   "chart": {
     "1W": [
       {
@@ -652,7 +653,7 @@
       },
       {
         "ts": "2026-06-29",
-        "close": 336
+        "close": 336.0
       },
       {
         "ts": "2026-06-30",
@@ -1662,7 +1663,7 @@
       },
       {
         "ts": "2026-06-29",
-        "close": 336
+        "close": 336.0
       },
       {
         "ts": "2026-06-30",
@@ -2556,7 +2557,7 @@
       },
       {
         "ts": "2024-10-10",
-        "close": 205
+        "close": 205.0
       },
       {
         "ts": "2024-10-16",
@@ -3006,22 +3007,18 @@
     "high_52w": 345.59,
     "low_52w": 229.42,
     "current_price": 317.21,
-    "drawdown_52w_pct": -8.21,
-    "avg_volume": 1793831,
-    "previous_close": 316.97,
+    "drawdown_52w_pct": -8.11,
+    "avg_volume": 1774327.0,
+    "previous_close": 316.03,
     "open_price": 316.37,
-    "bid_price": 316.87,
-    "bid_size": 100,
-    "ask_price": 332.94,
-    "ask_size": 200,
     "day_low": 314.93,
     "day_high": 319.46,
-    "volume": 1299500,
-    "net_assets": 25316360192,
-    "nav": 316.04,
-    "ytd_daily_total_return_pct": 19.97,
-    "beta_5y_monthly": 1.09,
-    "expense_ratio_net_pct": 15,
+    "volume": 1299500.0,
+    "net_assets": 25316360192.0,
+    "nav": 316.0366,
+    "ytd_daily_total_return_pct": 26.73,
+    "beta_5y_monthly": null,
+    "expense_ratio_net_pct": null,
     "yield_pct": 0.62
   },
   "profile": {
@@ -3039,62 +3036,62 @@
     {
       "symbol": "MU",
       "name": "Micron Technology Inc",
-      "name_cn": "美光科技",
-      "weight_pct": 5.87
+      "name_cn": null,
+      "weight_pct": 5.8736
     },
     {
       "symbol": "AMD",
       "name": "Advanced Micro Devices Inc",
-      "name_cn": "超威半导体",
-      "weight_pct": 5.11
+      "name_cn": null,
+      "weight_pct": 5.1122
     },
     {
       "symbol": "AVGO",
       "name": "Broadcom Inc",
-      "name_cn": "博通",
-      "weight_pct": 4.72
+      "name_cn": null,
+      "weight_pct": 4.7223
     },
     {
       "symbol": "INTC",
       "name": "Intel Corp",
-      "name_cn": "英特尔",
-      "weight_pct": 4.06
+      "name_cn": null,
+      "weight_pct": 4.0595
     },
     {
       "symbol": "XOM",
       "name": "ExxonMobil Holdings Corp",
-      "name_cn": "埃克森美孚",
-      "weight_pct": 3.77
+      "name_cn": null,
+      "weight_pct": 3.7682
     },
     {
       "symbol": "CAT",
       "name": "Caterpillar Inc",
-      "name_cn": "卡特彼勒",
-      "weight_pct": 3.65
+      "name_cn": null,
+      "weight_pct": 3.6543
     },
     {
       "symbol": "JNJ",
       "name": "Johnson & Johnson",
-      "name_cn": "强生",
-      "weight_pct": 3.54
+      "name_cn": null,
+      "weight_pct": 3.5375
     },
     {
       "symbol": "AMAT",
       "name": "Applied Materials Inc",
-      "name_cn": "应用材料",
-      "weight_pct": 3.1
+      "name_cn": null,
+      "weight_pct": 3.1049
     },
     {
       "symbol": "LRCX",
       "name": "Lam Research Corp",
-      "name_cn": "拉姆研究",
-      "weight_pct": 3.09
+      "name_cn": null,
+      "weight_pct": 3.0945
     },
     {
       "symbol": "GEV",
       "name": "GE Vernova Inc",
-      "name_cn": "",
-      "weight_pct": 3.07
+      "name_cn": null,
+      "weight_pct": 3.0715
     }
   ]
 }

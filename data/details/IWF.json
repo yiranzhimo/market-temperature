@@ -1,11 +1,12 @@
 {
   "ticker": "IWF",
-  "name": "Russell 1000 Growth",
+  "name": "iShares Russell 1000 Growth ETF",
   "name_cn": "成长风格",
   "category": "Managed ETFs",
-  "updated_at": "2026-08-15T07:48:41.945304Z",
+  "updated_at": "2026-08-15T08:23:17.078383+00:00",
   "is_stale": false,
   "fallback_reason": null,
+  "data_source": "Yahoo Finance via yfinance",
   "chart": {
     "1W": [
       {
@@ -556,7 +557,7 @@
       },
       {
         "ts": "2026-05-22",
-        "close": 125
+        "close": 125.0
       },
       {
         "ts": "2026-05-26",
@@ -668,7 +669,7 @@
       },
       {
         "ts": "2026-07-06",
-        "close": 123
+        "close": 123.0
       },
       {
         "ts": "2026-07-07",
@@ -1566,7 +1567,7 @@
       },
       {
         "ts": "2026-05-22",
-        "close": 125
+        "close": 125.0
       },
       {
         "ts": "2026-05-26",
@@ -1678,7 +1679,7 @@
       },
       {
         "ts": "2026-07-06",
-        "close": 123
+        "close": 123.0
       },
       {
         "ts": "2026-07-07",
@@ -1932,7 +1933,7 @@
       },
       {
         "ts": "2022-03-03",
-        "close": 66
+        "close": 66.0
       },
       {
         "ts": "2022-03-10",
@@ -2968,7 +2969,7 @@
       },
       {
         "ts": "2026-07-06",
-        "close": 123
+        "close": 123.0
       },
       {
         "ts": "2026-07-10",
@@ -3006,26 +3007,22 @@
     "high_52w": 129.14,
     "low_52w": 102.23,
     "current_price": 125.29,
-    "drawdown_52w_pct": -2.98,
-    "avg_volume": 3000720,
-    "previous_close": 126.08,
+    "drawdown_52w_pct": -2.7,
+    "avg_volume": 4899514.0,
+    "previous_close": 125.66,
     "open_price": 125.92,
-    "bid_price": 122.6,
-    "bid_size": 5920,
-    "ask_price": 125.28,
-    "ask_size": 240,
     "day_low": 124.99,
     "day_high": 125.99,
-    "volume": 2217200,
-    "net_assets": 121217597000,
-    "nav": 125.29,
-    "ytd_daily_total_return_pct": 19.69,
-    "beta_5y_monthly": 1.21,
-    "expense_ratio_net_pct": 18,
-    "yield_pct": 1.21
+    "volume": 2217200.0,
+    "net_assets": 121217597440.0,
+    "nav": 125.6534,
+    "ytd_daily_total_return_pct": 5.89,
+    "beta_5y_monthly": null,
+    "expense_ratio_net_pct": null,
+    "yield_pct": 0.36
   },
   "profile": {
-    "description": null,
+    "description": "The underlying index is a subset of the Russell 1000® Index, which measures the performance of the large- and mid-capitalization sector of the U.S. equity market, as defined by Russell. BFA uses a representative sampling indexing strategy to manage the fund. It is non-diversified.",
     "sector": null,
     "industry": null,
     "country": null,
@@ -3039,62 +3036,62 @@
     {
       "symbol": "NVDA",
       "name": "NVIDIA Corp",
-      "name_cn": "英伟达",
-      "weight_pct": 14.57
+      "name_cn": null,
+      "weight_pct": 14.5712
     },
     {
       "symbol": "AAPL",
       "name": "Apple Inc",
-      "name_cn": "苹果",
-      "weight_pct": 7.53
+      "name_cn": null,
+      "weight_pct": 7.5286
     },
     {
       "symbol": "GOOGL",
       "name": "Alphabet Inc Class A",
-      "name_cn": "谷歌 A",
-      "weight_pct": 6.46
+      "name_cn": null,
+      "weight_pct": 6.4567
     },
     {
       "symbol": "AVGO",
       "name": "Broadcom Inc",
-      "name_cn": "博通",
-      "weight_pct": 5.63
+      "name_cn": null,
+      "weight_pct": 5.6349
     },
     {
       "symbol": "MSFT",
       "name": "Microsoft Corp",
-      "name_cn": "微软",
-      "weight_pct": 5.37
+      "name_cn": null,
+      "weight_pct": 5.3713
     },
     {
       "symbol": "GOOG",
       "name": "Alphabet Inc Class C",
-      "name_cn": "谷歌 C",
-      "weight_pct": 5.28
+      "name_cn": null,
+      "weight_pct": 5.2764
     },
     {
       "symbol": "META",
       "name": "Meta Platforms Inc Class A",
-      "name_cn": "Meta 平台",
-      "weight_pct": 3.12
+      "name_cn": null,
+      "weight_pct": 3.1152
     },
     {
       "symbol": "MU",
       "name": "Micron Technology Inc",
-      "name_cn": "美光科技",
-      "weight_pct": 2.89
+      "name_cn": null,
+      "weight_pct": 2.8868
     },
     {
       "symbol": "LLY",
       "name": "Eli Lilly and Co",
-      "name_cn": "礼来",
-      "weight_pct": 2.85
+      "name_cn": null,
+      "weight_pct": 2.8538
     },
     {
       "symbol": "TSLA",
       "name": "Tesla Inc",
-      "name_cn": "特斯拉",
-      "weight_pct": 2.83
+      "name_cn": null,
+      "weight_pct": 2.8287
     }
   ]
 }

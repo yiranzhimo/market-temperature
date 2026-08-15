@@ -1,11 +1,12 @@
 {
   "ticker": "IAI",
-  "name": "Brokers",
+  "name": "iShares U.S. Broker-Dealers & Securities Exchanges ETF",
   "name_cn": "券商",
   "category": "Industries",
-  "updated_at": "2026-08-15T07:48:35.656405Z",
+  "updated_at": "2026-08-15T08:23:16.691533+00:00",
   "is_stale": false,
   "fallback_reason": null,
+  "data_source": "Yahoo Finance via yfinance",
   "chart": {
     "1W": [
       {
@@ -88,7 +89,7 @@
       },
       {
         "ts": "2026-08-04",
-        "close": 189
+        "close": 189.0
       },
       {
         "ts": "2026-08-05",
@@ -130,7 +131,7 @@
       },
       {
         "ts": "2026-08-04",
-        "close": 189
+        "close": 189.0
       },
       {
         "ts": "2026-08-05",
@@ -596,7 +597,7 @@
       },
       {
         "ts": "2026-06-08",
-        "close": 180
+        "close": 180.0
       },
       {
         "ts": "2026-06-09",
@@ -752,7 +753,7 @@
       },
       {
         "ts": "2026-08-04",
-        "close": 189
+        "close": 189.0
       },
       {
         "ts": "2026-08-05",
@@ -882,7 +883,7 @@
       },
       {
         "ts": "2025-09-17",
-        "close": 177
+        "close": 177.0
       },
       {
         "ts": "2025-09-18",
@@ -1606,7 +1607,7 @@
       },
       {
         "ts": "2026-06-08",
-        "close": 180
+        "close": 180.0
       },
       {
         "ts": "2026-06-09",
@@ -1762,7 +1763,7 @@
       },
       {
         "ts": "2026-08-04",
-        "close": 189
+        "close": 189.0
       },
       {
         "ts": "2026-08-05",
@@ -2128,7 +2129,7 @@
       },
       {
         "ts": "2022-12-27",
-        "close": 96
+        "close": 96.0
       },
       {
         "ts": "2023-01-03",
@@ -2988,7 +2989,7 @@
       },
       {
         "ts": "2026-08-04",
-        "close": 189
+        "close": 189.0
       },
       {
         "ts": "2026-08-10",
@@ -3006,22 +3007,18 @@
     "high_52w": 196.44,
     "low_52w": 157.78,
     "current_price": 191.17,
-    "drawdown_52w_pct": -2.68,
-    "avg_volume": 92485,
-    "previous_close": 192.02,
+    "drawdown_52w_pct": -2.62,
+    "avg_volume": 91003.0,
+    "previous_close": 192.01,
     "open_price": 191.81,
-    "bid_price": 190,
-    "bid_size": 100,
-    "ask_price": 191.39,
-    "ask_size": 100,
     "day_low": 190.58,
     "day_high": 191.81,
-    "volume": 33800,
-    "net_assets": 1350053504,
-    "nav": 192.05,
-    "ytd_daily_total_return_pct": 4.51,
-    "beta_5y_monthly": 1,
-    "expense_ratio_net_pct": 37,
+    "volume": 33800.0,
+    "net_assets": 1350053504.0,
+    "nav": 192.0501,
+    "ytd_daily_total_return_pct": 6.58,
+    "beta_5y_monthly": null,
+    "expense_ratio_net_pct": null,
     "yield_pct": 1.1
   },
   "profile": {
@@ -3039,62 +3036,62 @@
     {
       "symbol": "GS",
       "name": "The Goldman Sachs Group Inc",
-      "name_cn": "高盛",
-      "weight_pct": 19.51
+      "name_cn": null,
+      "weight_pct": 19.5101
     },
     {
       "symbol": "MS",
       "name": "Morgan Stanley",
-      "name_cn": "摩根士丹利",
-      "weight_pct": 16.38
+      "name_cn": null,
+      "weight_pct": 16.3806
     },
     {
       "symbol": "SCHW",
       "name": "Charles Schwab Corp",
-      "name_cn": "嘉信理财",
-      "weight_pct": 9.25
+      "name_cn": null,
+      "weight_pct": 9.2513
     },
     {
       "symbol": "ICE",
       "name": "Intercontinental Exchange Inc",
-      "name_cn": "洲际交易所",
-      "weight_pct": 4.68
+      "name_cn": null,
+      "weight_pct": 4.6849
     },
     {
       "symbol": "MCO",
       "name": "Moodys Corp",
-      "name_cn": "穆迪",
-      "weight_pct": 4.58
+      "name_cn": null,
+      "weight_pct": 4.5767
     },
     {
       "symbol": "CME",
       "name": "CME Group Inc Class A",
-      "name_cn": "芝商所",
-      "weight_pct": 4.38
+      "name_cn": null,
+      "weight_pct": 4.377
     },
     {
       "symbol": "HOOD",
       "name": "Robinhood Markets Inc Class A",
-      "name_cn": "Robinhood",
-      "weight_pct": 4.32
+      "name_cn": null,
+      "weight_pct": 4.3223
     },
     {
       "symbol": "SPGI",
       "name": "S&P Global Inc",
-      "name_cn": "标普全球",
-      "weight_pct": 4.17
+      "name_cn": null,
+      "weight_pct": 4.1656
     },
     {
       "symbol": "NDAQ",
       "name": "Nasdaq Inc",
-      "name_cn": "",
-      "weight_pct": 3.79
+      "name_cn": null,
+      "weight_pct": 3.7861
     },
     {
       "symbol": "MSCI",
       "name": "MSCI Inc",
-      "name_cn": "MSCI",
-      "weight_pct": 3.75
+      "name_cn": null,
+      "weight_pct": 3.7479
     }
   ]
 }

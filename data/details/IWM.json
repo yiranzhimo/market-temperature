@@ -1,11 +1,12 @@
 {
   "ticker": "IWM",
-  "name": "Russell 2000",
+  "name": "iShares Russell 2000 ETF",
   "name_cn": "罗素2000",
   "category": "Market",
-  "updated_at": "2026-08-15T07:48:30.968846Z",
+  "updated_at": "2026-08-15T08:23:16.176053+00:00",
   "is_stale": false,
   "fallback_reason": null,
+  "data_source": "Yahoo Finance via yfinance",
   "chart": {
     "1W": [
       {
@@ -408,7 +409,7 @@
       },
       {
         "ts": "2026-03-31",
-        "close": 248
+        "close": 248.0
       },
       {
         "ts": "2026-04-01",
@@ -544,7 +545,7 @@
       },
       {
         "ts": "2026-05-19",
-        "close": 273
+        "close": 273.0
       },
       {
         "ts": "2026-05-20",
@@ -1418,7 +1419,7 @@
       },
       {
         "ts": "2026-03-31",
-        "close": 248
+        "close": 248.0
       },
       {
         "ts": "2026-04-01",
@@ -1554,7 +1555,7 @@
       },
       {
         "ts": "2026-05-19",
-        "close": 273
+        "close": 273.0
       },
       {
         "ts": "2026-05-20",
@@ -2440,7 +2441,7 @@
       },
       {
         "ts": "2024-04-17",
-        "close": 193
+        "close": 193.0
       },
       {
         "ts": "2024-04-23",
@@ -3006,22 +3007,18 @@
     "high_52w": 305.18,
     "low_52w": 223.69,
     "current_price": 305.09,
-    "drawdown_52w_pct": -0.03,
-    "avg_volume": 24674268,
-    "previous_close": 303.33,
+    "drawdown_52w_pct": 0.0,
+    "avg_volume": 24661722.0,
+    "previous_close": 303.5,
     "open_price": 303.28,
-    "bid_price": 304.77,
-    "bid_size": 40,
-    "ask_price": 304.87,
-    "ask_size": 1400,
     "day_low": 302.74,
     "day_high": 305.18,
-    "volume": 13150100,
-    "net_assets": 80105422848,
-    "nav": 303.4,
-    "ytd_daily_total_return_pct": 18.77,
-    "beta_5y_monthly": 1.12,
-    "expense_ratio_net_pct": 19,
+    "volume": 13150100.0,
+    "net_assets": 80105422848.0,
+    "nav": 303.3986,
+    "ytd_daily_total_return_pct": 23.94,
+    "beta_5y_monthly": null,
+    "expense_ratio_net_pct": null,
     "yield_pct": 0.91
   },
   "profile": {
@@ -3039,62 +3036,62 @@
     {
       "symbol": "MOG-A",
       "name": "Moog Inc Class A",
-      "name_cn": "",
-      "weight_pct": 0.36
+      "name_cn": null,
+      "weight_pct": 0.3598
     },
     {
       "symbol": "HUT",
       "name": "Hut 8 Corp",
-      "name_cn": "Hut 8",
-      "weight_pct": 0.36
+      "name_cn": null,
+      "weight_pct": 0.3586
     },
     {
       "symbol": "UMBF",
       "name": "UMB Financial Corp",
-      "name_cn": "",
-      "weight_pct": 0.35
+      "name_cn": null,
+      "weight_pct": 0.3508
     },
     {
       "symbol": "CYTK",
       "name": "Cytokinetics Inc",
-      "name_cn": "",
-      "weight_pct": 0.33
+      "name_cn": null,
+      "weight_pct": 0.3277
     },
     {
       "symbol": "VSAT",
       "name": "Viasat Inc",
-      "name_cn": "",
-      "weight_pct": 0.31
+      "name_cn": null,
+      "weight_pct": 0.3146
     },
     {
       "symbol": "BTSG",
       "name": "BrightSpring Health Services Inc",
-      "name_cn": "",
-      "weight_pct": 0.31
+      "name_cn": null,
+      "weight_pct": 0.3144
     },
     {
       "symbol": "GKOS",
       "name": "Glaukos Corp",
-      "name_cn": "",
-      "weight_pct": 0.31
+      "name_cn": null,
+      "weight_pct": 0.3091
     },
     {
       "symbol": "CTRE",
       "name": "CareTrust REIT Inc",
-      "name_cn": "",
-      "weight_pct": 0.31
+      "name_cn": null,
+      "weight_pct": 0.3068
     },
     {
       "symbol": "ONB",
       "name": "Old National Bancorp",
-      "name_cn": "",
-      "weight_pct": 0.3
+      "name_cn": null,
+      "weight_pct": 0.3046
     },
     {
       "symbol": "EAT",
       "name": "Brinker International Inc",
-      "name_cn": "",
-      "weight_pct": 0.3
+      "name_cn": null,
+      "weight_pct": 0.2987
     }
   ]
 }

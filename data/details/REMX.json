@@ -1,11 +1,12 @@
 {
   "ticker": "REMX",
-  "name": "Rare Earths",
+  "name": "VanEck Rare Earth and Strategic Metals ETF",
   "name_cn": "稀土",
   "category": "Industries",
-  "updated_at": "2026-08-15T07:48:41.202519Z",
+  "updated_at": "2026-08-15T08:23:17.006533+00:00",
   "is_stale": false,
   "fallback_reason": null,
+  "data_source": "Yahoo Finance via yfinance",
   "chart": {
     "1W": [
       {
@@ -300,7 +301,7 @@
       },
       {
         "ts": "2026-02-20",
-        "close": 89
+        "close": 89.0
       },
       {
         "ts": "2026-02-23",
@@ -408,7 +409,7 @@
       },
       {
         "ts": "2026-03-31",
-        "close": 88
+        "close": 88.0
       },
       {
         "ts": "2026-04-01",
@@ -588,7 +589,7 @@
       },
       {
         "ts": "2026-06-04",
-        "close": 97
+        "close": 97.0
       },
       {
         "ts": "2026-06-05",
@@ -1098,7 +1099,7 @@
       },
       {
         "ts": "2025-12-03",
-        "close": 73
+        "close": 73.0
       },
       {
         "ts": "2025-12-04",
@@ -1170,7 +1171,7 @@
       },
       {
         "ts": "2025-12-30",
-        "close": 74
+        "close": 74.0
       },
       {
         "ts": "2025-12-31",
@@ -1310,7 +1311,7 @@
       },
       {
         "ts": "2026-02-20",
-        "close": 89
+        "close": 89.0
       },
       {
         "ts": "2026-02-23",
@@ -1418,7 +1419,7 @@
       },
       {
         "ts": "2026-03-31",
-        "close": 88
+        "close": 88.0
       },
       {
         "ts": "2026-04-01",
@@ -1598,7 +1599,7 @@
       },
       {
         "ts": "2026-06-04",
-        "close": 97
+        "close": 97.0
       },
       {
         "ts": "2026-06-05",
@@ -2264,7 +2265,7 @@
       },
       {
         "ts": "2023-07-25",
-        "close": 83
+        "close": 83.0
       },
       {
         "ts": "2023-07-31",
@@ -3006,22 +3007,18 @@
     "high_52w": 111.55,
     "low_52w": 56.01,
     "current_price": 78.55,
-    "drawdown_52w_pct": -29.58,
-    "avg_volume": 823804,
-    "previous_close": 76.5,
+    "drawdown_52w_pct": -28.28,
+    "avg_volume": 833686.0,
+    "previous_close": 76.13,
     "open_price": 76.99,
-    "bid_price": 77.42,
-    "bid_size": 500,
-    "ask_price": 79,
-    "ask_size": 700,
     "day_low": 76.99,
     "day_high": 78.96,
-    "volume": 570700,
-    "net_assets": 1900761984,
+    "volume": 570700.0,
+    "net_assets": 1900761984.0,
     "nav": 76.46,
-    "ytd_daily_total_return_pct": -10.69,
-    "beta_5y_monthly": 1.28,
-    "expense_ratio_net_pct": 53,
+    "ytd_daily_total_return_pct": 6.26,
+    "beta_5y_monthly": null,
+    "expense_ratio_net_pct": null,
     "yield_pct": 1.98
   },
   "profile": {
@@ -3039,62 +3036,62 @@
     {
       "symbol": "ALB",
       "name": "Albemarle Corp",
-      "name_cn": "雅保",
-      "weight_pct": 8.06
+      "name_cn": null,
+      "weight_pct": 8.0592
     },
     {
       "symbol": "PLS.AX",
       "name": "PLS Group Ltd",
-      "name_cn": "",
-      "weight_pct": 7.53
+      "name_cn": null,
+      "weight_pct": 7.5266
     },
     {
       "symbol": "600111.SS",
       "name": "China Northern Rare Earth (Group) High-Tech Co Ltd Class A",
-      "name_cn": "",
-      "weight_pct": 7.42
+      "name_cn": null,
+      "weight_pct": 7.4227
     },
     {
       "symbol": "LYC.AX",
       "name": "Lynas Rare Earths Ltd",
-      "name_cn": "",
-      "weight_pct": 6.82
+      "name_cn": null,
+      "weight_pct": 6.8171
     },
     {
       "symbol": "MP",
       "name": "MP Materials Corp Ordinary Shares - Class A",
-      "name_cn": "",
-      "weight_pct": 5.89
+      "name_cn": null,
+      "weight_pct": 5.8897
     },
     {
       "symbol": "SQM",
       "name": "Sociedad Quimica Y Minera De Chile SA ADR",
-      "name_cn": "",
-      "weight_pct": 5.8
+      "name_cn": null,
+      "weight_pct": 5.8043
     },
     {
       "symbol": "601958.SS",
       "name": "Jinduicheng Molybdenum Co Ltd Class A",
-      "name_cn": "",
-      "weight_pct": 5.61
+      "name_cn": null,
+      "weight_pct": 5.6141
     },
     {
       "symbol": "600549.SS",
       "name": "Xiamen Tungsten Co Ltd Class A",
-      "name_cn": "",
-      "weight_pct": 4.98
+      "name_cn": null,
+      "weight_pct": 4.9837
     },
     {
       "symbol": "ALM",
       "name": "Almonty Industries Inc",
-      "name_cn": "",
-      "weight_pct": 4.32
+      "name_cn": null,
+      "weight_pct": 4.3228
     },
     {
       "symbol": "01772",
       "name": "Ganfeng Lithium Group Co Ltd",
-      "name_cn": "",
-      "weight_pct": 3.89
+      "name_cn": null,
+      "weight_pct": 3.8882
     }
   ]
 }

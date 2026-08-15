@@ -1,11 +1,12 @@
 {
   "ticker": "KBWB",
-  "name": "Banking",
+  "name": "Invesco KBW Bank ETF",
   "name_cn": "银行",
   "category": "Industries",
-  "updated_at": "2026-08-15T07:48:35.904491Z",
+  "updated_at": "2026-08-15T08:23:16.668575+00:00",
   "is_stale": false,
   "fallback_reason": null,
+  "data_source": "Yahoo Finance via yfinance",
   "chart": {
     "1W": [
       {
@@ -392,7 +393,7 @@
       },
       {
         "ts": "2026-03-25",
-        "close": 79
+        "close": 79.0
       },
       {
         "ts": "2026-03-26",
@@ -938,7 +939,7 @@
       },
       {
         "ts": "2025-10-07",
-        "close": 77
+        "close": 77.0
       },
       {
         "ts": "2025-10-08",
@@ -1010,7 +1011,7 @@
       },
       {
         "ts": "2025-10-31",
-        "close": 77
+        "close": 77.0
       },
       {
         "ts": "2025-11-03",
@@ -1050,7 +1051,7 @@
       },
       {
         "ts": "2025-11-14",
-        "close": 77
+        "close": 77.0
       },
       {
         "ts": "2025-11-17",
@@ -1402,7 +1403,7 @@
       },
       {
         "ts": "2026-03-25",
-        "close": 79
+        "close": 79.0
       },
       {
         "ts": "2026-03-26",
@@ -1920,7 +1921,7 @@
       },
       {
         "ts": "2022-02-14",
-        "close": 72
+        "close": 72.0
       },
       {
         "ts": "2022-02-18",
@@ -2212,7 +2213,7 @@
       },
       {
         "ts": "2023-05-04",
-        "close": 37
+        "close": 37.0
       },
       {
         "ts": "2023-05-10",
@@ -2424,7 +2425,7 @@
       },
       {
         "ts": "2024-03-22",
-        "close": 52
+        "close": 52.0
       },
       {
         "ts": "2024-03-28",
@@ -2792,7 +2793,7 @@
       },
       {
         "ts": "2025-10-07",
-        "close": 77
+        "close": 77.0
       },
       {
         "ts": "2025-10-13",
@@ -3006,22 +3007,18 @@
     "high_52w": 100.06,
     "low_52w": 72.96,
     "current_price": 99.69,
-    "drawdown_52w_pct": -0.37,
-    "avg_volume": 1724045,
+    "drawdown_52w_pct": 0.0,
+    "avg_volume": 1692198.0,
     "previous_close": 99.21,
     "open_price": 99.25,
-    "bid_price": 98.7,
-    "bid_size": 27,
-    "ask_price": 99.6,
-    "ask_size": 27,
     "day_low": 98.8,
     "day_high": 99.88,
-    "volume": 634500,
-    "net_assets": 6696758784,
+    "volume": 634500.0,
+    "net_assets": 6696758784.0,
     "nav": 99.21,
-    "ytd_daily_total_return_pct": 15.26,
-    "beta_5y_monthly": 1.08,
-    "expense_ratio_net_pct": 35,
+    "ytd_daily_total_return_pct": 18.27,
+    "beta_5y_monthly": null,
+    "expense_ratio_net_pct": null,
     "yield_pct": 1.93
   },
   "profile": {
@@ -3039,62 +3036,62 @@
     {
       "symbol": "BAC",
       "name": "Bank of America Corp",
-      "name_cn": "美国银行",
-      "weight_pct": 8.67
+      "name_cn": null,
+      "weight_pct": 8.6727
     },
     {
       "symbol": "JPM",
       "name": "JPMorgan Chase & Co",
-      "name_cn": "摩根大通",
-      "weight_pct": 8.49
+      "name_cn": null,
+      "weight_pct": 8.4907
     },
     {
       "symbol": "WFC",
       "name": "Wells Fargo & Co",
-      "name_cn": "富国银行",
-      "weight_pct": 8.05
+      "name_cn": null,
+      "weight_pct": 8.0538
     },
     {
       "symbol": "MS",
       "name": "Morgan Stanley",
-      "name_cn": "摩根士丹利",
-      "weight_pct": 7.33
+      "name_cn": null,
+      "weight_pct": 7.3262
     },
     {
       "symbol": "GS",
       "name": "The Goldman Sachs Group Inc",
-      "name_cn": "高盛",
-      "weight_pct": 7.17
+      "name_cn": null,
+      "weight_pct": 7.1728
     },
     {
       "symbol": "STT",
       "name": "State Street Corp",
-      "name_cn": "",
-      "weight_pct": 4.27
+      "name_cn": null,
+      "weight_pct": 4.2733
     },
     {
       "symbol": "USB",
       "name": "U.S. Bancorp",
-      "name_cn": "美国合众银行",
-      "weight_pct": 4.15
+      "name_cn": null,
+      "weight_pct": 4.1487
     },
     {
       "symbol": "FITB",
       "name": "Fifth Third Bancorp",
-      "name_cn": "",
-      "weight_pct": 4.09
+      "name_cn": null,
+      "weight_pct": 4.0867
     },
     {
       "symbol": "PNC",
       "name": "PNC Financial Services Group Inc",
-      "name_cn": "PNC 金融",
-      "weight_pct": 4.08
+      "name_cn": null,
+      "weight_pct": 4.0812
     },
     {
       "symbol": "BNY",
       "name": "Bank of New York Mellon Corp",
-      "name_cn": "纽约梅隆银行",
-      "weight_pct": 4.05
+      "name_cn": null,
+      "weight_pct": 4.0494
     }
   ]
 }

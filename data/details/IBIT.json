@@ -1,11 +1,12 @@
 {
   "ticker": "IBIT",
-  "name": "Bitcoin",
+  "name": "iShares Bitcoin Trust ETF",
   "name_cn": "比特币",
   "category": "Others",
-  "updated_at": "2026-08-15T07:48:45.284924Z",
+  "updated_at": "2026-08-15T08:23:17.351976+00:00",
   "is_stale": false,
-  "fallback_reason": "Top holdings are unavailable from the current upstream source.",
+  "fallback_reason": null,
+  "data_source": "Yahoo Finance via yfinance",
   "chart": {
     "1W": [
       {
@@ -72,7 +73,7 @@
       },
       {
         "ts": "2026-07-29",
-        "close": 36
+        "close": 36.0
       },
       {
         "ts": "2026-07-30",
@@ -204,7 +205,7 @@
       },
       {
         "ts": "2026-01-15",
-        "close": 54
+        "close": 54.0
       },
       {
         "ts": "2026-01-16",
@@ -552,7 +553,7 @@
       },
       {
         "ts": "2026-05-21",
-        "close": 44
+        "close": 44.0
       },
       {
         "ts": "2026-05-22",
@@ -584,7 +585,7 @@
       },
       {
         "ts": "2026-06-03",
-        "close": 37
+        "close": 37.0
       },
       {
         "ts": "2026-06-04",
@@ -660,7 +661,7 @@
       },
       {
         "ts": "2026-07-01",
-        "close": 34
+        "close": 34.0
       },
       {
         "ts": "2026-07-02",
@@ -736,7 +737,7 @@
       },
       {
         "ts": "2026-07-29",
-        "close": 36
+        "close": 36.0
       },
       {
         "ts": "2026-07-30",
@@ -918,7 +919,7 @@
       },
       {
         "ts": "2025-09-30",
-        "close": 65
+        "close": 65.0
       },
       {
         "ts": "2025-10-01",
@@ -1214,7 +1215,7 @@
       },
       {
         "ts": "2026-01-15",
-        "close": 54
+        "close": 54.0
       },
       {
         "ts": "2026-01-16",
@@ -1562,7 +1563,7 @@
       },
       {
         "ts": "2026-05-21",
-        "close": 44
+        "close": 44.0
       },
       {
         "ts": "2026-05-22",
@@ -1594,7 +1595,7 @@
       },
       {
         "ts": "2026-06-03",
-        "close": 37
+        "close": 37.0
       },
       {
         "ts": "2026-06-04",
@@ -1670,7 +1671,7 @@
       },
       {
         "ts": "2026-07-01",
-        "close": 34
+        "close": 34.0
       },
       {
         "ts": "2026-07-02",
@@ -1746,7 +1747,7 @@
       },
       {
         "ts": "2026-07-29",
-        "close": 36
+        "close": 36.0
       },
       {
         "ts": "2026-07-30",
@@ -1912,7 +1913,7 @@
       },
       {
         "ts": "2024-04-10",
-        "close": 40
+        "close": 40.0
       },
       {
         "ts": "2024-04-12",
@@ -2016,7 +2017,7 @@
       },
       {
         "ts": "2024-07-01",
-        "close": 36
+        "close": 36.0
       },
       {
         "ts": "2024-07-03",
@@ -2592,7 +2593,7 @@
       },
       {
         "ts": "2025-09-30",
-        "close": 65
+        "close": 65.0
       },
       {
         "ts": "2025-10-02",
@@ -2728,7 +2729,7 @@
       },
       {
         "ts": "2026-01-15",
-        "close": 54
+        "close": 54.0
       },
       {
         "ts": "2026-01-20",
@@ -2904,7 +2905,7 @@
       },
       {
         "ts": "2026-06-03",
-        "close": 37
+        "close": 37.0
       },
       {
         "ts": "2026-06-05",
@@ -3006,23 +3007,19 @@
     "high_52w": 71.82,
     "low_52w": 32.84,
     "current_price": 35.63,
-    "drawdown_52w_pct": -50.39,
-    "avg_volume": 43450419,
-    "previous_close": 35.92,
+    "drawdown_52w_pct": -50.02,
+    "avg_volume": 43075294.0,
+    "previous_close": 35.88,
     "open_price": 35.51,
-    "bid_price": 36.71,
-    "bid_size": 31,
-    "ask_price": 36.73,
-    "ask_size": 30,
-    "day_low": 35.37,
-    "day_high": 35.79,
-    "volume": 23450000,
-    "net_assets": 46523912192,
-    "nav": 35.87,
-    "ytd_daily_total_return_pct": -28,
+    "day_low": 35.365,
+    "day_high": 35.788,
+    "volume": 23450000.0,
+    "net_assets": 46523912192.0,
+    "nav": 35.8715,
+    "ytd_daily_total_return_pct": -28.24,
     "beta_5y_monthly": null,
-    "expense_ratio_net_pct": 25,
-    "yield_pct": 0
+    "expense_ratio_net_pct": null,
+    "yield_pct": 0.0
   },
   "profile": {
     "description": "The shares are intended to constitute a simple means of making an investment similar to an investment in bitcoin rather than by acquiring, holding and trading bitcoin directly on a peer-to-peer or other basis or via a digital asset exchange. The fund is non-diversified.",

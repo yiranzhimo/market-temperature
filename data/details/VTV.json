@@ -1,11 +1,12 @@
 {
   "ticker": "VTV",
-  "name": "Value",
+  "name": "Vanguard Morningstar Value ETF",
   "name_cn": "价值风格",
   "category": "Managed ETFs",
-  "updated_at": "2026-08-15T07:48:41.297564Z",
+  "updated_at": "2026-08-15T08:23:17.101755+00:00",
   "is_stale": false,
   "fallback_reason": null,
+  "data_source": "Yahoo Finance via yfinance",
   "chart": {
     "1W": [
       {
@@ -84,7 +85,7 @@
       },
       {
         "ts": "2026-08-03",
-        "close": 221
+        "close": 221.0
       },
       {
         "ts": "2026-08-04",
@@ -126,7 +127,7 @@
     "MTD": [
       {
         "ts": "2026-08-03",
-        "close": 221
+        "close": 221.0
       },
       {
         "ts": "2026-08-04",
@@ -356,7 +357,7 @@
       },
       {
         "ts": "2026-03-12",
-        "close": 197
+        "close": 197.0
       },
       {
         "ts": "2026-03-13",
@@ -748,7 +749,7 @@
       },
       {
         "ts": "2026-08-03",
-        "close": 221
+        "close": 221.0
       },
       {
         "ts": "2026-08-04",
@@ -1002,7 +1003,7 @@
       },
       {
         "ts": "2025-10-29",
-        "close": 186
+        "close": 186.0
       },
       {
         "ts": "2025-10-30",
@@ -1366,7 +1367,7 @@
       },
       {
         "ts": "2026-03-12",
-        "close": 197
+        "close": 197.0
       },
       {
         "ts": "2026-03-13",
@@ -1758,7 +1759,7 @@
       },
       {
         "ts": "2026-08-03",
-        "close": 221
+        "close": 221.0
       },
       {
         "ts": "2026-08-04",
@@ -2476,7 +2477,7 @@
       },
       {
         "ts": "2024-06-11",
-        "close": 160
+        "close": 160.0
       },
       {
         "ts": "2024-06-17",
@@ -3004,24 +3005,20 @@
     "trailing_pe": 22.26,
     "forward_pe": null,
     "high_52w": 227.69,
-    "low_52w": 180,
+    "low_52w": 179.46,
     "current_price": 227.51,
-    "drawdown_52w_pct": -0.08,
-    "avg_volume": 2920767,
-    "previous_close": 227.42,
+    "drawdown_52w_pct": 0.0,
+    "avg_volume": 2899598.0,
+    "previous_close": 227.05,
     "open_price": 227.41,
-    "bid_price": 227,
-    "bid_size": 700,
-    "ask_price": 227.68,
-    "ask_size": 400,
-    "day_low": 227,
+    "day_low": 227.0,
     "day_high": 227.69,
-    "volume": 2027800,
-    "net_assets": 256410894336,
+    "volume": 2027800.0,
+    "net_assets": 256410894336.0,
     "nav": 227.01,
-    "ytd_daily_total_return_pct": 16.34,
-    "beta_5y_monthly": 0.7,
-    "expense_ratio_net_pct": 3,
+    "ytd_daily_total_return_pct": 19.12,
+    "beta_5y_monthly": null,
+    "expense_ratio_net_pct": null,
     "yield_pct": 1.86
   },
   "profile": {
@@ -3039,62 +3036,62 @@
     {
       "symbol": "MU",
       "name": "Micron Technology Inc",
-      "name_cn": "美光科技",
-      "weight_pct": 4.85
+      "name_cn": null,
+      "weight_pct": 4.8492
     },
     {
       "symbol": "JPM",
       "name": "JPMorgan Chase & Co",
-      "name_cn": "摩根大通",
-      "weight_pct": 3.04
+      "name_cn": null,
+      "weight_pct": 3.044
     },
     {
       "symbol": "BRK-B",
       "name": "Berkshire Hathaway Inc Class B",
-      "name_cn": "伯克希尔哈撒韦 B",
-      "weight_pct": 2.93
+      "name_cn": null,
+      "weight_pct": 2.9343
     },
     {
       "symbol": "JNJ",
       "name": "Johnson & Johnson",
-      "name_cn": "强生",
-      "weight_pct": 2.28
+      "name_cn": null,
+      "weight_pct": 2.2773
     },
     {
       "symbol": "XOM",
       "name": "ExxonMobil Holdings Corp",
-      "name_cn": "埃克森美孚",
-      "weight_pct": 2.11
+      "name_cn": null,
+      "weight_pct": 2.1108
     },
     {
       "symbol": "WMT",
       "name": "Walmart Inc",
-      "name_cn": "沃尔玛",
-      "weight_pct": 1.85
+      "name_cn": null,
+      "weight_pct": 1.8496
     },
     {
       "symbol": "CAT",
       "name": "Caterpillar Inc",
-      "name_cn": "卡特彼勒",
-      "weight_pct": 1.83
+      "name_cn": null,
+      "weight_pct": 1.8272
     },
     {
       "symbol": "ABBV",
       "name": "AbbVie Inc",
-      "name_cn": "艾伯维",
-      "weight_pct": 1.66
+      "name_cn": null,
+      "weight_pct": 1.6561
     },
     {
       "symbol": "CSCO",
       "name": "Cisco Systems Inc",
-      "name_cn": "思科",
-      "weight_pct": 1.55
+      "name_cn": null,
+      "weight_pct": 1.5521
     },
     {
       "symbol": "UNH",
       "name": "UnitedHealth Group Inc",
-      "name_cn": "联合健康",
-      "weight_pct": 1.41
+      "name_cn": null,
+      "weight_pct": 1.4061
     }
   ]
 }

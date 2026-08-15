@@ -1,11 +1,12 @@
 {
   "ticker": "UUP",
-  "name": "US Dollar",
+  "name": "Invesco DB US Dollar Index Bullish Fund",
   "name_cn": "美元",
   "category": "Macro",
-  "updated_at": "2026-08-15T07:48:45.778579Z",
+  "updated_at": "2026-08-15T08:23:17.444339+00:00",
   "is_stale": false,
   "fallback_reason": null,
+  "data_source": "Yahoo Finance via yfinance",
   "chart": {
     "1W": [
       {
@@ -1808,7 +1809,7 @@
       },
       {
         "ts": "2021-08-26",
-        "close": 25
+        "close": 25.0
       },
       {
         "ts": "2021-09-02",
@@ -2120,7 +2121,7 @@
       },
       {
         "ts": "2022-12-14",
-        "close": 28
+        "close": 28.0
       },
       {
         "ts": "2022-12-20",
@@ -2484,7 +2485,7 @@
       },
       {
         "ts": "2024-06-24",
-        "close": 29
+        "close": 29.0
       },
       {
         "ts": "2024-06-28",
@@ -3007,21 +3008,17 @@
     "low_52w": 26.4,
     "current_price": 28.11,
     "drawdown_52w_pct": -1.71,
-    "avg_volume": 2149768,
-    "previous_close": 28.15,
+    "avg_volume": 2132527.0,
+    "previous_close": 28.18,
     "open_price": 28.1,
-    "bid_price": 28.1,
-    "bid_size": 19100,
-    "ask_price": 28.15,
-    "ask_size": 20300,
     "day_low": 28.06,
     "day_high": 28.13,
-    "volume": 1362200,
-    "net_assets": 436029856,
+    "volume": 1362200.0,
+    "net_assets": 436029856.0,
     "nav": 28.2,
-    "ytd_daily_total_return_pct": 3.99,
-    "beta_5y_monthly": -0.12,
-    "expense_ratio_net_pct": 75,
+    "ytd_daily_total_return_pct": 4.0,
+    "beta_5y_monthly": null,
+    "expense_ratio_net_pct": null,
     "yield_pct": 3.29
   },
   "profile": {
@@ -3039,8 +3036,8 @@
     {
       "symbol": "AGPXX",
       "name": "Invesco Shrt-Trm Inv Gov&Agcy Instl",
-      "name_cn": "",
-      "weight_pct": 48.79
+      "name_cn": null,
+      "weight_pct": 48.795
     }
   ]
 }

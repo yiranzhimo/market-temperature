@@ -1,11 +1,12 @@
 {
   "ticker": "QQQ",
-  "name": "Nasdaq 100",
+  "name": "Invesco QQQ Trust",
   "name_cn": "纳指",
   "category": "Market",
-  "updated_at": "2026-08-15T07:48:30.091000Z",
+  "updated_at": "2026-08-15T08:23:16.129201+00:00",
   "is_stale": false,
   "fallback_reason": null,
+  "data_source": "Yahoo Finance via yfinance",
   "chart": {
     "1W": [
       {
@@ -384,7 +385,7 @@
       },
       {
         "ts": "2026-03-23",
-        "close": 588
+        "close": 588.0
       },
       {
         "ts": "2026-03-24",
@@ -616,7 +617,7 @@
       },
       {
         "ts": "2026-06-15",
-        "close": 744
+        "close": 744.0
       },
       {
         "ts": "2026-06-16",
@@ -882,7 +883,7 @@
       },
       {
         "ts": "2025-09-17",
-        "close": 590
+        "close": 590.0
       },
       {
         "ts": "2025-09-18",
@@ -958,7 +959,7 @@
       },
       {
         "ts": "2025-10-14",
-        "close": 598
+        "close": 598.0
       },
       {
         "ts": "2025-10-15",
@@ -1094,7 +1095,7 @@
       },
       {
         "ts": "2025-12-02",
-        "close": 622
+        "close": 622.0
       },
       {
         "ts": "2025-12-03",
@@ -1394,7 +1395,7 @@
       },
       {
         "ts": "2026-03-23",
-        "close": 588
+        "close": 588.0
       },
       {
         "ts": "2026-03-24",
@@ -1626,7 +1627,7 @@
       },
       {
         "ts": "2026-06-15",
-        "close": 744
+        "close": 744.0
       },
       {
         "ts": "2026-06-16",
@@ -2956,7 +2957,7 @@
       },
       {
         "ts": "2026-06-15",
-        "close": 744
+        "close": 744.0
       },
       {
         "ts": "2026-06-22",
@@ -3006,22 +3007,18 @@
     "high_52w": 748.65,
     "low_52w": 555.6,
     "current_price": 731.07,
-    "drawdown_52w_pct": -2.35,
-    "avg_volume": 43533837,
-    "previous_close": 732.23,
+    "drawdown_52w_pct": -2.02,
+    "avg_volume": 43350870.0,
+    "previous_close": 732.07,
     "open_price": 733.41,
-    "bid_price": 717.24,
-    "bid_size": 1,
-    "ask_price": 717.49,
-    "ask_size": 1,
     "day_low": 728.32,
     "day_high": 734.39,
-    "volume": 23748000,
-    "net_assets": 452800643072,
+    "volume": 23748000.0,
+    "net_assets": 452800643072.0,
     "nav": 731.91,
-    "ytd_daily_total_return_pct": 12.25,
-    "beta_5y_monthly": 1.26,
-    "expense_ratio_net_pct": 18,
+    "ytd_daily_total_return_pct": 19.01,
+    "beta_5y_monthly": null,
+    "expense_ratio_net_pct": null,
     "yield_pct": 0.44
   },
   "profile": {
@@ -3039,62 +3036,62 @@
     {
       "symbol": "NVDA",
       "name": "NVIDIA Corp",
-      "name_cn": "英伟达",
-      "weight_pct": 8.04
+      "name_cn": null,
+      "weight_pct": 8.0377
     },
     {
       "symbol": "AAPL",
       "name": "Apple Inc",
-      "name_cn": "苹果",
-      "weight_pct": 7.51
+      "name_cn": null,
+      "weight_pct": 7.5064
     },
     {
       "symbol": "MSFT",
       "name": "Microsoft Corp",
-      "name_cn": "微软",
-      "weight_pct": 5.71
+      "name_cn": null,
+      "weight_pct": 5.7115
     },
     {
       "symbol": "AMZN",
       "name": "Amazon.com Inc",
-      "name_cn": "亚马逊",
-      "weight_pct": 4.83
+      "name_cn": null,
+      "weight_pct": 4.8334
     },
     {
       "symbol": "MU",
       "name": "Micron Technology Inc",
-      "name_cn": "美光科技",
-      "weight_pct": 4.24
+      "name_cn": null,
+      "weight_pct": 4.2393
     },
     {
       "symbol": "AMD",
       "name": "Advanced Micro Devices Inc",
-      "name_cn": "超威半导体",
-      "weight_pct": 3.55
+      "name_cn": null,
+      "weight_pct": 3.5462
     },
     {
       "symbol": "GOOGL",
       "name": "Alphabet Inc Class A",
-      "name_cn": "谷歌 A",
-      "weight_pct": 3.43
+      "name_cn": null,
+      "weight_pct": 3.4315
     },
     {
       "symbol": "GOOG",
       "name": "Alphabet Inc Class C",
-      "name_cn": "谷歌 C",
-      "weight_pct": 3.22
+      "name_cn": null,
+      "weight_pct": 3.2194
     },
     {
       "symbol": "AVGO",
       "name": "Broadcom Inc",
-      "name_cn": "博通",
-      "weight_pct": 3.05
+      "name_cn": null,
+      "weight_pct": 3.0536
     },
     {
       "symbol": "META",
       "name": "Meta Platforms Inc Class A",
-      "name_cn": "Meta 平台",
-      "weight_pct": 2.73
+      "name_cn": null,
+      "weight_pct": 2.7275
     }
   ]
 }

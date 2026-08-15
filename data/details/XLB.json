@@ -1,11 +1,12 @@
 {
   "ticker": "XLB",
-  "name": "Materials",
+  "name": "State Street Materials Select Sector SPDR ETF",
   "name_cn": "材料",
   "category": "Sectors",
-  "updated_at": "2026-08-15T06:54:47.288125Z",
+  "updated_at": "2026-08-15T08:23:16.553484+00:00",
   "is_stale": false,
   "fallback_reason": null,
+  "data_source": "Yahoo Finance via yfinance",
   "chart": {
     "1W": [
       {
@@ -88,7 +89,7 @@
       },
       {
         "ts": "2026-08-04",
-        "close": 52
+        "close": 52.0
       },
       {
         "ts": "2026-08-05",
@@ -130,7 +131,7 @@
       },
       {
         "ts": "2026-08-04",
-        "close": 52
+        "close": 52.0
       },
       {
         "ts": "2026-08-05",
@@ -240,7 +241,7 @@
       },
       {
         "ts": "2026-01-29",
-        "close": 50
+        "close": 50.0
       },
       {
         "ts": "2026-01-30",
@@ -316,7 +317,7 @@
       },
       {
         "ts": "2026-02-26",
-        "close": 53
+        "close": 53.0
       },
       {
         "ts": "2026-02-27",
@@ -752,7 +753,7 @@
       },
       {
         "ts": "2026-08-04",
-        "close": 52
+        "close": 52.0
       },
       {
         "ts": "2026-08-05",
@@ -1134,7 +1135,7 @@
       },
       {
         "ts": "2025-12-16",
-        "close": 45
+        "close": 45.0
       },
       {
         "ts": "2025-12-17",
@@ -1250,7 +1251,7 @@
       },
       {
         "ts": "2026-01-29",
-        "close": 50
+        "close": 50.0
       },
       {
         "ts": "2026-01-30",
@@ -1326,7 +1327,7 @@
       },
       {
         "ts": "2026-02-26",
-        "close": 53
+        "close": 53.0
       },
       {
         "ts": "2026-02-27",
@@ -1762,7 +1763,7 @@
       },
       {
         "ts": "2026-08-04",
-        "close": 52
+        "close": 52.0
       },
       {
         "ts": "2026-08-05",
@@ -2192,7 +2193,7 @@
       },
       {
         "ts": "2023-04-04",
-        "close": 40
+        "close": 40.0
       },
       {
         "ts": "2023-04-11",
@@ -2884,7 +2885,7 @@
       },
       {
         "ts": "2026-02-26",
-        "close": 53
+        "close": 53.0
       },
       {
         "ts": "2026-03-04",
@@ -2988,7 +2989,7 @@
       },
       {
         "ts": "2026-08-04",
-        "close": 52
+        "close": 52.0
       },
       {
         "ts": "2026-08-10",
@@ -3006,22 +3007,18 @@
     "high_52w": 54.14,
     "low_52w": 42.03,
     "current_price": 52.54,
-    "drawdown_52w_pct": -2.96,
-    "avg_volume": 11846719,
-    "previous_close": 52.26,
+    "drawdown_52w_pct": -2.01,
+    "avg_volume": 11767011.0,
+    "previous_close": 52.31,
     "open_price": 52.46,
-    "bid_price": 52.54,
-    "bid_size": 38300,
-    "ask_price": 52.55,
-    "ask_size": 8400,
     "day_low": 52.27,
     "day_high": 52.65,
-    "volume": 7479000,
-    "net_assets": 8255610880,
-    "nav": 52.29,
-    "ytd_daily_total_return_pct": 12.09,
-    "beta_5y_monthly": 0.86,
-    "expense_ratio_net_pct": 8,
+    "volume": 7479000.0,
+    "net_assets": 8255610880.0,
+    "nav": 52.291,
+    "ytd_daily_total_return_pct": 15.85,
+    "beta_5y_monthly": null,
+    "expense_ratio_net_pct": null,
     "yield_pct": 1.68
   },
   "profile": {
@@ -3039,62 +3036,62 @@
     {
       "symbol": "LIN",
       "name": "Linde PLC",
-      "name_cn": "林德",
-      "weight_pct": 13.07
+      "name_cn": null,
+      "weight_pct": 13.0691
     },
     {
       "symbol": "NEM",
       "name": "Newmont Corp",
-      "name_cn": "纽蒙特",
-      "weight_pct": 5.91
+      "name_cn": null,
+      "weight_pct": 5.9114
     },
     {
       "symbol": "FCX",
       "name": "Freeport-McMoRan Inc",
-      "name_cn": "自由港麦克莫兰",
-      "weight_pct": 5.32
+      "name_cn": null,
+      "weight_pct": 5.3201
     },
     {
       "symbol": "SHW",
       "name": "Sherwin-Williams Co",
-      "name_cn": "宣伟",
-      "weight_pct": 4.93
+      "name_cn": null,
+      "weight_pct": 4.9298
     },
     {
       "symbol": "ECL",
       "name": "Ecolab Inc",
-      "name_cn": "艺康",
-      "weight_pct": 4.75
+      "name_cn": null,
+      "weight_pct": 4.7487
     },
     {
       "symbol": "APD",
       "name": "Air Products and Chemicals Inc",
-      "name_cn": "空气化工产品",
-      "weight_pct": 4.69
+      "name_cn": null,
+      "weight_pct": 4.6881
     },
     {
       "symbol": "CTVA",
       "name": "Corteva Inc",
-      "name_cn": "科迪华",
-      "weight_pct": 4.65
+      "name_cn": null,
+      "weight_pct": 4.6467
     },
     {
       "symbol": "NUE",
       "name": "Nucor Corp",
-      "name_cn": "纽柯钢铁",
-      "weight_pct": 4.51
+      "name_cn": null,
+      "weight_pct": 4.5149
     },
     {
       "symbol": "VMC",
       "name": "Vulcan Materials Co",
-      "name_cn": "",
-      "weight_pct": 4.33
+      "name_cn": null,
+      "weight_pct": 4.3297
     },
     {
       "symbol": "CRH",
       "name": "CRH PLC",
-      "name_cn": "",
-      "weight_pct": 4.18
+      "name_cn": null,
+      "weight_pct": 4.1772
     }
   ]
 }

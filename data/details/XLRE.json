@@ -1,11 +1,12 @@
 {
   "ticker": "XLRE",
-  "name": "Real Estate",
+  "name": "State Street Real Estate Select Sector SPDR ETF",
   "name_cn": "房地产",
   "category": "Sectors",
-  "updated_at": "2026-08-15T07:48:35.090477Z",
+  "updated_at": "2026-08-15T08:23:16.529279+00:00",
   "is_stale": false,
-  "fallback_reason": "Top holdings are unavailable from the current upstream source.",
+  "fallback_reason": null,
+  "data_source": "Yahoo Finance via yfinance",
   "chart": {
     "1W": [
       {
@@ -898,7 +899,7 @@
       },
       {
         "ts": "2025-09-23",
-        "close": 42
+        "close": 42.0
       },
       {
         "ts": "2025-09-24",
@@ -1102,7 +1103,7 @@
       },
       {
         "ts": "2025-12-04",
-        "close": 41
+        "close": 41.0
       },
       {
         "ts": "2025-12-05",
@@ -1804,7 +1805,7 @@
       },
       {
         "ts": "2021-08-20",
-        "close": 47
+        "close": 47.0
       },
       {
         "ts": "2021-08-26",
@@ -2052,7 +2053,7 @@
       },
       {
         "ts": "2022-09-01",
-        "close": 42
+        "close": 42.0
       },
       {
         "ts": "2022-09-08",
@@ -2224,7 +2225,7 @@
       },
       {
         "ts": "2023-05-23",
-        "close": 36
+        "close": 36.0
       },
       {
         "ts": "2023-05-30",
@@ -2540,7 +2541,7 @@
       },
       {
         "ts": "2024-09-17",
-        "close": 45
+        "close": 45.0
       },
       {
         "ts": "2024-09-23",
@@ -2632,7 +2633,7 @@
       },
       {
         "ts": "2025-02-05",
-        "close": 42
+        "close": 42.0
       },
       {
         "ts": "2025-02-12",
@@ -3006,26 +3007,22 @@
     "high_52w": 46.46,
     "low_52w": 39.72,
     "current_price": 45.27,
-    "drawdown_52w_pct": -2.55,
-    "avg_volume": 5448820,
-    "previous_close": 45.04,
-    "open_price": 45.12,
-    "bid_price": 44.88,
-    "bid_size": 15200,
-    "ask_price": 45.25,
-    "ask_size": 400,
+    "drawdown_52w_pct": -1.61,
+    "avg_volume": 5136110.0,
+    "previous_close": 45.12,
+    "open_price": 45.118,
     "day_low": 45.04,
     "day_high": 45.32,
-    "volume": 4545900,
-    "net_assets": 8563284000,
-    "nav": 45.27,
-    "ytd_daily_total_return_pct": 13.33,
-    "beta_5y_monthly": 0.7,
-    "expense_ratio_net_pct": 8,
+    "volume": 4545900.0,
+    "net_assets": 8563283968.0,
+    "nav": 45.1169,
+    "ytd_daily_total_return_pct": 12.19,
+    "beta_5y_monthly": null,
+    "expense_ratio_net_pct": null,
     "yield_pct": 3.12
   },
   "profile": {
-    "description": null,
+    "description": "Under normal market conditions, the fund generally invests substantially all, but at least 95%, of its total assets in the securities comprising the index. The index includes companies that have been identified as Real Estate companies by the Global Industry Classification Standard (GICS®). The fund is non-diversified.",
     "sector": null,
     "industry": null,
     "country": null,
@@ -3034,6 +3031,67 @@
     "market_cap": null,
     "quote_type": "ETF"
   },
-  "holdings_status": "unavailable",
-  "holdings_top10": []
+  "holdings_status": "available",
+  "holdings_top10": [
+    {
+      "symbol": "WELL",
+      "name": "Welltower Inc",
+      "name_cn": null,
+      "weight_pct": 11.1074
+    },
+    {
+      "symbol": "PLD",
+      "name": "Prologis Inc",
+      "name_cn": null,
+      "weight_pct": 9.0491
+    },
+    {
+      "symbol": "EQIX",
+      "name": "Equinix Inc",
+      "name_cn": null,
+      "weight_pct": 6.7472
+    },
+    {
+      "symbol": "AMT",
+      "name": "American Tower Corp",
+      "name_cn": null,
+      "weight_pct": 5.4208
+    },
+    {
+      "symbol": "SPG",
+      "name": "Simon Property Group Inc",
+      "name_cn": null,
+      "weight_pct": 4.9922
+    },
+    {
+      "symbol": "DLR",
+      "name": "Digital Realty Trust Inc",
+      "name_cn": null,
+      "weight_pct": 4.8919
+    },
+    {
+      "symbol": "PSA",
+      "name": "Public Storage",
+      "name_cn": null,
+      "weight_pct": 4.7341
+    },
+    {
+      "symbol": "VTR",
+      "name": "Ventas Inc",
+      "name_cn": null,
+      "weight_pct": 4.6005
+    },
+    {
+      "symbol": "O",
+      "name": "Realty Income Corp",
+      "name_cn": null,
+      "weight_pct": 4.5817
+    },
+    {
+      "symbol": "CBRE",
+      "name": "CBRE Group Inc Class A",
+      "name_cn": null,
+      "weight_pct": 4.3502
+    }
+  ]
 }

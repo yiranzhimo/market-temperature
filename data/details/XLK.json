@@ -1,11 +1,12 @@
 {
   "ticker": "XLK",
-  "name": "Technology",
+  "name": "State Street Technology Select Sector SPDR ETF",
   "name_cn": "科技",
   "category": "Sectors",
-  "updated_at": "2026-08-15T07:24:57.764125Z",
+  "updated_at": "2026-08-15T08:23:16.319605+00:00",
   "is_stale": false,
   "fallback_reason": null,
+  "data_source": "Yahoo Finance via yfinance",
   "chart": {
     "1W": [
       {
@@ -906,7 +907,7 @@
       },
       {
         "ts": "2025-09-25",
-        "close": 139
+        "close": 139.0
       },
       {
         "ts": "2025-09-26",
@@ -2100,7 +2101,7 @@
       },
       {
         "ts": "2022-11-14",
-        "close": 66
+        "close": 66.0
       },
       {
         "ts": "2022-11-18",
@@ -2784,7 +2785,7 @@
       },
       {
         "ts": "2025-09-25",
-        "close": 139
+        "close": 139.0
       },
       {
         "ts": "2025-10-01",
@@ -3006,22 +3007,18 @@
     "high_52w": 198.73,
     "low_52w": 126.68,
     "current_price": 190.01,
-    "drawdown_52w_pct": -4.39,
-    "avg_volume": 11632195,
-    "previous_close": 190.78,
+    "drawdown_52w_pct": -4.14,
+    "avg_volume": 11551051.0,
+    "previous_close": 190.77,
     "open_price": 191.14,
-    "bid_price": 189.97,
-    "bid_size": 200,
-    "ask_price": 189.99,
-    "ask_size": 500,
     "day_low": 189.25,
     "day_high": 191.35,
-    "volume": 3633300,
-    "net_assets": 115410993152,
-    "nav": 190.74,
-    "ytd_daily_total_return_pct": 22.05,
-    "beta_5y_monthly": 1.37,
-    "expense_ratio_net_pct": 8,
+    "volume": 3633300.0,
+    "net_assets": 115410993152.0,
+    "nav": 190.7374,
+    "ytd_daily_total_return_pct": 31.98,
+    "beta_5y_monthly": null,
+    "expense_ratio_net_pct": null,
     "yield_pct": 0.45
   },
   "profile": {
@@ -3039,62 +3036,62 @@
     {
       "symbol": "NVDA",
       "name": "NVIDIA Corp",
-      "name_cn": "英伟达",
-      "weight_pct": 13.79
+      "name_cn": null,
+      "weight_pct": 13.7932
     },
     {
       "symbol": "AAPL",
       "name": "Apple Inc",
-      "name_cn": "苹果",
-      "weight_pct": 12.87
+      "name_cn": null,
+      "weight_pct": 12.8706
     },
     {
       "symbol": "MSFT",
       "name": "Microsoft Corp",
-      "name_cn": "微软",
-      "weight_pct": 9.79
+      "name_cn": null,
+      "weight_pct": 9.793
     },
     {
       "symbol": "AVGO",
       "name": "Broadcom Inc",
-      "name_cn": "博通",
-      "weight_pct": 5.23
+      "name_cn": null,
+      "weight_pct": 5.2285
     },
     {
       "symbol": "AMD",
       "name": "Advanced Micro Devices Inc",
-      "name_cn": "超威半导体",
-      "weight_pct": 4.2
+      "name_cn": null,
+      "weight_pct": 4.1966
     },
     {
       "symbol": "MU",
       "name": "Micron Technology Inc",
-      "name_cn": "美光科技",
-      "weight_pct": 3.63
+      "name_cn": null,
+      "weight_pct": 3.6258
     },
     {
       "symbol": "CSCO",
       "name": "Cisco Systems Inc",
-      "name_cn": "思科",
-      "weight_pct": 3.17
+      "name_cn": null,
+      "weight_pct": 3.1733
     },
     {
       "symbol": "INTC",
       "name": "Intel Corp",
-      "name_cn": "英特尔",
-      "weight_pct": 2.95
+      "name_cn": null,
+      "weight_pct": 2.9516
     },
     {
       "symbol": "AMAT",
       "name": "Applied Materials Inc",
-      "name_cn": "应用材料",
-      "weight_pct": 2.79
+      "name_cn": null,
+      "weight_pct": 2.7906
     },
     {
       "symbol": "LRCX",
       "name": "Lam Research Corp",
-      "name_cn": "拉姆研究",
-      "weight_pct": 2.54
+      "name_cn": null,
+      "weight_pct": 2.5381
     }
   ]
 }

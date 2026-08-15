@@ -1,11 +1,12 @@
 {
   "ticker": "QQEW",
-  "name": "EW-NQ100",
+  "name": "First Trust Nasdaq-100 Select Equal Weight ETF",
   "name_cn": "纳指等权",
   "category": "Market",
-  "updated_at": "2026-08-15T07:48:31.018663Z",
+  "updated_at": "2026-08-15T08:23:16.269981+00:00",
   "is_stale": false,
   "fallback_reason": null,
+  "data_source": "Yahoo Finance via yfinance",
   "chart": {
     "1W": [
       {
@@ -44,7 +45,7 @@
       },
       {
         "ts": "2026-07-20",
-        "close": 154
+        "close": 154.0
       },
       {
         "ts": "2026-07-21",
@@ -192,7 +193,7 @@
       },
       {
         "ts": "2026-01-12",
-        "close": 144
+        "close": 144.0
       },
       {
         "ts": "2026-01-13",
@@ -200,7 +201,7 @@
       },
       {
         "ts": "2026-01-14",
-        "close": 141
+        "close": 141.0
       },
       {
         "ts": "2026-01-15",
@@ -260,7 +261,7 @@
       },
       {
         "ts": "2026-02-05",
-        "close": 131
+        "close": 131.0
       },
       {
         "ts": "2026-02-06",
@@ -280,7 +281,7 @@
       },
       {
         "ts": "2026-02-12",
-        "close": 131
+        "close": 131.0
       },
       {
         "ts": "2026-02-13",
@@ -368,7 +369,7 @@
       },
       {
         "ts": "2026-03-17",
-        "close": 133
+        "close": 133.0
       },
       {
         "ts": "2026-03-18",
@@ -708,7 +709,7 @@
       },
       {
         "ts": "2026-07-20",
-        "close": 154
+        "close": 154.0
       },
       {
         "ts": "2026-07-21",
@@ -834,7 +835,7 @@
       },
       {
         "ts": "2025-08-29",
-        "close": 136
+        "close": 136.0
       },
       {
         "ts": "2025-09-02",
@@ -1202,7 +1203,7 @@
       },
       {
         "ts": "2026-01-12",
-        "close": 144
+        "close": 144.0
       },
       {
         "ts": "2026-01-13",
@@ -1210,7 +1211,7 @@
       },
       {
         "ts": "2026-01-14",
-        "close": 141
+        "close": 141.0
       },
       {
         "ts": "2026-01-15",
@@ -1270,7 +1271,7 @@
       },
       {
         "ts": "2026-02-05",
-        "close": 131
+        "close": 131.0
       },
       {
         "ts": "2026-02-06",
@@ -1290,7 +1291,7 @@
       },
       {
         "ts": "2026-02-12",
-        "close": 131
+        "close": 131.0
       },
       {
         "ts": "2026-02-13",
@@ -1378,7 +1379,7 @@
       },
       {
         "ts": "2026-03-17",
-        "close": 133
+        "close": 133.0
       },
       {
         "ts": "2026-03-18",
@@ -1718,7 +1719,7 @@
       },
       {
         "ts": "2026-07-20",
-        "close": 154
+        "close": 154.0
       },
       {
         "ts": "2026-07-21",
@@ -2640,7 +2641,7 @@
       },
       {
         "ts": "2025-02-19",
-        "close": 136
+        "close": 136.0
       },
       {
         "ts": "2025-02-25",
@@ -2876,7 +2877,7 @@
       },
       {
         "ts": "2026-02-12",
-        "close": 131
+        "close": 131.0
       },
       {
         "ts": "2026-02-19",
@@ -3006,22 +3007,18 @@
     "high_52w": 167.27,
     "low_52w": 122.38,
     "current_price": 166.3,
-    "drawdown_52w_pct": -0.58,
-    "avg_volume": 39657,
-    "previous_close": 167.2,
+    "drawdown_52w_pct": -0.44,
+    "avg_volume": 39438.0,
+    "previous_close": 167.03,
     "open_price": 167.09,
-    "bid_price": 160.94,
-    "bid_size": 1,
-    "ask_price": 161.75,
-    "ask_size": 1,
     "day_low": 165.81,
     "day_high": 167.09,
-    "volume": 18300,
-    "net_assets": 1745648896,
+    "volume": 18300.0,
+    "net_assets": 1745648896.0,
     "nav": 166.98,
-    "ytd_daily_total_return_pct": 9.24,
-    "beta_5y_monthly": 1.14,
-    "expense_ratio_net_pct": 55,
+    "ytd_daily_total_return_pct": 17.01,
+    "beta_5y_monthly": null,
+    "expense_ratio_net_pct": null,
     "yield_pct": 0.2
   },
   "profile": {
@@ -3039,62 +3036,62 @@
     {
       "symbol": "DASH",
       "name": "DoorDash Inc Ordinary Shares - Class A",
-      "name_cn": "",
-      "weight_pct": 2.52
+      "name_cn": null,
+      "weight_pct": 2.5238
     },
     {
       "symbol": "REGN",
       "name": "Regeneron Pharmaceuticals Inc",
-      "name_cn": "再生元",
-      "weight_pct": 2.44
+      "name_cn": null,
+      "weight_pct": 2.4443
     },
     {
       "symbol": "PAYX",
       "name": "Paychex Inc",
-      "name_cn": "",
-      "weight_pct": 2.44
+      "name_cn": null,
+      "weight_pct": 2.4413
     },
     {
       "symbol": "ROP",
       "name": "Roper Technologies Inc",
-      "name_cn": "",
-      "weight_pct": 2.43
+      "name_cn": null,
+      "weight_pct": 2.4336
     },
     {
       "symbol": "ADP",
       "name": "Automatic Data Processing Inc",
-      "name_cn": "",
-      "weight_pct": 2.42
+      "name_cn": null,
+      "weight_pct": 2.4209
     },
     {
       "symbol": "AXON",
       "name": "Axon Enterprise Inc",
-      "name_cn": "",
-      "weight_pct": 2.38
+      "name_cn": null,
+      "weight_pct": 2.3826
     },
     {
       "symbol": "PANW",
       "name": "Palo Alto Networks Inc",
-      "name_cn": "Palo Alto 网络",
-      "weight_pct": 2.35
+      "name_cn": null,
+      "weight_pct": 2.3531
     },
     {
       "symbol": "BKNG",
       "name": "Booking Holdings Inc",
-      "name_cn": "Booking",
-      "weight_pct": 2.35
+      "name_cn": null,
+      "weight_pct": 2.349
     },
     {
       "symbol": "AMGN",
       "name": "Amgen Inc",
-      "name_cn": "安进",
-      "weight_pct": 2.34
+      "name_cn": null,
+      "weight_pct": 2.3425
     },
     {
       "symbol": "ABNB",
       "name": "Airbnb Inc Ordinary Shares - Class A",
-      "name_cn": "爱彼迎",
-      "weight_pct": 2.32
+      "name_cn": null,
+      "weight_pct": 2.3218
     }
   ]
 }

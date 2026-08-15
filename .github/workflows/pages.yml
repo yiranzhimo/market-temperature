@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
   pages: write
   id-token: write
 
@@ -22,23 +22,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-python@v5
         with:
-          node-version: 22
-      - name: Refresh public market snapshot
-        run: node scripts/update-data.mjs
-      - name: Preserve refreshed snapshot
+          python-version: "3.11"
+          cache: pip
+      - name: Install data dependencies
+        run: pip install -r requirements.txt
+      - name: Refresh Yahoo-first market snapshot
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          # Keep the compact headline history in Git. Detail files are refreshed
-          # into the Pages artifact but not committed daily (about 3 MB/run).
-          git add data/market.json
-          if ! git diff --cached --quiet; then
-            git commit -m "data: refresh market snapshot"
-            git push
-          fi
+        run: python scripts/update_yahoo.py
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

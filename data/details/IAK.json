@@ -1,11 +1,12 @@
 {
   "ticker": "IAK",
-  "name": "Insurance",
+  "name": "iShares U.S. Insurance ETF",
   "name_cn": "保险",
   "category": "Industries",
-  "updated_at": "2026-08-15T07:48:35.893148Z",
+  "updated_at": "2026-08-15T08:23:16.714560+00:00",
   "is_stale": false,
   "fallback_reason": null,
+  "data_source": "Yahoo Finance via yfinance",
   "chart": {
     "1W": [
       {
@@ -244,7 +245,7 @@
       },
       {
         "ts": "2026-01-30",
-        "close": 133
+        "close": 133.0
       },
       {
         "ts": "2026-02-02",
@@ -420,7 +421,7 @@
       },
       {
         "ts": "2026-04-06",
-        "close": 129
+        "close": 129.0
       },
       {
         "ts": "2026-04-07",
@@ -1014,7 +1015,7 @@
       },
       {
         "ts": "2025-11-03",
-        "close": 126
+        "close": 126.0
       },
       {
         "ts": "2025-11-04",
@@ -1082,7 +1083,7 @@
       },
       {
         "ts": "2025-11-26",
-        "close": 135
+        "close": 135.0
       },
       {
         "ts": "2025-11-28",
@@ -1254,7 +1255,7 @@
       },
       {
         "ts": "2026-01-30",
-        "close": 133
+        "close": 133.0
       },
       {
         "ts": "2026-02-02",
@@ -1430,7 +1431,7 @@
       },
       {
         "ts": "2026-04-06",
-        "close": 129
+        "close": 129.0
       },
       {
         "ts": "2026-04-07",
@@ -2304,7 +2305,7 @@
       },
       {
         "ts": "2023-09-21",
-        "close": 94
+        "close": 94.0
       },
       {
         "ts": "2023-09-28",
@@ -2368,7 +2369,7 @@
       },
       {
         "ts": "2023-12-28",
-        "close": 100
+        "close": 100.0
       },
       {
         "ts": "2024-01-04",
@@ -2564,7 +2565,7 @@
       },
       {
         "ts": "2024-10-22",
-        "close": 131
+        "close": 131.0
       },
       {
         "ts": "2024-10-28",
@@ -2648,7 +2649,7 @@
       },
       {
         "ts": "2025-03-03",
-        "close": 137
+        "close": 137.0
       },
       {
         "ts": "2025-03-07",
@@ -3006,22 +3007,18 @@
     "high_52w": 152.38,
     "low_52w": 124.62,
     "current_price": 145.75,
-    "drawdown_52w_pct": -4.35,
-    "avg_volume": 109288,
-    "previous_close": 145.2,
+    "drawdown_52w_pct": -4.16,
+    "avg_volume": 111967.0,
+    "previous_close": 145.47,
     "open_price": 145.31,
-    "bid_price": 144.68,
-    "bid_size": 500,
-    "ask_price": 145.84,
-    "ask_size": 400,
     "day_low": 145.15,
     "day_high": 146.2,
-    "volume": 369700,
-    "net_assets": 536995328,
-    "nav": 145.41,
-    "ytd_daily_total_return_pct": 10.12,
-    "beta_5y_monthly": 0.59,
-    "expense_ratio_net_pct": 37,
+    "volume": 369700.0,
+    "net_assets": 536995328.0,
+    "nav": 145.4114,
+    "ytd_daily_total_return_pct": 7.05,
+    "beta_5y_monthly": null,
+    "expense_ratio_net_pct": null,
     "yield_pct": 2.43
   },
   "profile": {
@@ -3039,62 +3036,62 @@
     {
       "symbol": "CB",
       "name": "Chubb Ltd",
-      "name_cn": "安达保险",
-      "weight_pct": 12.94
+      "name_cn": null,
+      "weight_pct": 12.9379
     },
     {
       "symbol": "PGR",
       "name": "Progressive Corp",
-      "name_cn": "Progressive 保险",
-      "weight_pct": 12.64
+      "name_cn": null,
+      "weight_pct": 12.6372
     },
     {
       "symbol": "TRV",
       "name": "The Travelers Companies Inc",
-      "name_cn": "旅行者保险",
+      "name_cn": null,
       "weight_pct": 8.15
     },
     {
       "symbol": "ALL",
       "name": "Allstate Corp",
-      "name_cn": "好事达保险",
-      "weight_pct": 6.95
+      "name_cn": null,
+      "weight_pct": 6.9482
     },
     {
       "symbol": "AFL",
       "name": "Aflac Inc",
-      "name_cn": "",
-      "weight_pct": 4.73
+      "name_cn": null,
+      "weight_pct": 4.732
     },
     {
       "symbol": "MET",
       "name": "MetLife Inc",
-      "name_cn": "大都会人寿",
-      "weight_pct": 4.61
+      "name_cn": null,
+      "weight_pct": 4.6128
     },
     {
       "symbol": "PRU",
       "name": "Prudential Financial Inc",
-      "name_cn": "保德信金融",
-      "weight_pct": 4.51
+      "name_cn": null,
+      "weight_pct": 4.5116
     },
     {
       "symbol": "AIG",
       "name": "American International Group Inc",
-      "name_cn": "美国国际集团",
-      "weight_pct": 4.31
+      "name_cn": null,
+      "weight_pct": 4.3148
     },
     {
       "symbol": "HIG",
       "name": "The Hartford Insurance Group Inc",
-      "name_cn": "",
-      "weight_pct": 4.16
+      "name_cn": null,
+      "weight_pct": 4.1631
     },
     {
       "symbol": "ACGL",
       "name": "Arch Capital Group Ltd",
-      "name_cn": "",
-      "weight_pct": 3.74
+      "name_cn": null,
+      "weight_pct": 3.7434
     }
   ]
 }

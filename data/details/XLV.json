@@ -1,11 +1,12 @@
 {
   "ticker": "XLV",
-  "name": "Healthcare",
+  "name": "State Street Health Care Select Sector SPDR ETF",
   "name_cn": "医疗",
   "category": "Sectors",
-  "updated_at": "2026-08-15T07:48:32.768616Z",
+  "updated_at": "2026-08-15T08:23:16.343031+00:00",
   "is_stale": false,
   "fallback_reason": null,
+  "data_source": "Yahoo Finance via yfinance",
   "chart": {
     "1W": [
       {
@@ -280,7 +281,7 @@
       },
       {
         "ts": "2026-02-12",
-        "close": 156
+        "close": 156.0
       },
       {
         "ts": "2026-02-13",
@@ -1290,7 +1291,7 @@
       },
       {
         "ts": "2026-02-12",
-        "close": 156
+        "close": 156.0
       },
       {
         "ts": "2026-02-13",
@@ -2224,7 +2225,7 @@
       },
       {
         "ts": "2023-05-23",
-        "close": 130
+        "close": 130.0
       },
       {
         "ts": "2023-05-30",
@@ -2244,7 +2245,7 @@
       },
       {
         "ts": "2023-06-23",
-        "close": 132
+        "close": 132.0
       },
       {
         "ts": "2023-06-29",
@@ -2604,7 +2605,7 @@
       },
       {
         "ts": "2024-12-20",
-        "close": 138
+        "close": 138.0
       },
       {
         "ts": "2024-12-27",
@@ -2876,7 +2877,7 @@
       },
       {
         "ts": "2026-02-12",
-        "close": 156
+        "close": 156.0
       },
       {
         "ts": "2026-02-19",
@@ -3004,24 +3005,20 @@
     "trailing_pe": 29.83,
     "forward_pe": null,
     "high_52w": 169.71,
-    "low_52w": 133.73,
+    "low_52w": 132.41,
     "current_price": 167.37,
-    "drawdown_52w_pct": -1.38,
-    "avg_volume": 10439572,
-    "previous_close": 168.75,
+    "drawdown_52w_pct": -0.64,
+    "avg_volume": 10331341.0,
+    "previous_close": 168.38,
     "open_price": 167.66,
-    "bid_price": 167.36,
-    "bid_size": 800,
-    "ask_price": 167.77,
-    "ask_size": 600,
     "day_low": 166.45,
     "day_high": 167.77,
-    "volume": 5020700,
-    "net_assets": 41749876736,
-    "nav": 168.34,
-    "ytd_daily_total_return_pct": 5.9,
-    "beta_5y_monthly": 0.54,
-    "expense_ratio_net_pct": 8,
+    "volume": 5020700.0,
+    "net_assets": 41749876736.0,
+    "nav": 168.3376,
+    "ytd_daily_total_return_pct": 8.12,
+    "beta_5y_monthly": null,
+    "expense_ratio_net_pct": null,
     "yield_pct": 1.56
   },
   "profile": {
@@ -3039,62 +3036,62 @@
     {
       "symbol": "LLY",
       "name": "Eli Lilly and Co",
-      "name_cn": "礼来",
-      "weight_pct": 15.47
+      "name_cn": null,
+      "weight_pct": 15.472
     },
     {
       "symbol": "JNJ",
       "name": "Johnson & Johnson",
-      "name_cn": "强生",
-      "weight_pct": 10.51
+      "name_cn": null,
+      "weight_pct": 10.5057
     },
     {
       "symbol": "ABBV",
       "name": "AbbVie Inc",
-      "name_cn": "艾伯维",
-      "weight_pct": 7.55
+      "name_cn": null,
+      "weight_pct": 7.5481
     },
     {
       "symbol": "UNH",
       "name": "UnitedHealth Group Inc",
-      "name_cn": "联合健康",
-      "weight_pct": 6.41
+      "name_cn": null,
+      "weight_pct": 6.407
     },
     {
       "symbol": "MRK",
       "name": "Merck & Co Inc",
-      "name_cn": "默沙东",
-      "weight_pct": 5.47
+      "name_cn": null,
+      "weight_pct": 5.4746
     },
     {
       "symbol": "TMO",
       "name": "Thermo Fisher Scientific Inc",
-      "name_cn": "赛默飞世尔",
-      "weight_pct": 3.63
+      "name_cn": null,
+      "weight_pct": 3.6334
     },
     {
       "symbol": "AMGN",
       "name": "Amgen Inc",
-      "name_cn": "安进",
-      "weight_pct": 3.54
+      "name_cn": null,
+      "weight_pct": 3.539
     },
     {
       "symbol": "ABT",
       "name": "Abbott Laboratories",
-      "name_cn": "雅培",
-      "weight_pct": 3.13
+      "name_cn": null,
+      "weight_pct": 3.1344
     },
     {
       "symbol": "GILD",
       "name": "Gilead Sciences Inc",
-      "name_cn": "吉利德",
-      "weight_pct": 2.75
+      "name_cn": null,
+      "weight_pct": 2.7523
     },
     {
       "symbol": "PFE",
       "name": "Pfizer Inc",
-      "name_cn": "辉瑞",
-      "weight_pct": 2.43
+      "name_cn": null,
+      "weight_pct": 2.4268
     }
   ]
 }

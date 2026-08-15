@@ -1,11 +1,12 @@
 {
   "ticker": "RSP",
-  "name": "EW-S&P 500",
+  "name": "Invesco S&P 500 Equal Weight ETF",
   "name_cn": "标普等权指数",
   "category": "Market",
-  "updated_at": "2026-08-15T07:48:31.022954Z",
+  "updated_at": "2026-08-15T08:23:16.246163+00:00",
   "is_stale": false,
   "fallback_reason": null,
+  "data_source": "Yahoo Finance via yfinance",
   "chart": {
     "1W": [
       {
@@ -176,7 +177,7 @@
       },
       {
         "ts": "2026-01-06",
-        "close": 197
+        "close": 197.0
       },
       {
         "ts": "2026-01-07",
@@ -668,7 +669,7 @@
       },
       {
         "ts": "2026-07-06",
-        "close": 215
+        "close": 215.0
       },
       {
         "ts": "2026-07-07",
@@ -1026,7 +1027,7 @@
       },
       {
         "ts": "2025-11-06",
-        "close": 186
+        "close": 186.0
       },
       {
         "ts": "2025-11-07",
@@ -1106,7 +1107,7 @@
       },
       {
         "ts": "2025-12-05",
-        "close": 192
+        "close": 192.0
       },
       {
         "ts": "2025-12-08",
@@ -1186,7 +1187,7 @@
       },
       {
         "ts": "2026-01-06",
-        "close": 197
+        "close": 197.0
       },
       {
         "ts": "2026-01-07",
@@ -1678,7 +1679,7 @@
       },
       {
         "ts": "2026-07-06",
-        "close": 215
+        "close": 215.0
       },
       {
         "ts": "2026-07-07",
@@ -2492,7 +2493,7 @@
       },
       {
         "ts": "2024-07-08",
-        "close": 164
+        "close": 164.0
       },
       {
         "ts": "2024-07-12",
@@ -2832,7 +2833,7 @@
       },
       {
         "ts": "2025-12-05",
-        "close": 192
+        "close": 192.0
       },
       {
         "ts": "2025-12-11",
@@ -2968,7 +2969,7 @@
       },
       {
         "ts": "2026-07-06",
-        "close": 215
+        "close": 215.0
       },
       {
         "ts": "2026-07-10",
@@ -3006,22 +3007,18 @@
     "high_52w": 222.96,
     "low_52w": 182.11,
     "current_price": 222.77,
-    "drawdown_52w_pct": -0.09,
-    "avg_volume": 9560844,
+    "drawdown_52w_pct": 0.0,
+    "avg_volume": 9459968.0,
     "previous_close": 222.73,
     "open_price": 222.93,
-    "bid_price": 222.22,
-    "bid_size": 100,
-    "ask_price": 222.74,
-    "ask_size": 1300,
     "day_low": 222.33,
     "day_high": 222.96,
-    "volume": 3809100,
-    "net_assets": 97307672576,
+    "volume": 3809100.0,
+    "net_assets": 97307672576.0,
     "nav": 222.71,
-    "ytd_daily_total_return_pct": 13.12,
-    "beta_5y_monthly": 0.86,
-    "expense_ratio_net_pct": 20,
+    "ytd_daily_total_return_pct": 16.29,
+    "beta_5y_monthly": null,
+    "expense_ratio_net_pct": null,
     "yield_pct": 1.49
   },
   "profile": {
@@ -3039,62 +3036,62 @@
     {
       "symbol": "PYPL",
       "name": "PayPal Holdings Inc",
-      "name_cn": "PayPal",
-      "weight_pct": 0.27
+      "name_cn": null,
+      "weight_pct": 0.2699
     },
     {
       "symbol": "TECH",
       "name": "Bio-Techne Corp",
-      "name_cn": "",
-      "weight_pct": 0.26
+      "name_cn": null,
+      "weight_pct": 0.2635
     },
     {
       "symbol": "ZBRA",
       "name": "Zebra Technologies Corp Ordinary Shares - Class A",
-      "name_cn": "",
+      "name_cn": null,
       "weight_pct": 0.26
     },
     {
       "symbol": "GPN",
       "name": "Global Payments Inc",
-      "name_cn": "",
-      "weight_pct": 0.26
+      "name_cn": null,
+      "weight_pct": 0.2584
     },
     {
       "symbol": "EXPE",
       "name": "Expedia Group Inc",
-      "name_cn": "",
-      "weight_pct": 0.26
+      "name_cn": null,
+      "weight_pct": 0.2583
     },
     {
       "symbol": "DASH",
       "name": "DoorDash Inc Ordinary Shares - Class A",
-      "name_cn": "",
-      "weight_pct": 0.25
+      "name_cn": null,
+      "weight_pct": 0.2495
     },
     {
       "symbol": "IQV",
       "name": "IQVIA Holdings Inc",
-      "name_cn": "艾昆纬",
-      "weight_pct": 0.25
+      "name_cn": null,
+      "weight_pct": 0.2477
     },
     {
       "symbol": "BAX",
       "name": "Baxter International Inc",
-      "name_cn": "",
-      "weight_pct": 0.25
+      "name_cn": null,
+      "weight_pct": 0.2471
     },
     {
       "symbol": "IP",
       "name": "International Paper Co",
-      "name_cn": "",
-      "weight_pct": 0.25
+      "name_cn": null,
+      "weight_pct": 0.246
     },
     {
       "symbol": "WTW",
       "name": "Willis Towers Watson PLC",
-      "name_cn": "韦莱韬悦",
-      "weight_pct": 0.24
+      "name_cn": null,
+      "weight_pct": 0.2442
     }
   ]
 }

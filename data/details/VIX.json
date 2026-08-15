@@ -1,11 +1,12 @@
 {
   "ticker": "VIX",
-  "name": "Volatility",
+  "name": "CBOE Volatility Index",
   "name_cn": "波动率",
   "category": "Macro",
-  "updated_at": "2026-08-15T07:48:46.723199Z",
+  "updated_at": "2026-08-15T08:23:17.397882+00:00",
   "is_stale": false,
-  "fallback_reason": "Top holdings are unavailable from the current upstream source.",
+  "fallback_reason": null,
+  "data_source": "Yahoo Finance via yfinance",
   "chart": {
     "1W": [
       {
@@ -252,7 +253,7 @@
       },
       {
         "ts": "2026-02-03",
-        "close": 18
+        "close": 18.0
       },
       {
         "ts": "2026-02-04",
@@ -1022,7 +1023,7 @@
       },
       {
         "ts": "2025-11-04",
-        "close": 19
+        "close": 19.0
       },
       {
         "ts": "2025-11-05",
@@ -1050,7 +1051,7 @@
       },
       {
         "ts": "2025-11-13",
-        "close": 20
+        "close": 20.0
       },
       {
         "ts": "2025-11-14",
@@ -1158,7 +1159,7 @@
       },
       {
         "ts": "2025-12-23",
-        "close": 14
+        "close": 14.0
       },
       {
         "ts": "2025-12-24",
@@ -1266,7 +1267,7 @@
       },
       {
         "ts": "2026-02-03",
-        "close": 18
+        "close": 18.0
       },
       {
         "ts": "2026-02-04",
@@ -2200,7 +2201,7 @@
       },
       {
         "ts": "2023-04-04",
-        "close": 19
+        "close": 19.0
       },
       {
         "ts": "2023-04-12",
@@ -2308,7 +2309,7 @@
       },
       {
         "ts": "2023-09-18",
-        "close": 14
+        "close": 14.0
       },
       {
         "ts": "2023-09-22",
@@ -2448,7 +2449,7 @@
       },
       {
         "ts": "2024-04-18",
-        "close": 18
+        "close": 18.0
       },
       {
         "ts": "2024-04-24",
@@ -2876,7 +2877,7 @@
       },
       {
         "ts": "2026-02-03",
-        "close": 18
+        "close": 18.0
       },
       {
         "ts": "2026-02-09",
@@ -3014,21 +3015,17 @@
     "high_52w": 35.3,
     "low_52w": 13.38,
     "current_price": 14.25,
-    "drawdown_52w_pct": -59.63,
-    "avg_volume": 0,
+    "drawdown_52w_pct": -54.11,
+    "avg_volume": 0.0,
     "previous_close": 14.63,
     "open_price": 14.64,
-    "bid_price": 0,
-    "bid_size": 0,
-    "ask_price": 0,
-    "ask_size": 0,
     "day_low": 14.18,
     "day_high": 14.72,
-    "volume": 0,
+    "volume": 0.0,
     "net_assets": null,
     "nav": null,
-    "ytd_daily_total_return_pct": -1.79,
-    "beta_5y_monthly": -5.66,
+    "ytd_daily_total_return_pct": -4.68,
+    "beta_5y_monthly": null,
     "expense_ratio_net_pct": null,
     "yield_pct": null
   },

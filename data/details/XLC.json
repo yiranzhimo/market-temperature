@@ -1,11 +1,12 @@
 {
   "ticker": "XLC",
-  "name": "Comm. Services",
+  "name": "State Street Communication Services Select Sector SPDR ETF",
   "name_cn": "通讯服务",
   "category": "Sectors",
-  "updated_at": "2026-08-15T07:48:33.180701Z",
+  "updated_at": "2026-08-15T08:23:16.412794+00:00",
   "is_stale": false,
   "fallback_reason": null,
+  "data_source": "Yahoo Finance via yfinance",
   "chart": {
     "1W": [
       {
@@ -352,7 +353,7 @@
       },
       {
         "ts": "2026-03-11",
-        "close": 117
+        "close": 117.0
       },
       {
         "ts": "2026-03-12",
@@ -822,7 +823,7 @@
       },
       {
         "ts": "2025-08-26",
-        "close": 111
+        "close": 111.0
       },
       {
         "ts": "2025-08-27",
@@ -874,7 +875,7 @@
       },
       {
         "ts": "2025-09-15",
-        "close": 119
+        "close": 119.0
       },
       {
         "ts": "2025-09-16",
@@ -1362,7 +1363,7 @@
       },
       {
         "ts": "2026-03-11",
-        "close": 117
+        "close": 117.0
       },
       {
         "ts": "2026-03-12",
@@ -2484,7 +2485,7 @@
       },
       {
         "ts": "2024-06-24",
-        "close": 85
+        "close": 85.0
       },
       {
         "ts": "2024-06-28",
@@ -2564,7 +2565,7 @@
       },
       {
         "ts": "2024-10-22",
-        "close": 91
+        "close": 91.0
       },
       {
         "ts": "2024-10-28",
@@ -2764,7 +2765,7 @@
       },
       {
         "ts": "2025-08-26",
-        "close": 111
+        "close": 111.0
       },
       {
         "ts": "2025-09-02",
@@ -3006,22 +3007,18 @@
     "high_52w": 120.4,
     "low_52w": 105.03,
     "current_price": 112.95,
-    "drawdown_52w_pct": -6.19,
-    "avg_volume": 6495918,
-    "previous_close": 112.59,
+    "drawdown_52w_pct": -5.94,
+    "avg_volume": 6405221.0,
+    "previous_close": 112.55,
     "open_price": 112.76,
-    "bid_price": 112.88,
-    "bid_size": 2400,
-    "ask_price": 113.29,
-    "ask_size": 400,
-    "day_low": 112.64,
+    "day_low": 112.645,
     "day_high": 113.5,
-    "volume": 2982800,
-    "net_assets": 21723451392,
-    "nav": 112.55,
-    "ytd_daily_total_return_pct": -7.52,
-    "beta_5y_monthly": 1.01,
-    "expense_ratio_net_pct": 8,
+    "volume": 2982800.0,
+    "net_assets": 21723451392.0,
+    "nav": 112.5545,
+    "ytd_daily_total_return_pct": -4.05,
+    "beta_5y_monthly": null,
+    "expense_ratio_net_pct": null,
     "yield_pct": 1.32
   },
   "profile": {
@@ -3039,62 +3036,62 @@
     {
       "symbol": "META",
       "name": "Meta Platforms Inc Class A",
-      "name_cn": "Meta 平台",
-      "weight_pct": 16.56
+      "name_cn": null,
+      "weight_pct": 16.5574
     },
     {
       "symbol": "GOOGL",
       "name": "Alphabet Inc Class A",
-      "name_cn": "谷歌 A",
-      "weight_pct": 10.97
+      "name_cn": null,
+      "weight_pct": 10.9716
     },
     {
       "symbol": "GOOG",
       "name": "Alphabet Inc Class C",
-      "name_cn": "谷歌 C",
-      "weight_pct": 8.86
+      "name_cn": null,
+      "weight_pct": 8.8566
     },
     {
       "symbol": "T",
       "name": "AT&T Inc",
-      "name_cn": "AT&T",
-      "weight_pct": 4.79
+      "name_cn": null,
+      "weight_pct": 4.7871
     },
     {
       "symbol": "VZ",
       "name": "Verizon Communications Inc",
-      "name_cn": "Verizon",
-      "weight_pct": 4.77
+      "name_cn": null,
+      "weight_pct": 4.7688
     },
     {
       "symbol": "EA",
       "name": "Electronic Arts Inc",
-      "name_cn": "艺电",
-      "weight_pct": 4.6
+      "name_cn": null,
+      "weight_pct": 4.598
     },
     {
       "symbol": "TMUS",
       "name": "T-Mobile US Inc",
-      "name_cn": "T-Mobile US",
-      "weight_pct": 4.46
+      "name_cn": null,
+      "weight_pct": 4.4602
     },
     {
       "symbol": "CMCSA",
       "name": "Comcast Corp Class A",
-      "name_cn": "康卡斯特",
-      "weight_pct": 4.44
+      "name_cn": null,
+      "weight_pct": 4.4445
     },
     {
       "symbol": "TTWO",
       "name": "Take-Two Interactive Software Inc",
-      "name_cn": "",
-      "weight_pct": 4.42
+      "name_cn": null,
+      "weight_pct": 4.4158
     },
     {
       "symbol": "DIS",
       "name": "The Walt Disney Co",
-      "name_cn": "迪士尼",
-      "weight_pct": 4.38
+      "name_cn": null,
+      "weight_pct": 4.3815
     }
   ]
 }

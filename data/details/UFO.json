@@ -1,11 +1,12 @@
 {
   "ticker": "UFO",
-  "name": "Space",
+  "name": "Procure Space ETF",
   "name_cn": "太空",
   "category": "Industries",
-  "updated_at": "2026-08-15T07:48:38.739188Z",
+  "updated_at": "2026-08-15T08:23:16.956694+00:00",
   "is_stale": false,
   "fallback_reason": null,
+  "data_source": "Yahoo Finance via yfinance",
   "chart": {
     "1W": [
       {
@@ -48,7 +49,7 @@
       },
       {
         "ts": "2026-07-21",
-        "close": 44
+        "close": 44.0
       },
       {
         "ts": "2026-07-22",
@@ -712,7 +713,7 @@
       },
       {
         "ts": "2026-07-21",
-        "close": 44
+        "close": 44.0
       },
       {
         "ts": "2026-07-22",
@@ -822,7 +823,7 @@
       },
       {
         "ts": "2025-08-26",
-        "close": 33
+        "close": 33.0
       },
       {
         "ts": "2025-08-27",
@@ -1722,7 +1723,7 @@
       },
       {
         "ts": "2026-07-21",
-        "close": 44
+        "close": 44.0
       },
       {
         "ts": "2026-07-22",
@@ -2764,7 +2765,7 @@
       },
       {
         "ts": "2025-08-26",
-        "close": 33
+        "close": 33.0
       },
       {
         "ts": "2025-09-02",
@@ -3006,22 +3007,18 @@
     "high_52w": 68.21,
     "low_52w": 29.24,
     "current_price": 48.48,
-    "drawdown_52w_pct": -28.93,
-    "avg_volume": 1174414,
-    "previous_close": 49.3,
+    "drawdown_52w_pct": -28.5,
+    "avg_volume": 1155935.0,
+    "previous_close": 48.47,
     "open_price": 48.53,
-    "bid_price": 46.2,
-    "bid_size": 4,
-    "ask_price": 46.92,
-    "ask_size": 4,
     "day_low": 47.98,
     "day_high": 49.09,
-    "volume": 198900,
-    "net_assets": 587233664,
-    "nav": 48.39,
-    "ytd_daily_total_return_pct": 13.7,
-    "beta_5y_monthly": 1.17,
-    "expense_ratio_net_pct": 75,
+    "volume": 198900.0,
+    "net_assets": 587233664.0,
+    "nav": 48.3879,
+    "ytd_daily_total_return_pct": 25.43,
+    "beta_5y_monthly": null,
+    "expense_ratio_net_pct": null,
     "yield_pct": 0.34
   },
   "profile": {
@@ -3039,62 +3036,62 @@
     {
       "symbol": "GRMN",
       "name": "Garmin Ltd",
-      "name_cn": "",
-      "weight_pct": 6.97
+      "name_cn": null,
+      "weight_pct": 6.972
     },
     {
       "symbol": "TRMB",
       "name": "Trimble Inc",
-      "name_cn": "",
-      "weight_pct": 6.34
+      "name_cn": null,
+      "weight_pct": 6.3412
     },
     {
       "symbol": "VSAT",
       "name": "Viasat Inc",
-      "name_cn": "",
-      "weight_pct": 6.2
+      "name_cn": null,
+      "weight_pct": 6.1951
     },
     {
       "symbol": "SIRI",
       "name": "Sirius XM Holdings Inc",
-      "name_cn": "",
-      "weight_pct": 5.81
+      "name_cn": null,
+      "weight_pct": 5.8075
     },
     {
       "symbol": "ECHO",
       "name": "EchoStar Corp Class A",
-      "name_cn": "",
-      "weight_pct": 4.17
+      "name_cn": null,
+      "weight_pct": 4.1654
     },
     {
       "symbol": "ASTS",
       "name": "AST SpaceMobile Inc Ordinary Shares - Class A",
-      "name_cn": "AST SpaceMobile",
-      "weight_pct": 4.04
+      "name_cn": null,
+      "weight_pct": 4.0441
     },
     {
       "symbol": "SPCX",
       "name": "Space Exploration Technologies Corp Class A",
-      "name_cn": "",
-      "weight_pct": 3.8
+      "name_cn": null,
+      "weight_pct": 3.805
     },
     {
       "symbol": "PL",
       "name": "Planet Labs PBC Class A",
-      "name_cn": "Planet Labs",
-      "weight_pct": 3.72
+      "name_cn": null,
+      "weight_pct": 3.7151
     },
     {
       "symbol": "GSAT",
       "name": "Globalstar Inc",
-      "name_cn": "",
-      "weight_pct": 3.65
+      "name_cn": null,
+      "weight_pct": 3.6537
     },
     {
       "symbol": "IRDM",
       "name": "Iridium Communications Inc",
-      "name_cn": "",
-      "weight_pct": 3.65
+      "name_cn": null,
+      "weight_pct": 3.6482
     }
   ]
 }

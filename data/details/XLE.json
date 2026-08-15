@@ -1,11 +1,12 @@
 {
   "ticker": "XLE",
-  "name": "Energy",
+  "name": "State Street Energy Select Sector SPDR ETF",
   "name_cn": "能源",
   "category": "Sectors",
-  "updated_at": "2026-08-15T07:48:33.183717Z",
+  "updated_at": "2026-08-15T08:23:16.481526+00:00",
   "is_stale": false,
   "fallback_reason": null,
+  "data_source": "Yahoo Finance via yfinance",
   "chart": {
     "1W": [
       {
@@ -196,7 +197,7 @@
       },
       {
         "ts": "2026-01-13",
-        "close": 47
+        "close": 47.0
       },
       {
         "ts": "2026-01-14",
@@ -508,7 +509,7 @@
       },
       {
         "ts": "2026-05-06",
-        "close": 57
+        "close": 57.0
       },
       {
         "ts": "2026-05-07",
@@ -1206,7 +1207,7 @@
       },
       {
         "ts": "2026-01-13",
-        "close": 47
+        "close": 47.0
       },
       {
         "ts": "2026-01-14",
@@ -1518,7 +1519,7 @@
       },
       {
         "ts": "2026-05-06",
-        "close": 57
+        "close": 57.0
       },
       {
         "ts": "2026-05-07",
@@ -2668,7 +2669,7 @@
       },
       {
         "ts": "2025-04-01",
-        "close": 47
+        "close": 47.0
       },
       {
         "ts": "2025-04-07",
@@ -2856,7 +2857,7 @@
       },
       {
         "ts": "2026-01-13",
-        "close": 47
+        "close": 47.0
       },
       {
         "ts": "2026-01-20",
@@ -3006,22 +3007,18 @@
     "high_52w": 63.46,
     "low_52w": 42.28,
     "current_price": 61.91,
-    "drawdown_52w_pct": -2.44,
-    "avg_volume": 33391190,
-    "previous_close": 61.07,
+    "drawdown_52w_pct": -1.04,
+    "avg_volume": 33225202.0,
+    "previous_close": 61.06,
     "open_price": 61.37,
-    "bid_price": 61.83,
-    "bid_size": 22300,
-    "ask_price": 61.9,
-    "ask_size": 10300,
     "day_low": 61.25,
     "day_high": 62.11,
-    "volume": 22759600,
-    "net_assets": 39209267200,
-    "nav": 61.03,
-    "ytd_daily_total_return_pct": 34.94,
-    "beta_5y_monthly": 0.6,
-    "expense_ratio_net_pct": 8,
+    "volume": 22759600.0,
+    "net_assets": 39209267200.0,
+    "nav": 61.0318,
+    "ytd_daily_total_return_pct": 38.47,
+    "beta_5y_monthly": null,
+    "expense_ratio_net_pct": null,
     "yield_pct": 2.55
   },
   "profile": {
@@ -3039,62 +3036,62 @@
     {
       "symbol": "XOM",
       "name": "ExxonMobil Holdings Corp",
-      "name_cn": "埃克森美孚",
-      "weight_pct": 20.58
+      "name_cn": null,
+      "weight_pct": 20.5811
     },
     {
       "symbol": "CVX",
       "name": "Chevron Corp",
-      "name_cn": "雪佛龙",
-      "weight_pct": 15.26
+      "name_cn": null,
+      "weight_pct": 15.2557
     },
     {
       "symbol": "COP",
       "name": "ConocoPhillips",
-      "name_cn": "康菲石油",
-      "weight_pct": 6.08
+      "name_cn": null,
+      "weight_pct": 6.0768
     },
     {
       "symbol": "MPC",
       "name": "Marathon Petroleum Corp",
-      "name_cn": "马拉松石油",
+      "name_cn": null,
       "weight_pct": 4.93
     },
     {
       "symbol": "PSX",
       "name": "Phillips 66",
-      "name_cn": "菲利普斯 66",
-      "weight_pct": 4.91
+      "name_cn": null,
+      "weight_pct": 4.9112
     },
     {
       "symbol": "VLO",
       "name": "Valero Energy Corp",
-      "name_cn": "瓦莱罗能源",
-      "weight_pct": 4.74
+      "name_cn": null,
+      "weight_pct": 4.7444
     },
     {
       "symbol": "EOG",
       "name": "EOG Resources Inc",
-      "name_cn": "EOG 能源",
-      "weight_pct": 4.55
+      "name_cn": null,
+      "weight_pct": 4.5512
     },
     {
       "symbol": "SLB",
       "name": "SLB Ltd",
-      "name_cn": "斯伦贝谢",
-      "weight_pct": 4.32
+      "name_cn": null,
+      "weight_pct": 4.3176
     },
     {
       "symbol": "KMI",
       "name": "Kinder Morgan Inc Class P",
-      "name_cn": "",
-      "weight_pct": 3.91
+      "name_cn": null,
+      "weight_pct": 3.9077
     },
     {
       "symbol": "WMB",
       "name": "Williams Companies Inc",
-      "name_cn": "",
-      "weight_pct": 3.86
+      "name_cn": null,
+      "weight_pct": 3.863
     }
   ]
 }

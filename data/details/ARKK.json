@@ -1,11 +1,12 @@
 {
   "ticker": "ARKK",
-  "name": "ARK",
+  "name": "ARK Innovation ETF",
   "name_cn": "ARK创新",
   "category": "Managed ETFs",
-  "updated_at": "2026-08-15T07:48:41.095684Z",
+  "updated_at": "2026-08-15T08:23:17.030846+00:00",
   "is_stale": false,
   "fallback_reason": null,
+  "data_source": "Yahoo Finance via yfinance",
   "chart": {
     "1W": [
       {
@@ -304,7 +305,7 @@
       },
       {
         "ts": "2026-02-23",
-        "close": 70
+        "close": 70.0
       },
       {
         "ts": "2026-02-24",
@@ -388,7 +389,7 @@
       },
       {
         "ts": "2026-03-24",
-        "close": 69
+        "close": 69.0
       },
       {
         "ts": "2026-03-25",
@@ -532,7 +533,7 @@
       },
       {
         "ts": "2026-05-14",
-        "close": 78
+        "close": 78.0
       },
       {
         "ts": "2026-05-15",
@@ -600,7 +601,7 @@
       },
       {
         "ts": "2026-06-09",
-        "close": 75
+        "close": 75.0
       },
       {
         "ts": "2026-06-10",
@@ -1314,7 +1315,7 @@
       },
       {
         "ts": "2026-02-23",
-        "close": 70
+        "close": 70.0
       },
       {
         "ts": "2026-02-24",
@@ -1398,7 +1399,7 @@
       },
       {
         "ts": "2026-03-24",
-        "close": 69
+        "close": 69.0
       },
       {
         "ts": "2026-03-25",
@@ -1542,7 +1543,7 @@
       },
       {
         "ts": "2026-05-14",
-        "close": 78
+        "close": 78.0
       },
       {
         "ts": "2026-05-15",
@@ -1610,7 +1611,7 @@
       },
       {
         "ts": "2026-06-09",
-        "close": 75
+        "close": 75.0
       },
       {
         "ts": "2026-06-10",
@@ -2108,7 +2109,7 @@
       },
       {
         "ts": "2022-11-25",
-        "close": 36
+        "close": 36.0
       },
       {
         "ts": "2022-12-01",
@@ -2644,7 +2645,7 @@
       },
       {
         "ts": "2025-02-25",
-        "close": 56
+        "close": 56.0
       },
       {
         "ts": "2025-03-03",
@@ -2684,7 +2685,7 @@
       },
       {
         "ts": "2025-04-25",
-        "close": 51
+        "close": 51.0
       },
       {
         "ts": "2025-05-01",
@@ -2936,7 +2937,7 @@
       },
       {
         "ts": "2026-05-14",
-        "close": 78
+        "close": 78.0
       },
       {
         "ts": "2026-05-20",
@@ -2952,7 +2953,7 @@
       },
       {
         "ts": "2026-06-09",
-        "close": 75
+        "close": 75.0
       },
       {
         "ts": "2026-06-15",
@@ -3006,23 +3007,19 @@
     "high_52w": 92.65,
     "low_52w": 62.94,
     "current_price": 81.1,
-    "drawdown_52w_pct": -12.47,
-    "avg_volume": 6291891,
-    "previous_close": 82.69,
+    "drawdown_52w_pct": -12.35,
+    "avg_volume": 6356910.0,
+    "previous_close": 82.59,
     "open_price": 82.62,
-    "bid_price": 80.78,
-    "bid_size": 900,
-    "ask_price": 81.3,
-    "ask_size": 700,
-    "day_low": 80.79,
+    "day_low": 80.785,
     "day_high": 82.62,
-    "volume": 4052900,
-    "net_assets": 5562265088,
+    "volume": 4052900.0,
+    "net_assets": 5562265088.0,
     "nav": 81.39,
-    "ytd_daily_total_return_pct": -7.55,
-    "beta_5y_monthly": 2.04,
-    "expense_ratio_net_pct": 75,
-    "yield_pct": 0
+    "ytd_daily_total_return_pct": 5.43,
+    "beta_5y_monthly": null,
+    "expense_ratio_net_pct": null,
+    "yield_pct": 0.0
   },
   "profile": {
     "description": "The fund is an actively-managed exchange-traded fund (\"ETF\") that will invest under normal circumstances primarily (at least 65% of its assets) in domestic and foreign equity securities of companies that are relevant to the fund's investment theme of disruptive innovation. Its investments in foreign equity securities will be in both developed and emerging markets. The fund may invest in foreign securities listed on foreign exchanges as well as American Depositary Receipts (“ADRs”) and Global Depositary Receipts (“GDRs”). The fund is non-diversified.",
@@ -3039,62 +3036,62 @@
     {
       "symbol": "TSLA",
       "name": "Tesla Inc",
-      "name_cn": "特斯拉",
-      "weight_pct": 9.43
+      "name_cn": null,
+      "weight_pct": 9.4301
     },
     {
       "symbol": "SPCX",
       "name": "Space Exploration Technologies Corp Class A",
-      "name_cn": "",
-      "weight_pct": 4.92
+      "name_cn": null,
+      "weight_pct": 4.9242
     },
     {
       "symbol": "TEM",
       "name": "Tempus AI Inc Class A common stock",
-      "name_cn": "",
-      "weight_pct": 4.82
+      "name_cn": null,
+      "weight_pct": 4.8153
     },
     {
       "symbol": "CRSP",
       "name": "CRISPR Therapeutics AG",
-      "name_cn": "",
-      "weight_pct": 4.66
+      "name_cn": null,
+      "weight_pct": 4.6629
     },
     {
       "symbol": "COIN",
       "name": "Coinbase Global Inc Ordinary Shares - Class A",
-      "name_cn": "Coinbase",
-      "weight_pct": 4.55
+      "name_cn": null,
+      "weight_pct": 4.5484
     },
     {
       "symbol": "SHOP",
       "name": "Shopify Inc Registered Shs -A- Subord Vtg",
-      "name_cn": "Shopify",
-      "weight_pct": 4.54
+      "name_cn": null,
+      "weight_pct": 4.5424
     },
     {
       "symbol": "AMD",
       "name": "Advanced Micro Devices Inc",
-      "name_cn": "超威半导体",
-      "weight_pct": 3.96
+      "name_cn": null,
+      "weight_pct": 3.9628
     },
     {
       "symbol": "CRCL",
       "name": "Circle Internet Group Inc Ordinary Shares - Class A",
-      "name_cn": "",
-      "weight_pct": 3.82
+      "name_cn": null,
+      "weight_pct": 3.8209
     },
     {
       "symbol": "HOOD",
       "name": "Robinhood Markets Inc Class A",
-      "name_cn": "Robinhood",
-      "weight_pct": 3.55
+      "name_cn": null,
+      "weight_pct": 3.5494
     },
     {
       "symbol": "TXG",
       "name": "10x Genomics Inc Ordinary Shares - Class A",
-      "name_cn": "",
-      "weight_pct": 3.44
+      "name_cn": null,
+      "weight_pct": 3.4381
     }
   ]
 }

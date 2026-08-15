@@ -1,11 +1,12 @@
 {
   "ticker": "SCHD",
-  "name": "Dividends",
+  "name": "Schwab U.S. Dividend Equity ETF",
   "name_cn": "高股息",
   "category": "Market",
-  "updated_at": "2026-08-15T07:48:30.792787Z",
+  "updated_at": "2026-08-15T08:23:16.296063+00:00",
   "is_stale": false,
   "fallback_reason": null,
+  "data_source": "Yahoo Finance via yfinance",
   "chart": {
     "1W": [
       {
@@ -248,7 +249,7 @@
       },
       {
         "ts": "2026-02-02",
-        "close": 30
+        "close": 30.0
       },
       {
         "ts": "2026-02-03",
@@ -352,7 +353,7 @@
       },
       {
         "ts": "2026-03-11",
-        "close": 31
+        "close": 31.0
       },
       {
         "ts": "2026-03-12",
@@ -946,7 +947,7 @@
       },
       {
         "ts": "2025-10-09",
-        "close": 27
+        "close": 27.0
       },
       {
         "ts": "2025-10-10",
@@ -998,7 +999,7 @@
       },
       {
         "ts": "2025-10-28",
-        "close": 27
+        "close": 27.0
       },
       {
         "ts": "2025-10-29",
@@ -1054,7 +1055,7 @@
       },
       {
         "ts": "2025-11-17",
-        "close": 27
+        "close": 27.0
       },
       {
         "ts": "2025-11-18",
@@ -1258,7 +1259,7 @@
       },
       {
         "ts": "2026-02-02",
-        "close": 30
+        "close": 30.0
       },
       {
         "ts": "2026-02-03",
@@ -1362,7 +1363,7 @@
       },
       {
         "ts": "2026-03-11",
-        "close": 31
+        "close": 31.0
       },
       {
         "ts": "2026-03-12",
@@ -2820,7 +2821,7 @@
       },
       {
         "ts": "2025-11-17",
-        "close": 27
+        "close": 27.0
       },
       {
         "ts": "2025-11-24",
@@ -2868,7 +2869,7 @@
       },
       {
         "ts": "2026-02-02",
-        "close": 30
+        "close": 30.0
       },
       {
         "ts": "2026-02-06",
@@ -3006,22 +3007,18 @@
     "high_52w": 34.54,
     "low_52w": 26.32,
     "current_price": 34.52,
-    "drawdown_52w_pct": -0.06,
-    "avg_volume": 21479298,
-    "previous_close": 34.47,
+    "drawdown_52w_pct": 0.0,
+    "avg_volume": 21379697.0,
+    "previous_close": 34.43,
     "open_price": 34.47,
-    "bid_price": 34.5,
-    "bid_size": 128900,
-    "ask_price": 34.51,
-    "ask_size": 154800,
     "day_low": 34.38,
     "day_high": 34.54,
-    "volume": 20668000,
-    "net_assets": 104163942400,
+    "volume": 20668000.0,
+    "net_assets": 104163942400.0,
     "nav": 34.42,
-    "ytd_daily_total_return_pct": 23.91,
-    "beta_5y_monthly": 0.65,
-    "expense_ratio_net_pct": 6,
+    "ytd_daily_total_return_pct": 25.85,
+    "beta_5y_monthly": null,
+    "expense_ratio_net_pct": null,
     "yield_pct": 3.13
   },
   "profile": {
@@ -3039,62 +3036,62 @@
     {
       "symbol": "ABT",
       "name": "Abbott Laboratories",
-      "name_cn": "雅培",
-      "weight_pct": 4.66
+      "name_cn": null,
+      "weight_pct": 4.6599
     },
     {
       "symbol": "AMGN",
       "name": "Amgen Inc",
-      "name_cn": "安进",
-      "weight_pct": 4.41
+      "name_cn": null,
+      "weight_pct": 4.4066
     },
     {
       "symbol": "MRK",
       "name": "Merck & Co Inc",
-      "name_cn": "默沙东",
-      "weight_pct": 4.35
+      "name_cn": null,
+      "weight_pct": 4.3511
     },
     {
       "symbol": "KO",
       "name": "Coca-Cola Co",
-      "name_cn": "可口可乐",
-      "weight_pct": 4.32
+      "name_cn": null,
+      "weight_pct": 4.3202
     },
     {
       "symbol": "UNH",
       "name": "UnitedHealth Group Inc",
-      "name_cn": "联合健康",
-      "weight_pct": 4.3
+      "name_cn": null,
+      "weight_pct": 4.2986
     },
     {
       "symbol": "HD",
       "name": "The Home Depot Inc",
-      "name_cn": "家得宝",
-      "weight_pct": 4.1
+      "name_cn": null,
+      "weight_pct": 4.0955
     },
     {
       "symbol": "PG",
       "name": "Procter & Gamble Co",
-      "name_cn": "宝洁",
-      "weight_pct": 3.95
+      "name_cn": null,
+      "weight_pct": 3.9486
     },
     {
       "symbol": "CVX",
       "name": "Chevron Corp",
-      "name_cn": "雪佛龙",
-      "weight_pct": 3.9
+      "name_cn": null,
+      "weight_pct": 3.8978
     },
     {
       "symbol": "VZ",
       "name": "Verizon Communications Inc",
-      "name_cn": "Verizon",
-      "weight_pct": 3.8
+      "name_cn": null,
+      "weight_pct": 3.8007
     },
     {
       "symbol": "PEP",
       "name": "PepsiCo Inc",
-      "name_cn": "百事可乐",
-      "weight_pct": 3.78
+      "name_cn": null,
+      "weight_pct": 3.782
     }
   ]
 }

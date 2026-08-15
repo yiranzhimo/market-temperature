@@ -1,11 +1,12 @@
 {
   "ticker": "GDX",
-  "name": "Gold Miners",
+  "name": "VanEck Gold Miners ETF",
   "name_cn": "金矿",
   "category": "Industries",
-  "updated_at": "2026-08-15T07:48:41.354052Z",
+  "updated_at": "2026-08-15T08:23:16.981591+00:00",
   "is_stale": false,
   "fallback_reason": null,
+  "data_source": "Yahoo Finance via yfinance",
   "chart": {
     "1W": [
       {
@@ -32,7 +33,7 @@
     "30D": [
       {
         "ts": "2026-07-15",
-        "close": 74
+        "close": 74.0
       },
       {
         "ts": "2026-07-16",
@@ -584,7 +585,7 @@
       },
       {
         "ts": "2026-06-03",
-        "close": 85
+        "close": 85.0
       },
       {
         "ts": "2026-06-04",
@@ -648,7 +649,7 @@
       },
       {
         "ts": "2026-06-26",
-        "close": 77
+        "close": 77.0
       },
       {
         "ts": "2026-06-29",
@@ -696,7 +697,7 @@
       },
       {
         "ts": "2026-07-15",
-        "close": 74
+        "close": 74.0
       },
       {
         "ts": "2026-07-16",
@@ -1594,7 +1595,7 @@
       },
       {
         "ts": "2026-06-03",
-        "close": 85
+        "close": 85.0
       },
       {
         "ts": "2026-06-04",
@@ -1658,7 +1659,7 @@
       },
       {
         "ts": "2026-06-26",
-        "close": 77
+        "close": 77.0
       },
       {
         "ts": "2026-06-29",
@@ -1706,7 +1707,7 @@
       },
       {
         "ts": "2026-07-15",
-        "close": 74
+        "close": 74.0
       },
       {
         "ts": "2026-07-16",
@@ -2028,7 +2029,7 @@
       },
       {
         "ts": "2022-07-28",
-        "close": 26
+        "close": 26.0
       },
       {
         "ts": "2022-08-03",
@@ -2068,7 +2069,7 @@
       },
       {
         "ts": "2022-09-27",
-        "close": 22
+        "close": 22.0
       },
       {
         "ts": "2022-10-03",
@@ -2216,7 +2217,7 @@
       },
       {
         "ts": "2023-05-10",
-        "close": 35
+        "close": 35.0
       },
       {
         "ts": "2023-05-16",
@@ -2240,7 +2241,7 @@
       },
       {
         "ts": "2023-06-15",
-        "close": 31
+        "close": 31.0
       },
       {
         "ts": "2023-06-23",
@@ -2320,7 +2321,7 @@
       },
       {
         "ts": "2023-10-16",
-        "close": 29
+        "close": 29.0
       },
       {
         "ts": "2023-10-20",
@@ -2560,7 +2561,7 @@
       },
       {
         "ts": "2024-10-16",
-        "close": 41
+        "close": 41.0
       },
       {
         "ts": "2024-10-22",
@@ -2612,7 +2613,7 @@
       },
       {
         "ts": "2025-01-03",
-        "close": 35
+        "close": 35.0
       },
       {
         "ts": "2025-01-13",
@@ -2948,7 +2949,7 @@
       },
       {
         "ts": "2026-06-03",
-        "close": 85
+        "close": 85.0
       },
       {
         "ts": "2026-06-09",
@@ -2964,7 +2965,7 @@
       },
       {
         "ts": "2026-06-26",
-        "close": 77
+        "close": 77.0
       },
       {
         "ts": "2026-07-06",
@@ -3006,22 +3007,18 @@
     "high_52w": 117.18,
     "low_52w": 56.59,
     "current_price": 89.97,
-    "drawdown_52w_pct": -23.22,
-    "avg_volume": 22493090,
-    "previous_close": 88.18,
+    "drawdown_52w_pct": -22.33,
+    "avg_volume": 22633775.0,
+    "previous_close": 88.27,
     "open_price": 89.64,
-    "bid_price": 90.1,
-    "bid_size": 600,
-    "ask_price": 89.94,
-    "ask_size": 1600,
     "day_low": 89.36,
     "day_high": 91.02,
-    "volume": 15194600,
-    "net_assets": 22654609408,
+    "volume": 15194600.0,
+    "net_assets": 22654609408.0,
     "nav": 88.42,
-    "ytd_daily_total_return_pct": -13.67,
-    "beta_5y_monthly": 0.71,
-    "expense_ratio_net_pct": 51,
+    "ytd_daily_total_return_pct": 4.9,
+    "beta_5y_monthly": null,
+    "expense_ratio_net_pct": null,
     "yield_pct": 0.85
   },
   "profile": {
@@ -3039,62 +3036,62 @@
     {
       "symbol": "NEM",
       "name": "Newmont Corp",
-      "name_cn": "纽蒙特",
-      "weight_pct": 10.49
+      "name_cn": null,
+      "weight_pct": 10.4885
     },
     {
       "symbol": "AEM.TO",
       "name": "Agnico Eagle Mines Ltd",
-      "name_cn": "",
-      "weight_pct": 10.18
+      "name_cn": null,
+      "weight_pct": 10.1844
     },
     {
       "symbol": "ABX.TO",
       "name": "Barrick Mining Corp",
-      "name_cn": "",
-      "weight_pct": 8.01
+      "name_cn": null,
+      "weight_pct": 8.0149
     },
     {
       "symbol": "WPM.TO",
       "name": "Wheaton Precious Metals Corp",
-      "name_cn": "",
-      "weight_pct": 5.56
+      "name_cn": null,
+      "weight_pct": 5.5578
     },
     {
       "symbol": "FNV.TO",
       "name": "Franco-Nevada Corp",
-      "name_cn": "",
-      "weight_pct": 5.1
+      "name_cn": null,
+      "weight_pct": 5.1036
     },
     {
       "symbol": "AU",
       "name": "Anglogold Ashanti PLC",
-      "name_cn": "",
-      "weight_pct": 5.04
+      "name_cn": null,
+      "weight_pct": 5.0417
     },
     {
       "symbol": "K.TO",
       "name": "Kinross Gold Corp",
-      "name_cn": "",
-      "weight_pct": 4.32
+      "name_cn": null,
+      "weight_pct": 4.3173
     },
     {
       "symbol": "GFI",
       "name": "Gold Fields Ltd ADR",
-      "name_cn": "",
-      "weight_pct": 3.99
+      "name_cn": null,
+      "weight_pct": 3.989
     },
     {
       "symbol": "PAAS.TO",
       "name": "Pan American Silver Corp",
-      "name_cn": "",
-      "weight_pct": 2.87
+      "name_cn": null,
+      "weight_pct": 2.8721
     },
     {
       "symbol": "NST.AX",
       "name": "Northern Star Resources Ltd",
-      "name_cn": "",
-      "weight_pct": 2.81
+      "name_cn": null,
+      "weight_pct": 2.8119
     }
   ]
 }

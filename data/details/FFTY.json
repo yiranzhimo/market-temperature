@@ -1,11 +1,12 @@
 {
   "ticker": "FFTY",
-  "name": "IBD50",
+  "name": "CapForce IBD 50 ETF",
   "name_cn": "IBD50",
   "category": "Managed ETFs",
-  "updated_at": "2026-08-15T07:48:43.270526Z",
+  "updated_at": "2026-08-15T08:23:17.171053+00:00",
   "is_stale": false,
-  "fallback_reason": "Top holdings are unavailable from the current upstream source.",
+  "fallback_reason": null,
+  "data_source": "Yahoo Finance via yfinance",
   "chart": {
     "1W": [
       {
@@ -200,7 +201,7 @@
       },
       {
         "ts": "2026-01-14",
-        "close": 37
+        "close": 37.0
       },
       {
         "ts": "2026-01-15",
@@ -412,7 +413,7 @@
       },
       {
         "ts": "2026-04-01",
-        "close": 34
+        "close": 34.0
       },
       {
         "ts": "2026-04-02",
@@ -520,7 +521,7 @@
       },
       {
         "ts": "2026-05-11",
-        "close": 42
+        "close": 42.0
       },
       {
         "ts": "2026-05-12",
@@ -676,7 +677,7 @@
       },
       {
         "ts": "2026-07-08",
-        "close": 40
+        "close": 40.0
       },
       {
         "ts": "2026-07-09",
@@ -926,7 +927,7 @@
       },
       {
         "ts": "2025-10-02",
-        "close": 38
+        "close": 38.0
       },
       {
         "ts": "2025-10-03",
@@ -1022,7 +1023,7 @@
       },
       {
         "ts": "2025-11-05",
-        "close": 39
+        "close": 39.0
       },
       {
         "ts": "2025-11-06",
@@ -1210,7 +1211,7 @@
       },
       {
         "ts": "2026-01-14",
-        "close": 37
+        "close": 37.0
       },
       {
         "ts": "2026-01-15",
@@ -1422,7 +1423,7 @@
       },
       {
         "ts": "2026-04-01",
-        "close": 34
+        "close": 34.0
       },
       {
         "ts": "2026-04-02",
@@ -1530,7 +1531,7 @@
       },
       {
         "ts": "2026-05-11",
-        "close": 42
+        "close": 42.0
       },
       {
         "ts": "2026-05-12",
@@ -1686,7 +1687,7 @@
       },
       {
         "ts": "2026-07-08",
-        "close": 40
+        "close": 40.0
       },
       {
         "ts": "2026-07-09",
@@ -1812,7 +1813,7 @@
       },
       {
         "ts": "2021-09-02",
-        "close": 50
+        "close": 50.0
       },
       {
         "ts": "2021-09-09",
@@ -1952,7 +1953,7 @@
       },
       {
         "ts": "2022-04-01",
-        "close": 39
+        "close": 39.0
       },
       {
         "ts": "2022-04-08",
@@ -2696,7 +2697,7 @@
       },
       {
         "ts": "2025-05-13",
-        "close": 29
+        "close": 29.0
       },
       {
         "ts": "2025-05-20",
@@ -2812,7 +2813,7 @@
       },
       {
         "ts": "2025-11-05",
-        "close": 39
+        "close": 39.0
       },
       {
         "ts": "2025-11-11",
@@ -3006,26 +3007,22 @@
     "high_52w": 44.08,
     "low_52w": 31.61,
     "current_price": 37.79,
-    "drawdown_52w_pct": -14.27,
-    "avg_volume": 22270,
+    "drawdown_52w_pct": -14.02,
+    "avg_volume": 34462.0,
     "previous_close": 37.42,
     "open_price": 37.39,
-    "bid_price": 37.32,
-    "bid_size": 200,
-    "ask_price": 38.14,
-    "ask_size": 100,
     "day_low": 37.39,
     "day_high": 37.89,
-    "volume": 12600,
-    "net_assets": 79527448,
-    "nav": 37.79,
-    "ytd_daily_total_return_pct": 6.09,
-    "beta_5y_monthly": 1.26,
-    "expense_ratio_net_pct": 80,
-    "yield_pct": 0
+    "volume": 12600.0,
+    "net_assets": 79527448.0,
+    "nav": 37.4501,
+    "ytd_daily_total_return_pct": 8.56,
+    "beta_5y_monthly": null,
+    "expense_ratio_net_pct": null,
+    "yield_pct": 1.27
   },
   "profile": {
-    "description": null,
+    "description": "The fund will normally invest at least 80% of its net assets (including investment borrowings) in securities that comprise the index. The IBD® 50 Index is a weekly, rules-based, computer-generated stock index compiled and published by Investor's Business Daily® (\"IBD\" or the \"index provider\") that seeks to identify the current top 50 growth stocks.",
     "sector": null,
     "industry": null,
     "country": null,
@@ -3034,6 +3031,67 @@
     "market_cap": null,
     "quote_type": "ETF"
   },
-  "holdings_status": "unavailable",
-  "holdings_top10": []
+  "holdings_status": "available",
+  "holdings_top10": [
+    {
+      "symbol": "ENVA",
+      "name": "Enova International Inc",
+      "name_cn": null,
+      "weight_pct": 3.6802
+    },
+    {
+      "symbol": "OSCR",
+      "name": "Oscar Health Inc Class A",
+      "name_cn": null,
+      "weight_pct": 3.6195
+    },
+    {
+      "symbol": "SEZL",
+      "name": "Sezzle Inc",
+      "name_cn": null,
+      "weight_pct": 3.5916
+    },
+    {
+      "symbol": "CARE",
+      "name": "Carter Bankshares Inc",
+      "name_cn": null,
+      "weight_pct": 3.5514
+    },
+    {
+      "symbol": "INDV",
+      "name": "Indivior Pharmaceuticals Inc Ordinary Share",
+      "name_cn": null,
+      "weight_pct": 3.5362
+    },
+    {
+      "symbol": "DAVE",
+      "name": "Dave Inc Ordinary Shares - Class A",
+      "name_cn": null,
+      "weight_pct": 3.4853
+    },
+    {
+      "symbol": "TGTX",
+      "name": "TG Therapeutics Inc",
+      "name_cn": null,
+      "weight_pct": 3.4481
+    },
+    {
+      "symbol": "LQDA",
+      "name": "Liquidia Corp Ordinary Shares",
+      "name_cn": null,
+      "weight_pct": 3.4335
+    },
+    {
+      "symbol": "KRYS",
+      "name": "Krystal Biotech Inc",
+      "name_cn": null,
+      "weight_pct": 3.3271
+    },
+    {
+      "symbol": "KNSA",
+      "name": "Kiniksa Pharmaceuticals International PLC Class A",
+      "name_cn": null,
+      "weight_pct": 3.2561
+    }
+  ]
 }

@@ -1,11 +1,12 @@
 {
   "ticker": "ITA",
-  "name": "Aerospace",
+  "name": "iShares U.S. Aerospace & Defense ETF",
   "name_cn": "国防",
   "category": "Industries",
-  "updated_at": "2026-08-15T07:48:38.464700Z",
+  "updated_at": "2026-08-15T08:23:16.763221+00:00",
   "is_stale": false,
-  "fallback_reason": "Top holdings are unavailable from the current upstream source.",
+  "fallback_reason": null,
+  "data_source": "Yahoo Finance via yfinance",
   "chart": {
     "1W": [
       {
@@ -26,7 +27,7 @@
       },
       {
         "ts": "2026-08-14",
-        "close": 253.215
+        "close": 253.22
       }
     ],
     "30D": [
@@ -120,7 +121,7 @@
       },
       {
         "ts": "2026-08-14",
-        "close": 253.215
+        "close": 253.22
       }
     ],
     "MTD": [
@@ -162,7 +163,7 @@
       },
       {
         "ts": "2026-08-14",
-        "close": 253.215
+        "close": 253.22
       }
     ],
     "YTD": [
@@ -256,7 +257,7 @@
       },
       {
         "ts": "2026-02-04",
-        "close": 228
+        "close": 228.0
       },
       {
         "ts": "2026-02-05",
@@ -448,7 +449,7 @@
       },
       {
         "ts": "2026-04-15",
-        "close": 234
+        "close": 234.0
       },
       {
         "ts": "2026-04-16",
@@ -784,7 +785,7 @@
       },
       {
         "ts": "2026-08-14",
-        "close": 253.215
+        "close": 253.22
       }
     ],
     "1Y": [
@@ -1166,7 +1167,7 @@
       },
       {
         "ts": "2025-12-29",
-        "close": 217
+        "close": 217.0
       },
       {
         "ts": "2025-12-30",
@@ -1266,7 +1267,7 @@
       },
       {
         "ts": "2026-02-04",
-        "close": 228
+        "close": 228.0
       },
       {
         "ts": "2026-02-05",
@@ -1458,7 +1459,7 @@
       },
       {
         "ts": "2026-04-15",
-        "close": 234
+        "close": 234.0
       },
       {
         "ts": "2026-04-16",
@@ -1794,7 +1795,7 @@
       },
       {
         "ts": "2026-08-14",
-        "close": 253.215
+        "close": 253.22
       }
     ],
     "5Y": [
@@ -2164,7 +2165,7 @@
       },
       {
         "ts": "2023-02-22",
-        "close": 116
+        "close": 116.0
       },
       {
         "ts": "2023-02-28",
@@ -2916,7 +2917,7 @@
       },
       {
         "ts": "2026-04-15",
-        "close": 234
+        "close": 234.0
       },
       {
         "ts": "2026-04-21",
@@ -2996,7 +2997,7 @@
       },
       {
         "ts": "2026-08-14",
-        "close": 253.215
+        "close": 253.22
       }
     ]
   },
@@ -3006,26 +3007,22 @@
     "high_52w": 256.6,
     "low_52w": 191.82,
     "current_price": 253.22,
-    "drawdown_52w_pct": -1.32,
-    "avg_volume": 543530,
-    "previous_close": 248.91,
+    "drawdown_52w_pct": 0.0,
+    "avg_volume": 740187.0,
+    "previous_close": 249.69,
     "open_price": 250.3,
-    "bid_price": 253.18,
-    "bid_size": 600,
-    "ask_price": 253.25,
-    "ask_size": 500,
     "day_low": 250.3,
     "day_high": 253.26,
-    "volume": 410200,
-    "net_assets": 14095948800,
-    "nav": 253.22,
-    "ytd_daily_total_return_pct": 11.76,
-    "beta_5y_monthly": 0.81,
-    "expense_ratio_net_pct": 37,
-    "yield_pct": 44
+    "volume": 410200.0,
+    "net_assets": 14095948800.0,
+    "nav": 249.6128,
+    "ytd_daily_total_return_pct": 17.95,
+    "beta_5y_monthly": null,
+    "expense_ratio_net_pct": null,
+    "yield_pct": 0.44
   },
   "profile": {
-    "description": null,
+    "description": "The index measures the performance of the aerospace and defense sector of the U.S. equity market, as defined by SPDJI. The fund generally will invest at least 80% of its assets in the component securities of its index and in investments that have economic characteristics that are substantially identical to the component securities of its index and may invest up to 20% of its assets in certain futures, options and swap contracts, cash and cash equivalents. The fund is non-diversified.",
     "sector": null,
     "industry": null,
     "country": null,
@@ -3034,6 +3031,67 @@
     "market_cap": null,
     "quote_type": "ETF"
   },
-  "holdings_status": "unavailable",
-  "holdings_top10": []
+  "holdings_status": "available",
+  "holdings_top10": [
+    {
+      "symbol": "GE",
+      "name": "GE Aerospace",
+      "name_cn": null,
+      "weight_pct": 22.0642
+    },
+    {
+      "symbol": "RTX",
+      "name": "RTX Corp",
+      "name_cn": null,
+      "weight_pct": 17.0225
+    },
+    {
+      "symbol": "BA",
+      "name": "Boeing Co",
+      "name_cn": null,
+      "weight_pct": 8.9956
+    },
+    {
+      "symbol": "HWM",
+      "name": "Howmet Aerospace Inc",
+      "name_cn": null,
+      "weight_pct": 4.7811
+    },
+    {
+      "symbol": "GD",
+      "name": "General Dynamics Corp",
+      "name_cn": null,
+      "weight_pct": 4.7508
+    },
+    {
+      "symbol": "LMT",
+      "name": "Lockheed Martin Corp",
+      "name_cn": null,
+      "weight_pct": 4.6906
+    },
+    {
+      "symbol": "TDG",
+      "name": "TransDigm Group Inc",
+      "name_cn": null,
+      "weight_pct": 4.3726
+    },
+    {
+      "symbol": "NOC",
+      "name": "Northrop Grumman Corp",
+      "name_cn": null,
+      "weight_pct": 4.2286
+    },
+    {
+      "symbol": "LHX",
+      "name": "L3Harris Technologies Inc",
+      "name_cn": null,
+      "weight_pct": 3.6664
+    },
+    {
+      "symbol": "AXON",
+      "name": "Axon Enterprise Inc",
+      "name_cn": null,
+      "weight_pct": 3.0216
+    }
+  ]
 }

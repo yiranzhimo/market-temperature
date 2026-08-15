@@ -1,11 +1,12 @@
 {
   "ticker": "IYR",
-  "name": "REITs",
+  "name": "iShares U.S. Real Estate ETF",
   "name_cn": "房地产信托",
   "category": "Industries",
-  "updated_at": "2026-08-15T07:48:38.623367Z",
+  "updated_at": "2026-08-15T08:23:16.739548+00:00",
   "is_stale": false,
-  "fallback_reason": "Top holdings are unavailable from the current upstream source.",
+  "fallback_reason": null,
+  "data_source": "Yahoo Finance via yfinance",
   "chart": {
     "1W": [
       {
@@ -60,7 +61,7 @@
       },
       {
         "ts": "2026-07-24",
-        "close": 107
+        "close": 107.0
       },
       {
         "ts": "2026-07-27",
@@ -252,7 +253,7 @@
       },
       {
         "ts": "2026-02-03",
-        "close": 95
+        "close": 95.0
       },
       {
         "ts": "2026-02-04",
@@ -584,7 +585,7 @@
       },
       {
         "ts": "2026-06-03",
-        "close": 100
+        "close": 100.0
       },
       {
         "ts": "2026-06-04",
@@ -680,7 +681,7 @@
       },
       {
         "ts": "2026-07-09",
-        "close": 103
+        "close": 103.0
       },
       {
         "ts": "2026-07-10",
@@ -724,7 +725,7 @@
       },
       {
         "ts": "2026-07-24",
-        "close": 107
+        "close": 107.0
       },
       {
         "ts": "2026-07-27",
@@ -934,7 +935,7 @@
       },
       {
         "ts": "2025-10-06",
-        "close": 96
+        "close": 96.0
       },
       {
         "ts": "2025-10-07",
@@ -1262,7 +1263,7 @@
       },
       {
         "ts": "2026-02-03",
-        "close": 95
+        "close": 95.0
       },
       {
         "ts": "2026-02-04",
@@ -1594,7 +1595,7 @@
       },
       {
         "ts": "2026-06-03",
-        "close": 100
+        "close": 100.0
       },
       {
         "ts": "2026-06-04",
@@ -1690,7 +1691,7 @@
       },
       {
         "ts": "2026-07-09",
-        "close": 103
+        "close": 103.0
       },
       {
         "ts": "2026-07-10",
@@ -1734,7 +1735,7 @@
       },
       {
         "ts": "2026-07-24",
-        "close": 107
+        "close": 107.0
       },
       {
         "ts": "2026-07-27",
@@ -1804,7 +1805,7 @@
       },
       {
         "ts": "2021-08-20",
-        "close": 107
+        "close": 107.0
       },
       {
         "ts": "2021-08-26",
@@ -2316,7 +2317,7 @@
       },
       {
         "ts": "2023-10-10",
-        "close": 78
+        "close": 78.0
       },
       {
         "ts": "2023-10-16",
@@ -2948,7 +2949,7 @@
       },
       {
         "ts": "2026-06-03",
-        "close": 100
+        "close": 100.0
       },
       {
         "ts": "2026-06-09",
@@ -3001,30 +3002,96 @@
     ]
   },
   "metrics": {
-    "trailing_pe": null,
+    "trailing_pe": 28.41,
     "forward_pe": null,
     "high_52w": 108.17,
     "low_52w": 92.45,
     "current_price": 105.06,
-    "drawdown_52w_pct": -2.88,
-    "avg_volume": 5403360,
-    "previous_close": 105.08,
+    "drawdown_52w_pct": -2.05,
+    "avg_volume": 5641413.0,
+    "previous_close": 104.89,
     "open_price": 104.96,
-    "bid_price": null,
-    "bid_size": null,
-    "ask_price": null,
-    "ask_size": null,
     "day_low": 104.67,
     "day_high": 105.3,
-    "volume": 4256900,
-    "net_assets": 39615.95,
-    "nav": 105.06,
-    "ytd_daily_total_return_pct": 11.78,
-    "beta_5y_monthly": 0.72,
-    "expense_ratio_net_pct": 0.37,
+    "volume": 4256900.0,
+    "net_assets": 4599244288.0,
+    "nav": 104.8511,
+    "ytd_daily_total_return_pct": 11.9,
+    "beta_5y_monthly": null,
+    "expense_ratio_net_pct": null,
     "yield_pct": 2.15
   },
-  "profile": null,
-  "holdings_status": "unavailable",
-  "holdings_top10": []
+  "profile": {
+    "description": "The fund seeks to track the investment results of the Dow Jones U.S. Real Estate Capped Index, which measures the performance of the real estate sector of the U.S. equity market, as defined by the \"index provider\". It generally invests at least 80% of its assets in the component securities of its underlying index and in investments that have economic characteristics that are substantially identical to the component securities of its underlying index.",
+    "sector": null,
+    "industry": null,
+    "country": null,
+    "website": null,
+    "employees": null,
+    "market_cap": null,
+    "quote_type": "ETF"
+  },
+  "holdings_status": "available",
+  "holdings_top10": [
+    {
+      "symbol": "WELL",
+      "name": "Welltower Inc",
+      "name_cn": null,
+      "weight_pct": 10.8968
+    },
+    {
+      "symbol": "PLD",
+      "name": "Prologis Inc",
+      "name_cn": null,
+      "weight_pct": 9.0765
+    },
+    {
+      "symbol": "SPG",
+      "name": "Simon Property Group Inc",
+      "name_cn": null,
+      "weight_pct": 4.7646
+    },
+    {
+      "symbol": "DLR",
+      "name": "Digital Realty Trust Inc",
+      "name_cn": null,
+      "weight_pct": 4.7224
+    },
+    {
+      "symbol": "EQIX",
+      "name": "Equinix Inc",
+      "name_cn": null,
+      "weight_pct": 4.3394
+    },
+    {
+      "symbol": "O",
+      "name": "Realty Income Corp",
+      "name_cn": null,
+      "weight_pct": 4.2899
+    },
+    {
+      "symbol": "AMT",
+      "name": "American Tower Corp",
+      "name_cn": null,
+      "weight_pct": 3.9812
+    },
+    {
+      "symbol": "PSA",
+      "name": "Public Storage",
+      "name_cn": null,
+      "weight_pct": 3.9162
+    },
+    {
+      "symbol": "VTR",
+      "name": "Ventas Inc",
+      "name_cn": null,
+      "weight_pct": 3.2746
+    },
+    {
+      "symbol": "CBRE",
+      "name": "CBRE Group Inc Class A",
+      "name_cn": null,
+      "weight_pct": 3.0964
+    }
+  ]
 }

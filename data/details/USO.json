@@ -1,11 +1,12 @@
 {
   "ticker": "USO",
-  "name": "Oil",
+  "name": "United States Oil Fund, LP",
   "name_cn": "原油",
   "category": "Others",
-  "updated_at": "2026-08-15T07:48:44.082936Z",
+  "updated_at": "2026-08-15T08:23:17.282205+00:00",
   "is_stale": false,
-  "fallback_reason": "Top holdings are unavailable from the current upstream source.",
+  "fallback_reason": null,
+  "data_source": "Yahoo Finance via yfinance",
   "chart": {
     "1W": [
       {
@@ -532,7 +533,7 @@
       },
       {
         "ts": "2026-05-14",
-        "close": 143
+        "close": 143.0
       },
       {
         "ts": "2026-05-15",
@@ -560,7 +561,7 @@
       },
       {
         "ts": "2026-05-26",
-        "close": 137
+        "close": 137.0
       },
       {
         "ts": "2026-05-27",
@@ -866,7 +867,7 @@
       },
       {
         "ts": "2025-09-11",
-        "close": 73
+        "close": 73.0
       },
       {
         "ts": "2025-09-12",
@@ -958,7 +959,7 @@
       },
       {
         "ts": "2025-10-14",
-        "close": 69
+        "close": 69.0
       },
       {
         "ts": "2025-10-15",
@@ -1542,7 +1543,7 @@
       },
       {
         "ts": "2026-05-14",
-        "close": 143
+        "close": 143.0
       },
       {
         "ts": "2026-05-15",
@@ -1570,7 +1571,7 @@
       },
       {
         "ts": "2026-05-26",
-        "close": 137
+        "close": 137.0
       },
       {
         "ts": "2026-05-27",
@@ -2936,7 +2937,7 @@
       },
       {
         "ts": "2026-05-14",
-        "close": 143
+        "close": 143.0
       },
       {
         "ts": "2026-05-20",
@@ -3006,23 +3007,19 @@
     "high_52w": 154.08,
     "low_52w": 65.99,
     "current_price": 126.6,
-    "drawdown_52w_pct": -17.83,
-    "avg_volume": 6779704,
-    "previous_close": 124.8,
+    "drawdown_52w_pct": -17.23,
+    "avg_volume": 6714003.0,
+    "previous_close": 125.03,
     "open_price": 124.79,
-    "bid_price": 126.8,
-    "bid_size": 100,
-    "ask_price": 126.62,
-    "ask_size": 300,
     "day_low": 124.17,
     "day_high": 126.92,
-    "volume": 3831900,
-    "net_assets": 1989134080,
-    "nav": 124.94,
-    "ytd_daily_total_return_pct": 86.64,
-    "beta_5y_monthly": 0.18,
-    "expense_ratio_net_pct": 86,
-    "yield_pct": 0
+    "volume": 3831900.0,
+    "net_assets": 1989134080.0,
+    "nav": 124.935,
+    "ytd_daily_total_return_pct": 83.05,
+    "beta_5y_monthly": null,
+    "expense_ratio_net_pct": null,
+    "yield_pct": 0.0
   },
   "profile": {
     "description": "USO seeks to achieve its investment objective by investing primarily in futures contracts for light, sweet crude oil, other types of crude oil, diesel-heating oil, gasoline, natural gas, and other petroleum-based fuels.",

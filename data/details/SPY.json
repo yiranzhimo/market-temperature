@@ -1,11 +1,12 @@
 {
   "ticker": "SPY",
-  "name": "S&P 500",
+  "name": "State Street SPDR S&P 500 ETF Trust",
   "name_cn": "标普500",
   "category": "Market",
-  "updated_at": "2026-08-15T07:40:49.703501Z",
+  "updated_at": "2026-08-15T08:23:16.105379+00:00",
   "is_stale": false,
   "fallback_reason": null,
+  "data_source": "Yahoo Finance via yfinance",
   "chart": {
     "1W": [
       {
@@ -652,7 +653,7 @@
       },
       {
         "ts": "2026-06-29",
-        "close": 741
+        "close": 741.0
       },
       {
         "ts": "2026-06-30",
@@ -878,7 +879,7 @@
       },
       {
         "ts": "2025-09-16",
-        "close": 660
+        "close": 660.0
       },
       {
         "ts": "2025-09-17",
@@ -1038,7 +1039,7 @@
       },
       {
         "ts": "2025-11-11",
-        "close": 683
+        "close": 683.0
       },
       {
         "ts": "2025-11-12",
@@ -1662,7 +1663,7 @@
       },
       {
         "ts": "2026-06-29",
-        "close": 741
+        "close": 741.0
       },
       {
         "ts": "2026-06-30",
@@ -2436,7 +2437,7 @@
       },
       {
         "ts": "2024-04-11",
-        "close": 518
+        "close": 518.0
       },
       {
         "ts": "2024-04-17",
@@ -2508,7 +2509,7 @@
       },
       {
         "ts": "2024-07-30",
-        "close": 542
+        "close": 542.0
       },
       {
         "ts": "2024-08-06",
@@ -2816,7 +2817,7 @@
       },
       {
         "ts": "2025-11-11",
-        "close": 683
+        "close": 683.0
       },
       {
         "ts": "2025-11-17",
@@ -3006,22 +3007,18 @@
     "high_52w": 779.37,
     "low_52w": 629.28,
     "current_price": 776.34,
-    "drawdown_52w_pct": -0.39,
-    "avg_volume": 52348763,
-    "previous_close": 778.12,
+    "drawdown_52w_pct": -0.2,
+    "avg_volume": 52143141.0,
+    "previous_close": 777.88,
     "open_price": 778.54,
-    "bid_price": 775.95,
-    "bid_size": 200,
-    "ask_price": 776.15,
-    "ask_size": 360,
     "day_low": 775.43,
     "day_high": 778.8,
-    "volume": 31332500,
-    "net_assets": 795306885120,
-    "nav": 777.61,
-    "ytd_daily_total_return_pct": 10.09,
-    "beta_5y_monthly": 1,
-    "expense_ratio_net_pct": 9.45,
+    "volume": 31332500.0,
+    "net_assets": 795306885120.0,
+    "nav": 777.6082,
+    "ytd_daily_total_return_pct": 13.85,
+    "beta_5y_monthly": null,
+    "expense_ratio_net_pct": null,
     "yield_pct": 1.01
   },
   "profile": {
@@ -3039,62 +3036,62 @@
     {
       "symbol": "NVDA",
       "name": "NVIDIA Corp",
-      "name_cn": "英伟达",
-      "weight_pct": 7.55
+      "name_cn": null,
+      "weight_pct": 7.5494
     },
     {
       "symbol": "AAPL",
       "name": "Apple Inc",
-      "name_cn": "苹果",
-      "weight_pct": 7.04
+      "name_cn": null,
+      "weight_pct": 7.0445
     },
     {
       "symbol": "MSFT",
       "name": "Microsoft Corp",
-      "name_cn": "微软",
-      "weight_pct": 5.36
+      "name_cn": null,
+      "weight_pct": 5.3599
     },
     {
       "symbol": "AMZN",
       "name": "Amazon.com Inc",
-      "name_cn": "亚马逊",
-      "weight_pct": 4.13
+      "name_cn": null,
+      "weight_pct": 4.1276
     },
     {
       "symbol": "GOOGL",
       "name": "Alphabet Inc Class A",
-      "name_cn": "谷歌 A",
-      "weight_pct": 3.24
+      "name_cn": null,
+      "weight_pct": 3.2422
     },
     {
       "symbol": "AVGO",
       "name": "Broadcom Inc",
-      "name_cn": "博通",
-      "weight_pct": 2.86
+      "name_cn": null,
+      "weight_pct": 2.862
     },
     {
       "symbol": "GOOG",
       "name": "Alphabet Inc Class C",
-      "name_cn": "谷歌 C",
-      "weight_pct": 2.62
+      "name_cn": null,
+      "weight_pct": 2.6171
     },
     {
       "symbol": "META",
       "name": "Meta Platforms Inc Class A",
-      "name_cn": "Meta 平台",
-      "weight_pct": 1.9
+      "name_cn": null,
+      "weight_pct": 1.8981
     },
     {
       "symbol": "JPM",
       "name": "JPMorgan Chase & Co",
-      "name_cn": "摩根大通",
-      "weight_pct": 1.46
+      "name_cn": null,
+      "weight_pct": 1.4638
     },
     {
       "symbol": "BRK-B",
       "name": "Berkshire Hathaway Inc Class B",
-      "name_cn": "伯克希尔哈撒韦 B",
-      "weight_pct": 1.46
+      "name_cn": null,
+      "weight_pct": 1.4564
     }
   ]
 }

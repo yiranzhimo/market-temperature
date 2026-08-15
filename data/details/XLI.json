@@ -1,11 +1,12 @@
 {
   "ticker": "XLI",
-  "name": "Industrials",
+  "name": "State Street Industrial Select Sector SPDR ETF",
   "name_cn": "工业",
   "category": "Sectors",
-  "updated_at": "2026-08-15T07:48:33.328991Z",
+  "updated_at": "2026-08-15T08:23:16.435801+00:00",
   "is_stale": false,
   "fallback_reason": null,
+  "data_source": "Yahoo Finance via yfinance",
   "chart": {
     "1W": [
       {
@@ -388,7 +389,7 @@
       },
       {
         "ts": "2026-03-24",
-        "close": 164
+        "close": 164.0
       },
       {
         "ts": "2026-03-25",
@@ -512,7 +513,7 @@
       },
       {
         "ts": "2026-05-07",
-        "close": 174
+        "close": 174.0
       },
       {
         "ts": "2026-05-08",
@@ -894,7 +895,7 @@
       },
       {
         "ts": "2025-09-22",
-        "close": 153
+        "close": 153.0
       },
       {
         "ts": "2025-09-23",
@@ -1046,7 +1047,7 @@
       },
       {
         "ts": "2025-11-13",
-        "close": 152
+        "close": 152.0
       },
       {
         "ts": "2025-11-14",
@@ -1074,7 +1075,7 @@
       },
       {
         "ts": "2025-11-24",
-        "close": 150
+        "close": 150.0
       },
       {
         "ts": "2025-11-25",
@@ -1398,7 +1399,7 @@
       },
       {
         "ts": "2026-03-24",
-        "close": 164
+        "close": 164.0
       },
       {
         "ts": "2026-03-25",
@@ -1522,7 +1523,7 @@
       },
       {
         "ts": "2026-05-07",
-        "close": 174
+        "close": 174.0
       },
       {
         "ts": "2026-05-08",
@@ -2176,7 +2177,7 @@
       },
       {
         "ts": "2023-03-10",
-        "close": 99
+        "close": 99.0
       },
       {
         "ts": "2023-03-16",
@@ -2208,7 +2209,7 @@
       },
       {
         "ts": "2023-04-28",
-        "close": 100
+        "close": 100.0
       },
       {
         "ts": "2023-05-04",
@@ -2300,7 +2301,7 @@
       },
       {
         "ts": "2023-09-15",
-        "close": 105
+        "close": 105.0
       },
       {
         "ts": "2023-09-21",
@@ -2524,7 +2525,7 @@
       },
       {
         "ts": "2024-08-22",
-        "close": 128
+        "close": 128.0
       },
       {
         "ts": "2024-08-28",
@@ -2596,7 +2597,7 @@
       },
       {
         "ts": "2024-12-10",
-        "close": 139
+        "close": 139.0
       },
       {
         "ts": "2024-12-16",
@@ -2824,7 +2825,7 @@
       },
       {
         "ts": "2025-11-24",
-        "close": 150
+        "close": 150.0
       },
       {
         "ts": "2025-12-01",
@@ -3006,22 +3007,18 @@
     "high_52w": 188.19,
     "low_52w": 147.14,
     "current_price": 186.51,
-    "drawdown_52w_pct": -0.89,
-    "avg_volume": 7337949,
-    "previous_close": 185.97,
+    "drawdown_52w_pct": 0.0,
+    "avg_volume": 7286214.0,
+    "previous_close": 185.79,
     "open_price": 186.18,
-    "bid_price": 186.46,
-    "bid_size": 300,
-    "ask_price": 186.99,
-    "ask_size": 300,
     "day_low": 185.6,
     "day_high": 186.88,
-    "volume": 3590300,
-    "net_assets": 32876894208,
-    "nav": 185.79,
-    "ytd_daily_total_return_pct": 16.5,
-    "beta_5y_monthly": 0.87,
-    "expense_ratio_net_pct": 8,
+    "volume": 3590300.0,
+    "net_assets": 32876894208.0,
+    "nav": 185.7938,
+    "ytd_daily_total_return_pct": 20.24,
+    "beta_5y_monthly": null,
+    "expense_ratio_net_pct": null,
     "yield_pct": 1.15
   },
   "profile": {
@@ -3039,62 +3036,62 @@
     {
       "symbol": "GE",
       "name": "GE Aerospace",
-      "name_cn": "通用电气",
-      "weight_pct": 6.73
+      "name_cn": null,
+      "weight_pct": 6.7266
     },
     {
       "symbol": "CAT",
       "name": "Caterpillar Inc",
-      "name_cn": "卡特彼勒",
-      "weight_pct": 6.72
+      "name_cn": null,
+      "weight_pct": 6.7198
     },
     {
       "symbol": "RTX",
       "name": "RTX Corp",
-      "name_cn": "RTX (雷神技术)",
-      "weight_pct": 5.19
+      "name_cn": null,
+      "weight_pct": 5.1897
     },
     {
       "symbol": "GEV",
       "name": "GE Vernova Inc",
-      "name_cn": "",
-      "weight_pct": 4.76
+      "name_cn": null,
+      "weight_pct": 4.7648
     },
     {
       "symbol": "UNP",
       "name": "Union Pacific Corp",
-      "name_cn": "联合太平洋",
-      "weight_pct": 3.11
+      "name_cn": null,
+      "weight_pct": 3.1058
     },
     {
       "symbol": "BA",
       "name": "Boeing Co",
-      "name_cn": "波音",
-      "weight_pct": 3.05
+      "name_cn": null,
+      "weight_pct": 3.0511
     },
     {
       "symbol": "ETN",
       "name": "Eaton Corp PLC",
-      "name_cn": "伊顿",
-      "weight_pct": 2.89
+      "name_cn": null,
+      "weight_pct": 2.887
     },
     {
       "symbol": "DE",
       "name": "Deere & Co",
-      "name_cn": "迪尔",
-      "weight_pct": 2.67
+      "name_cn": null,
+      "weight_pct": 2.666
     },
     {
       "symbol": "UBER",
       "name": "Uber Technologies Inc",
-      "name_cn": "优步",
-      "weight_pct": 2.56
+      "name_cn": null,
+      "weight_pct": 2.5648
     },
     {
       "symbol": "PH",
       "name": "Parker Hannifin Corp",
-      "name_cn": "派克汉尼汾",
-      "weight_pct": 2.2
+      "name_cn": null,
+      "weight_pct": 2.2049
     }
   ]
 }

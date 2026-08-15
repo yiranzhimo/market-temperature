@@ -1,11 +1,12 @@
 {
   "ticker": "ITB",
-  "name": "Home Builder",
+  "name": "iShares U.S. Home Construction ETF",
   "name_cn": "房屋建造",
   "category": "Industries",
-  "updated_at": "2026-08-15T07:48:38.448358Z",
+  "updated_at": "2026-08-15T08:23:16.819565+00:00",
   "is_stale": false,
-  "fallback_reason": "Top holdings are unavailable from the current upstream source.",
+  "fallback_reason": null,
+  "data_source": "Yahoo Finance via yfinance",
   "chart": {
     "1W": [
       {
@@ -516,7 +517,7 @@
       },
       {
         "ts": "2026-05-08",
-        "close": 93
+        "close": 93.0
       },
       {
         "ts": "2026-05-11",
@@ -934,7 +935,7 @@
       },
       {
         "ts": "2025-10-06",
-        "close": 107
+        "close": 107.0
       },
       {
         "ts": "2025-10-07",
@@ -1526,7 +1527,7 @@
       },
       {
         "ts": "2026-05-08",
-        "close": 93
+        "close": 93.0
       },
       {
         "ts": "2026-05-11",
@@ -2444,7 +2445,7 @@
       },
       {
         "ts": "2024-04-23",
-        "close": 106
+        "close": 106.0
       },
       {
         "ts": "2024-04-29",
@@ -2644,7 +2645,7 @@
       },
       {
         "ts": "2025-02-25",
-        "close": 101
+        "close": 101.0
       },
       {
         "ts": "2025-03-03",
@@ -2932,7 +2933,7 @@
       },
       {
         "ts": "2026-05-08",
-        "close": 93
+        "close": 93.0
       },
       {
         "ts": "2026-05-14",
@@ -3003,29 +3004,25 @@
   "metrics": {
     "trailing_pe": 16.73,
     "forward_pe": null,
-    "high_52w": 118,
+    "high_52w": 118.0,
     "low_52w": 84.98,
     "current_price": 98.78,
-    "drawdown_52w_pct": -16.29,
-    "avg_volume": 1524350,
-    "previous_close": 99.57,
+    "drawdown_52w_pct": -15.67,
+    "avg_volume": 2222819.0,
+    "previous_close": 99.53,
     "open_price": 99.29,
-    "bid_price": 98.89,
-    "bid_size": 100,
-    "ask_price": 100.17,
-    "ask_size": 100,
     "day_low": 98.47,
     "day_high": 99.63,
-    "volume": 1233800,
-    "net_assets": 2159786500,
-    "nav": 98.78,
-    "ytd_daily_total_return_pct": -1.71,
-    "beta_5y_monthly": 1.08,
-    "expense_ratio_net_pct": 37,
-    "yield_pct": 0
+    "volume": 1233800.0,
+    "net_assets": 2159786496.0,
+    "nav": 99.489,
+    "ytd_daily_total_return_pct": 2.58,
+    "beta_5y_monthly": null,
+    "expense_ratio_net_pct": null,
+    "yield_pct": 0.68
   },
   "profile": {
-    "description": null,
+    "description": "The index measures the performance of the home construction sector of the U.S. equity market, as defined by the index provider. The fund generally will invest at least 80% of its assets in the component securities of its underlying index and may invest up to 20% of its assets in certain futures, options and swap contracts, cash and cash equivalents. It is non-diversified.",
     "sector": null,
     "industry": null,
     "country": null,
@@ -3034,6 +3031,67 @@
     "market_cap": null,
     "quote_type": "ETF"
   },
-  "holdings_status": "unavailable",
-  "holdings_top10": []
+  "holdings_status": "available",
+  "holdings_top10": [
+    {
+      "symbol": "DHI",
+      "name": "D.R. Horton Inc",
+      "name_cn": null,
+      "weight_pct": 16.4048
+    },
+    {
+      "symbol": "PHM",
+      "name": "PulteGroup Inc",
+      "name_cn": null,
+      "weight_pct": 10.4748
+    },
+    {
+      "symbol": "LEN",
+      "name": "Lennar Corp Class A",
+      "name_cn": null,
+      "weight_pct": 7.7071
+    },
+    {
+      "symbol": "NVR",
+      "name": "NVR Inc",
+      "name_cn": null,
+      "weight_pct": 7.215
+    },
+    {
+      "symbol": "SHW",
+      "name": "Sherwin-Williams Co",
+      "name_cn": null,
+      "weight_pct": 5.3344
+    },
+    {
+      "symbol": "TOL",
+      "name": "Toll Brothers Inc",
+      "name_cn": null,
+      "weight_pct": 5.291
+    },
+    {
+      "symbol": "HD",
+      "name": "The Home Depot Inc",
+      "name_cn": null,
+      "weight_pct": 4.9508
+    },
+    {
+      "symbol": "LOW",
+      "name": "Lowe's Companies Inc",
+      "name_cn": null,
+      "weight_pct": 4.5718
+    },
+    {
+      "symbol": "MAS",
+      "name": "Masco Corp",
+      "name_cn": null,
+      "weight_pct": 3.1549
+    },
+    {
+      "symbol": "LII",
+      "name": "Lennox International Inc",
+      "name_cn": null,
+      "weight_pct": 2.8814
+    }
+  ]
 }

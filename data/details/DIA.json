@@ -1,11 +1,12 @@
 {
   "ticker": "DIA",
-  "name": "Dow Jones",
+  "name": "State Street SPDR Dow Jones Industrial Average ETF Trust",
   "name_cn": "道指",
   "category": "Market",
-  "updated_at": "2026-08-15T07:48:31.027786Z",
+  "updated_at": "2026-08-15T08:23:16.152546+00:00",
   "is_stale": false,
   "fallback_reason": null,
+  "data_source": "Yahoo Finance via yfinance",
   "chart": {
     "1W": [
       {
@@ -292,7 +293,7 @@
       },
       {
         "ts": "2026-02-18",
-        "close": 497
+        "close": 497.0
       },
       {
         "ts": "2026-02-19",
@@ -372,7 +373,7 @@
       },
       {
         "ts": "2026-03-18",
-        "close": 463
+        "close": 463.0
       },
       {
         "ts": "2026-03-19",
@@ -472,7 +473,7 @@
       },
       {
         "ts": "2026-04-23",
-        "close": 493
+        "close": 493.0
       },
       {
         "ts": "2026-04-24",
@@ -1302,7 +1303,7 @@
       },
       {
         "ts": "2026-02-18",
-        "close": 497
+        "close": 497.0
       },
       {
         "ts": "2026-02-19",
@@ -1382,7 +1383,7 @@
       },
       {
         "ts": "2026-03-18",
-        "close": 463
+        "close": 463.0
       },
       {
         "ts": "2026-03-19",
@@ -1482,7 +1483,7 @@
       },
       {
         "ts": "2026-04-23",
-        "close": 493
+        "close": 493.0
       },
       {
         "ts": "2026-04-24",
@@ -1996,7 +1997,7 @@
       },
       {
         "ts": "2022-06-09",
-        "close": 323
+        "close": 323.0
       },
       {
         "ts": "2022-06-15",
@@ -2608,7 +2609,7 @@
       },
       {
         "ts": "2024-12-27",
-        "close": 430
+        "close": 430.0
       },
       {
         "ts": "2025-01-03",
@@ -3006,22 +3007,18 @@
     "high_52w": 546.75,
     "low_52w": 445.88,
     "current_price": 536.8,
-    "drawdown_52w_pct": -1.82,
-    "avg_volume": 4565066,
-    "previous_close": 538.07,
+    "drawdown_52w_pct": -1.11,
+    "avg_volume": 4525792.0,
+    "previous_close": 537.91,
     "open_price": 537.41,
-    "bid_price": 536.58,
-    "bid_size": 40,
-    "ask_price": 536.6,
-    "ask_size": 80,
     "day_low": 536.2,
     "day_high": 538.28,
-    "volume": 2086300,
-    "net_assets": 45207846912,
-    "nav": 537.84,
-    "ytd_daily_total_return_pct": 9.95,
-    "beta_5y_monthly": 0.8,
-    "expense_ratio_net_pct": 16,
+    "volume": 2086300.0,
+    "net_assets": 45207846912.0,
+    "nav": 537.8433,
+    "ytd_daily_total_return_pct": 11.7,
+    "beta_5y_monthly": null,
+    "expense_ratio_net_pct": null,
     "yield_pct": 1.37
   },
   "profile": {
@@ -3039,62 +3036,62 @@
     {
       "symbol": "GS",
       "name": "The Goldman Sachs Group Inc",
-      "name_cn": "高盛",
-      "weight_pct": 11.52
+      "name_cn": null,
+      "weight_pct": 11.5221
     },
     {
       "symbol": "CAT",
       "name": "Caterpillar Inc",
-      "name_cn": "卡特彼勒",
-      "weight_pct": 9.22
+      "name_cn": null,
+      "weight_pct": 9.2189
     },
     {
       "symbol": "MSFT",
       "name": "Microsoft Corp",
-      "name_cn": "微软",
-      "weight_pct": 5.26
+      "name_cn": null,
+      "weight_pct": 5.2579
     },
     {
       "symbol": "UNH",
       "name": "UnitedHealth Group Inc",
-      "name_cn": "联合健康",
-      "weight_pct": 4.69
+      "name_cn": null,
+      "weight_pct": 4.6886
     },
     {
       "symbol": "AMGN",
       "name": "Amgen Inc",
-      "name_cn": "安进",
-      "weight_pct": 4.36
+      "name_cn": null,
+      "weight_pct": 4.3578
     },
     {
       "symbol": "TRV",
       "name": "The Travelers Companies Inc",
-      "name_cn": "旅行者保险",
-      "weight_pct": 4.24
+      "name_cn": null,
+      "weight_pct": 4.2356
     },
     {
       "symbol": "V",
       "name": "Visa Inc Class A",
-      "name_cn": "Visa",
-      "weight_pct": 4.14
+      "name_cn": null,
+      "weight_pct": 4.1424
     },
     {
       "symbol": "GOOGL",
       "name": "Alphabet Inc Class A",
-      "name_cn": "谷歌 A",
-      "weight_pct": 4.03
+      "name_cn": null,
+      "weight_pct": 4.0293
     },
     {
       "symbol": "JPM",
       "name": "JPMorgan Chase & Co",
-      "name_cn": "摩根大通",
-      "weight_pct": 3.98
+      "name_cn": null,
+      "weight_pct": 3.9802
     },
     {
       "symbol": "SHW",
       "name": "Sherwin-Williams Co",
-      "name_cn": "宣伟",
-      "weight_pct": 3.86
+      "name_cn": null,
+      "weight_pct": 3.8564
     }
   ]
 }

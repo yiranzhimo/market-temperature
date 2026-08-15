@@ -1,11 +1,12 @@
 {
   "ticker": "MDY",
-  "name": "Mid Cap",
+  "name": "State Street SPDR S&P MIDCAP 400 ETF Trust",
   "name_cn": "中盘股",
   "category": "Market",
-  "updated_at": "2026-08-15T07:48:30.741368Z",
+  "updated_at": "2026-08-15T08:23:16.199698+00:00",
   "is_stale": false,
   "fallback_reason": null,
+  "data_source": "Yahoo Finance via yfinance",
   "chart": {
     "1W": [
       {
@@ -368,7 +369,7 @@
       },
       {
         "ts": "2026-03-17",
-        "close": 621
+        "close": 621.0
       },
       {
         "ts": "2026-03-18",
@@ -392,7 +393,7 @@
       },
       {
         "ts": "2026-03-25",
-        "close": 623
+        "close": 623.0
       },
       {
         "ts": "2026-03-26",
@@ -628,7 +629,7 @@
       },
       {
         "ts": "2026-06-18",
-        "close": 691
+        "close": 691.0
       },
       {
         "ts": "2026-06-22",
@@ -1378,7 +1379,7 @@
       },
       {
         "ts": "2026-03-17",
-        "close": 621
+        "close": 621.0
       },
       {
         "ts": "2026-03-18",
@@ -1402,7 +1403,7 @@
       },
       {
         "ts": "2026-03-25",
-        "close": 623
+        "close": 623.0
       },
       {
         "ts": "2026-03-26",
@@ -1638,7 +1639,7 @@
       },
       {
         "ts": "2026-06-18",
-        "close": 691
+        "close": 691.0
       },
       {
         "ts": "2026-06-22",
@@ -2316,7 +2317,7 @@
       },
       {
         "ts": "2023-10-10",
-        "close": 456
+        "close": 456.0
       },
       {
         "ts": "2023-10-16",
@@ -3006,22 +3007,18 @@
     "high_52w": 717.35,
     "low_52w": 568.21,
     "current_price": 716.91,
-    "drawdown_52w_pct": -0.06,
-    "avg_volume": 699440,
-    "previous_close": 714,
+    "drawdown_52w_pct": 0.0,
+    "avg_volume": 694968.0,
+    "previous_close": 714.6,
     "open_price": 714.83,
-    "bid_price": 716.73,
-    "bid_size": 40,
-    "ask_price": 716.57,
-    "ask_size": 640,
     "day_low": 712.57,
     "day_high": 717.35,
-    "volume": 440600,
-    "net_assets": 26491023360,
+    "volume": 440600.0,
+    "net_assets": 26491023360.0,
     "nav": 714.52,
-    "ytd_daily_total_return_pct": 14.29,
-    "beta_5y_monthly": 1.02,
-    "expense_ratio_net_pct": 23,
+    "ytd_daily_total_return_pct": 18.84,
+    "beta_5y_monthly": null,
+    "expense_ratio_net_pct": null,
     "yield_pct": 1.02
   },
   "profile": {
@@ -3039,62 +3036,62 @@
     {
       "symbol": "TWLO",
       "name": "Twilio Inc Class A",
-      "name_cn": "",
-      "weight_pct": 0.86
+      "name_cn": null,
+      "weight_pct": 0.8638
     },
     {
       "symbol": "CRS",
       "name": "Carpenter Technology Corp",
-      "name_cn": "",
-      "weight_pct": 0.85
+      "name_cn": null,
+      "weight_pct": 0.8454
     },
     {
       "symbol": "MKSI",
       "name": "MKS Inc",
-      "name_cn": "",
-      "weight_pct": 0.83
+      "name_cn": null,
+      "weight_pct": 0.8287
     },
     {
       "symbol": "CW",
       "name": "Curtiss-Wright Corp",
-      "name_cn": "",
-      "weight_pct": 0.77
+      "name_cn": null,
+      "weight_pct": 0.7722
     },
     {
       "symbol": "NVT",
       "name": "nVent Electric PLC",
-      "name_cn": "",
-      "weight_pct": 0.76
+      "name_cn": null,
+      "weight_pct": 0.7566
     },
     {
       "symbol": "ENTG",
       "name": "Entegris Inc",
-      "name_cn": "恩特格里斯",
-      "weight_pct": 0.76
+      "name_cn": null,
+      "weight_pct": 0.7566
     },
     {
       "symbol": "ATI",
       "name": "ATI Inc",
-      "name_cn": "",
-      "weight_pct": 0.74
+      "name_cn": null,
+      "weight_pct": 0.742
     },
     {
       "symbol": "ILMN",
       "name": "Illumina Inc",
-      "name_cn": "因美纳",
-      "weight_pct": 0.73
+      "name_cn": null,
+      "weight_pct": 0.7338
     },
     {
       "symbol": "FTI",
       "name": "TechnipFMC PLC",
-      "name_cn": "",
-      "weight_pct": 0.73
+      "name_cn": null,
+      "weight_pct": 0.7292
     },
     {
       "symbol": "STRL",
       "name": "Sterling Infrastructure Inc",
-      "name_cn": "",
-      "weight_pct": 0.71
+      "name_cn": null,
+      "weight_pct": 0.7105
     }
   ]
 }

@@ -1,11 +1,12 @@
 {
   "ticker": "XLF",
-  "name": "Finance",
+  "name": "State Street Financial Select Sector SPDR ETF",
   "name_cn": "金融",
   "category": "Sectors",
-  "updated_at": "2026-08-15T07:48:33.410401Z",
+  "updated_at": "2026-08-15T08:23:16.366718+00:00",
   "is_stale": false,
   "fallback_reason": null,
+  "data_source": "Yahoo Finance via yfinance",
   "chart": {
     "1W": [
       {
@@ -76,7 +77,7 @@
       },
       {
         "ts": "2026-07-30",
-        "close": 57
+        "close": 57.0
       },
       {
         "ts": "2026-07-31",
@@ -92,7 +93,7 @@
       },
       {
         "ts": "2026-08-05",
-        "close": 58
+        "close": 58.0
       },
       {
         "ts": "2026-08-06",
@@ -134,7 +135,7 @@
       },
       {
         "ts": "2026-08-05",
-        "close": 58
+        "close": 58.0
       },
       {
         "ts": "2026-08-06",
@@ -232,7 +233,7 @@
       },
       {
         "ts": "2026-01-27",
-        "close": 53
+        "close": 53.0
       },
       {
         "ts": "2026-01-28",
@@ -740,7 +741,7 @@
       },
       {
         "ts": "2026-07-30",
-        "close": 57
+        "close": 57.0
       },
       {
         "ts": "2026-07-31",
@@ -756,7 +757,7 @@
       },
       {
         "ts": "2026-08-05",
-        "close": 58
+        "close": 58.0
       },
       {
         "ts": "2026-08-06",
@@ -894,7 +895,7 @@
       },
       {
         "ts": "2025-09-22",
-        "close": 54
+        "close": 54.0
       },
       {
         "ts": "2025-09-23",
@@ -1242,7 +1243,7 @@
       },
       {
         "ts": "2026-01-27",
-        "close": 53
+        "close": 53.0
       },
       {
         "ts": "2026-01-28",
@@ -1750,7 +1751,7 @@
       },
       {
         "ts": "2026-07-30",
-        "close": 57
+        "close": 57.0
       },
       {
         "ts": "2026-07-31",
@@ -1766,7 +1767,7 @@
       },
       {
         "ts": "2026-08-05",
-        "close": 58
+        "close": 58.0
       },
       {
         "ts": "2026-08-06",
@@ -1904,7 +1905,7 @@
       },
       {
         "ts": "2022-01-20",
-        "close": 39
+        "close": 39.0
       },
       {
         "ts": "2022-01-26",
@@ -2716,7 +2717,7 @@
       },
       {
         "ts": "2025-06-12",
-        "close": 51
+        "close": 51.0
       },
       {
         "ts": "2025-06-20",
@@ -2864,7 +2865,7 @@
       },
       {
         "ts": "2026-01-27",
-        "close": 53
+        "close": 53.0
       },
       {
         "ts": "2026-02-02",
@@ -3006,22 +3007,18 @@
     "high_52w": 58.41,
     "low_52w": 47.67,
     "current_price": 58.16,
-    "drawdown_52w_pct": -0.43,
-    "avg_volume": 34404603,
-    "previous_close": 58.2,
+    "drawdown_52w_pct": -0.17,
+    "avg_volume": 34231717.0,
+    "previous_close": 58.26,
     "open_price": 58.22,
-    "bid_price": 58.1,
-    "bid_size": 61300,
-    "ask_price": 58.14,
-    "ask_size": 45300,
     "day_low": 58.06,
     "day_high": 58.29,
-    "volume": 28127600,
-    "net_assets": 57884381184,
-    "nav": 58.24,
-    "ytd_daily_total_return_pct": 4.86,
-    "beta_5y_monthly": 0.86,
-    "expense_ratio_net_pct": 8,
+    "volume": 28127600.0,
+    "net_assets": 57884381184.0,
+    "nav": 58.2388,
+    "ytd_daily_total_return_pct": 6.19,
+    "beta_5y_monthly": null,
+    "expense_ratio_net_pct": null,
     "yield_pct": 1.42
   },
   "profile": {
@@ -3039,62 +3036,62 @@
     {
       "symbol": "JPM",
       "name": "JPMorgan Chase & Co",
-      "name_cn": "摩根大通",
-      "weight_pct": 11.71
+      "name_cn": null,
+      "weight_pct": 11.7125
     },
     {
       "symbol": "BRK-B",
       "name": "Berkshire Hathaway Inc Class B",
-      "name_cn": "伯克希尔哈撒韦 B",
-      "weight_pct": 11.65
+      "name_cn": null,
+      "weight_pct": 11.6527
     },
     {
       "symbol": "V",
       "name": "Visa Inc Class A",
-      "name_cn": "Visa",
-      "weight_pct": 7.55
+      "name_cn": null,
+      "weight_pct": 7.5504
     },
     {
       "symbol": "MA",
       "name": "Mastercard Inc Class A",
-      "name_cn": "万事达",
-      "weight_pct": 5.75
+      "name_cn": null,
+      "weight_pct": 5.7457
     },
     {
       "symbol": "BAC",
       "name": "Bank of America Corp",
-      "name_cn": "美国银行",
-      "weight_pct": 5.03
+      "name_cn": null,
+      "weight_pct": 5.0256
     },
     {
       "symbol": "GS",
       "name": "The Goldman Sachs Group Inc",
-      "name_cn": "高盛",
-      "weight_pct": 3.73
+      "name_cn": null,
+      "weight_pct": 3.7332
     },
     {
       "symbol": "WFC",
       "name": "Wells Fargo & Co",
-      "name_cn": "富国银行",
-      "weight_pct": 3.29
+      "name_cn": null,
+      "weight_pct": 3.2871
     },
     {
       "symbol": "MS",
       "name": "Morgan Stanley",
-      "name_cn": "摩根士丹利",
-      "weight_pct": 3.13
+      "name_cn": null,
+      "weight_pct": 3.1341
     },
     {
       "symbol": "C",
       "name": "Citigroup Inc",
-      "name_cn": "花旗集团",
-      "weight_pct": 2.81
+      "name_cn": null,
+      "weight_pct": 2.8068
     },
     {
       "symbol": "AXP",
       "name": "American Express Co",
-      "name_cn": "美国运通",
-      "weight_pct": 2.22
+      "name_cn": null,
+      "weight_pct": 2.2237
     }
   ]
 }

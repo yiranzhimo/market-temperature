@@ -1,11 +1,12 @@
 {
   "ticker": "IPO",
-  "name": "IPOs",
+  "name": "Renaissance IPO ETF",
   "name_cn": "新股",
   "category": "Managed ETFs",
-  "updated_at": "2026-08-15T07:48:43.614672Z",
+  "updated_at": "2026-08-15T08:23:17.216952+00:00",
   "is_stale": false,
   "fallback_reason": null,
+  "data_source": "Yahoo Finance via yfinance",
   "chart": {
     "1W": [
       {
@@ -26,7 +27,7 @@
       },
       {
         "ts": "2026-08-14",
-        "close": 56.9994
+        "close": 57.0
       }
     ],
     "30D": [
@@ -120,7 +121,7 @@
       },
       {
         "ts": "2026-08-14",
-        "close": 56.9994
+        "close": 57.0
       }
     ],
     "MTD": [
@@ -162,7 +163,7 @@
       },
       {
         "ts": "2026-08-14",
-        "close": 56.9994
+        "close": 57.0
       }
     ],
     "YTD": [
@@ -680,7 +681,7 @@
       },
       {
         "ts": "2026-07-09",
-        "close": 58
+        "close": 58.0
       },
       {
         "ts": "2026-07-10",
@@ -784,7 +785,7 @@
       },
       {
         "ts": "2026-08-14",
-        "close": 56.9994
+        "close": 57.0
       }
     ],
     "1Y": [
@@ -982,7 +983,7 @@
       },
       {
         "ts": "2025-10-22",
-        "close": 48
+        "close": 48.0
       },
       {
         "ts": "2025-10-23",
@@ -1690,7 +1691,7 @@
       },
       {
         "ts": "2026-07-09",
-        "close": 58
+        "close": 58.0
       },
       {
         "ts": "2026-07-10",
@@ -1794,7 +1795,7 @@
       },
       {
         "ts": "2026-08-14",
-        "close": 56.9994
+        "close": 57.0
       }
     ],
     "5Y": [
@@ -2092,7 +2093,7 @@
       },
       {
         "ts": "2022-11-01",
-        "close": 28
+        "close": 28.0
       },
       {
         "ts": "2022-11-07",
@@ -2356,7 +2357,7 @@
       },
       {
         "ts": "2023-12-08",
-        "close": 35
+        "close": 35.0
       },
       {
         "ts": "2023-12-14",
@@ -2516,7 +2517,7 @@
       },
       {
         "ts": "2024-08-12",
-        "close": 38
+        "close": 38.0
       },
       {
         "ts": "2024-08-16",
@@ -2996,7 +2997,7 @@
       },
       {
         "ts": "2026-08-14",
-        "close": 56.9994
+        "close": 57.0
       }
     ]
   },
@@ -3005,23 +3006,19 @@
     "forward_pe": null,
     "high_52w": 60.33,
     "low_52w": 39.31,
-    "current_price": 57,
-    "drawdown_52w_pct": -5.52,
-    "avg_volume": 39175,
-    "previous_close": 57.5,
+    "current_price": 57.0,
+    "drawdown_52w_pct": -4.27,
+    "avg_volume": 38629.0,
+    "previous_close": 57.16,
     "open_price": 57.5,
-    "bid_price": 56.47,
-    "bid_size": 1500,
-    "ask_price": 57.73,
-    "ask_size": 700,
     "day_low": 56.71,
     "day_high": 57.73,
-    "volume": 14100,
-    "net_assets": 148221696,
-    "nav": 57.14,
-    "ytd_daily_total_return_pct": 12.11,
-    "beta_5y_monthly": 1.61,
-    "expense_ratio_net_pct": 60,
+    "volume": 14100.0,
+    "net_assets": 148221696.0,
+    "nav": 57.1404,
+    "ytd_daily_total_return_pct": 24.86,
+    "beta_5y_monthly": null,
+    "expense_ratio_net_pct": null,
     "yield_pct": 0.46
   },
   "profile": {
@@ -3039,62 +3036,62 @@
     {
       "symbol": "ALAB",
       "name": "Astera Labs Inc",
-      "name_cn": "",
-      "weight_pct": 8.66
+      "name_cn": null,
+      "weight_pct": 8.6565
     },
     {
       "symbol": "CRWV",
       "name": "CoreWeave Inc Ordinary Shares - Class A",
-      "name_cn": "CoreWeave",
-      "weight_pct": 7.79
+      "name_cn": null,
+      "weight_pct": 7.7943
     },
     {
       "symbol": "RDDT",
       "name": "Reddit Inc Class A Shares",
-      "name_cn": "Reddit",
-      "weight_pct": 7.57
+      "name_cn": null,
+      "weight_pct": 7.5667
     },
     {
       "symbol": "ARM",
       "name": "ARM Holdings PLC ADR",
-      "name_cn": "Arm 控股",
-      "weight_pct": 6.73
+      "name_cn": null,
+      "weight_pct": 6.7267
     },
     {
       "symbol": "VIK",
       "name": "Viking Holdings Ltd",
-      "name_cn": "",
-      "weight_pct": 5.89
+      "name_cn": null,
+      "weight_pct": 5.8924
     },
     {
       "symbol": "MDLN",
       "name": "Medline Inc Ordinary Shares - Class A",
-      "name_cn": "",
-      "weight_pct": 5.59
+      "name_cn": null,
+      "weight_pct": 5.5903
     },
     {
       "symbol": "BTSG",
       "name": "BrightSpring Health Services Inc",
-      "name_cn": "",
-      "weight_pct": 3.7
+      "name_cn": null,
+      "weight_pct": 3.6961
     },
     {
       "symbol": "CRCL",
       "name": "Circle Internet Group Inc Ordinary Shares - Class A",
-      "name_cn": "",
-      "weight_pct": 3.66
+      "name_cn": null,
+      "weight_pct": 3.6597
     },
     {
       "symbol": "RBRK",
       "name": "Rubrik Inc Class A Shares",
-      "name_cn": "",
-      "weight_pct": 3.53
+      "name_cn": null,
+      "weight_pct": 3.5341
     },
     {
       "symbol": "AHR",
       "name": "American Healthcare REIT Inc Ordinary Shares",
-      "name_cn": "",
-      "weight_pct": 3.39
+      "name_cn": null,
+      "weight_pct": 3.3883
     }
   ]
 }

@@ -1,11 +1,12 @@
 {
   "ticker": "MEME",
-  "name": "Memes",
+  "name": "Roundhill ETF Trust - Roundhill Meme Stock ETF",
   "name_cn": "迷因股",
   "category": "Managed ETFs",
-  "updated_at": "2026-08-15T07:48:44.849622Z",
+  "updated_at": "2026-08-15T08:23:17.240477+00:00",
   "is_stale": false,
-  "fallback_reason": "Top holdings are unavailable from the current upstream source.",
+  "fallback_reason": null,
+  "data_source": "Yahoo Finance via yfinance",
   "chart": {
     "1W": [
       {
@@ -44,7 +45,7 @@
       },
       {
         "ts": "2026-07-20",
-        "close": 7
+        "close": 7.0
       },
       {
         "ts": "2026-07-21",
@@ -392,7 +393,7 @@
       },
       {
         "ts": "2026-03-25",
-        "close": 7
+        "close": 7.0
       },
       {
         "ts": "2026-03-26",
@@ -708,7 +709,7 @@
       },
       {
         "ts": "2026-07-20",
-        "close": 7
+        "close": 7.0
       },
       {
         "ts": "2026-07-21",
@@ -978,7 +979,7 @@
       },
       {
         "ts": "2025-12-15",
-        "close": 6
+        "close": 6.0
       },
       {
         "ts": "2025-12-16",
@@ -1250,7 +1251,7 @@
       },
       {
         "ts": "2026-03-25",
-        "close": 7
+        "close": 7.0
       },
       {
         "ts": "2026-03-26",
@@ -1566,7 +1567,7 @@
       },
       {
         "ts": "2026-07-20",
-        "close": 7
+        "close": 7.0
       },
       {
         "ts": "2026-07-21",
@@ -1836,7 +1837,7 @@
       },
       {
         "ts": "2025-12-15",
-        "close": 6
+        "close": 6.0
       },
       {
         "ts": "2025-12-16",
@@ -2108,7 +2109,7 @@
       },
       {
         "ts": "2026-03-25",
-        "close": 7
+        "close": 7.0
       },
       {
         "ts": "2026-03-26",
@@ -2424,7 +2425,7 @@
       },
       {
         "ts": "2026-07-20",
-        "close": 7
+        "close": 7.0
       },
       {
         "ts": "2026-07-21",
@@ -2510,28 +2511,24 @@
     "high_52w": 11.91,
     "low_52w": 5.32,
     "current_price": 8.7,
-    "drawdown_52w_pct": -26.95,
-    "avg_volume": 210614,
-    "previous_close": 8.45,
+    "drawdown_52w_pct": -26.27,
+    "avg_volume": 210256.0,
+    "previous_close": 8.445,
     "open_price": 8.47,
-    "bid_price": 8.65,
-    "bid_size": 800,
-    "ask_price": 8.67,
-    "ask_size": 1100,
     "day_low": 8.47,
     "day_high": 8.76,
-    "volume": 199500,
+    "volume": 199500.0,
     "net_assets": null,
     "nav": null,
-    "ytd_daily_total_return_pct": 29.27,
+    "ytd_daily_total_return_pct": 40.32,
     "beta_5y_monthly": null,
     "expense_ratio_net_pct": null,
-    "yield_pct": 0
+    "yield_pct": null
   },
   "profile": {
     "description": "Roundhill ETF Trust - Roundhill Meme Stock ETF is an exchange traded fund launched and managed by Roundhill Financial Inc. The fund is co-managed by Exchange Traded Concepts, LLC. It invests in public equity markets of the United States. The fund invests in stocks of companies operating across diversified sectors. The fund invests in volatility stocks of companies across diversified market capitalization. The fund employs fundamental analysis to create its portfolio. Roundhill ETF Trust - Roundhill Meme Stock ETF was formed on October 8, 2025 and is domiciled in the United States.",
-    "sector": null,
-    "industry": null,
+    "sector": "",
+    "industry": "",
     "country": "United States",
     "website": "https://www.roundhillinvestments.com/etf/meme/",
     "employees": null,

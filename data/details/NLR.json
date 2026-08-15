@@ -1,11 +1,12 @@
 {
   "ticker": "NLR",
-  "name": "Nuclear",
+  "name": "VanEck Uranium and Nuclear ETF",
   "name_cn": "核能",
   "category": "Industries",
-  "updated_at": "2026-08-15T07:48:38.445540Z",
+  "updated_at": "2026-08-15T08:23:16.884132+00:00",
   "is_stale": false,
-  "fallback_reason": "Top holdings are unavailable from the current upstream source.",
+  "fallback_reason": null,
+  "data_source": "Yahoo Finance via yfinance",
   "chart": {
     "1W": [
       {
@@ -496,7 +497,7 @@
       },
       {
         "ts": "2026-05-01",
-        "close": 144
+        "close": 144.0
       },
       {
         "ts": "2026-05-04",
@@ -1506,7 +1507,7 @@
       },
       {
         "ts": "2026-05-01",
-        "close": 144
+        "close": 144.0
       },
       {
         "ts": "2026-05-04",
@@ -2296,7 +2297,7 @@
       },
       {
         "ts": "2023-09-11",
-        "close": 67
+        "close": 67.0
       },
       {
         "ts": "2023-09-15",
@@ -2672,7 +2673,7 @@
       },
       {
         "ts": "2025-04-07",
-        "close": 67
+        "close": 67.0
       },
       {
         "ts": "2025-04-11",
@@ -3006,26 +3007,22 @@
     "high_52w": 168.12,
     "low_52w": 101.92,
     "current_price": 118.1,
-    "drawdown_52w_pct": -29.75,
-    "avg_volume": 347490,
-    "previous_close": 118.7,
+    "drawdown_52w_pct": -28.15,
+    "avg_volume": 456673.0,
+    "previous_close": 118.52,
     "open_price": 118.66,
-    "bid_price": 118,
-    "bid_size": 200,
-    "ask_price": 118.6,
-    "ask_size": 400,
     "day_low": 117.86,
     "day_high": 120.55,
-    "volume": 203100,
-    "net_assets": 3811831810,
-    "nav": 118.1,
-    "ytd_daily_total_return_pct": -13.18,
-    "beta_5y_monthly": 0.96,
-    "expense_ratio_net_pct": 52,
-    "yield_pct": 0
+    "volume": 203100.0,
+    "net_assets": 3811831808.0,
+    "nav": 118.93,
+    "ytd_daily_total_return_pct": -4.91,
+    "beta_5y_monthly": null,
+    "expense_ratio_net_pct": null,
+    "yield_pct": 2.95
   },
   "profile": {
-    "description": null,
+    "description": "The fund normally invests at least 80% of its total assets in securities that comprise the fund's benchmark index. The index includes equity securities and depositary receipts issued by companies involved in uranium and nuclear energy. The fund is non-diversified.",
     "sector": null,
     "industry": null,
     "country": null,
@@ -3034,6 +3031,67 @@
     "market_cap": null,
     "quote_type": "ETF"
   },
-  "holdings_status": "unavailable",
-  "holdings_top10": []
+  "holdings_status": "available",
+  "holdings_top10": [
+    {
+      "symbol": "CEG",
+      "name": "Constellation Energy Corp",
+      "name_cn": null,
+      "weight_pct": 9.1333
+    },
+    {
+      "symbol": "CCO.TO",
+      "name": "Cameco Corp",
+      "name_cn": null,
+      "weight_pct": 7.7957
+    },
+    {
+      "symbol": "PEG",
+      "name": "Public Service Enterprise Group Inc",
+      "name_cn": null,
+      "weight_pct": 7.2498
+    },
+    {
+      "symbol": "BWXT",
+      "name": "BWX Technologies Inc",
+      "name_cn": null,
+      "weight_pct": 6.1732
+    },
+    {
+      "symbol": "FORTUM.HE",
+      "name": "Fortum Oyj",
+      "name_cn": null,
+      "weight_pct": 5.912
+    },
+    {
+      "symbol": "LEU",
+      "name": "Centrus Energy Corp Class A",
+      "name_cn": null,
+      "weight_pct": 5.694
+    },
+    {
+      "symbol": "NXE.TO",
+      "name": "NexGen Energy Ltd",
+      "name_cn": null,
+      "weight_pct": 5.2761
+    },
+    {
+      "symbol": "UEC",
+      "name": "Uranium Energy Corp",
+      "name_cn": null,
+      "weight_pct": 4.8835
+    },
+    {
+      "symbol": "DML.TO",
+      "name": "Denison Mines Corp",
+      "name_cn": null,
+      "weight_pct": 4.8732
+    },
+    {
+      "symbol": "PDN.AX",
+      "name": "Paladin Energy Ltd",
+      "name_cn": null,
+      "weight_pct": 4.5904
+    }
+  ]
 }

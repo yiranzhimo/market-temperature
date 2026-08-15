@@ -1,11 +1,12 @@
 {
   "ticker": "ETHA",
-  "name": "Ethereum",
+  "name": "iShares Ethereum Trust ETF",
   "name_cn": "以太坊",
   "category": "Others",
-  "updated_at": "2026-08-15T07:48:45.782153Z",
+  "updated_at": "2026-08-15T08:23:17.374846+00:00",
   "is_stale": false,
-  "fallback_reason": "Top holdings are unavailable from the current upstream source.",
+  "fallback_reason": null,
+  "data_source": "Yahoo Finance via yfinance",
   "chart": {
     "1W": [
       {
@@ -540,7 +541,7 @@
       },
       {
         "ts": "2026-05-18",
-        "close": 16
+        "close": 16.0
       },
       {
         "ts": "2026-05-19",
@@ -878,7 +879,7 @@
       },
       {
         "ts": "2025-09-16",
-        "close": 34
+        "close": 34.0
       },
       {
         "ts": "2025-09-17",
@@ -1026,7 +1027,7 @@
       },
       {
         "ts": "2025-11-06",
-        "close": 25
+        "close": 25.0
       },
       {
         "ts": "2025-11-07",
@@ -1142,7 +1143,7 @@
       },
       {
         "ts": "2025-12-18",
-        "close": 21
+        "close": 21.0
       },
       {
         "ts": "2025-12-19",
@@ -1550,7 +1551,7 @@
       },
       {
         "ts": "2026-05-18",
-        "close": 16
+        "close": 16.0
       },
       {
         "ts": "2026-05-19",
@@ -1860,7 +1861,7 @@
       },
       {
         "ts": "2024-08-28",
-        "close": 19
+        "close": 19.0
       },
       {
         "ts": "2024-08-30",
@@ -2552,7 +2553,7 @@
       },
       {
         "ts": "2025-11-06",
-        "close": 25
+        "close": 25.0
       },
       {
         "ts": "2025-11-10",
@@ -2620,7 +2621,7 @@
       },
       {
         "ts": "2025-12-18",
-        "close": 21
+        "close": 21.0
       },
       {
         "ts": "2025-12-22",
@@ -2856,7 +2857,7 @@
       },
       {
         "ts": "2026-05-18",
-        "close": 16
+        "close": 16.0
       },
       {
         "ts": "2026-05-20",
@@ -3006,23 +3007,19 @@
     "high_52w": 36.8,
     "low_52w": 11.52,
     "current_price": 14.18,
-    "drawdown_52w_pct": -61.47,
-    "avg_volume": 29571362,
+    "drawdown_52w_pct": -61.25,
+    "avg_volume": 29309446.0,
     "previous_close": 14.23,
     "open_price": 14.1,
-    "bid_price": 14.45,
-    "bid_size": 3,
-    "ask_price": 14.48,
-    "ask_size": 4,
     "day_low": 14.04,
     "day_high": 14.24,
-    "volume": 18831500,
-    "net_assets": 5423418368,
-    "nav": 14.23,
-    "ytd_daily_total_return_pct": -37.12,
+    "volume": 18831500.0,
+    "net_assets": 5423418368.0,
+    "nav": 14.2301,
+    "ytd_daily_total_return_pct": -36.78,
     "beta_5y_monthly": null,
-    "expense_ratio_net_pct": 25,
-    "yield_pct": 0
+    "expense_ratio_net_pct": null,
+    "yield_pct": 0.0
   },
   "profile": {
     "description": "The shares are intended to constitute a simple means of making an investment similar to an investment in ether rather than by acquiring, holding and trading ether directly on a peer-to-peer or other basis or via a digital asset platform. The shares have been designed to remove the obstacles represented by the complexities and operational burdens involved in a direct investment in ether.",

@@ -1,11 +1,12 @@
 {
   "ticker": "SOXX",
-  "name": "Semis",
+  "name": "iShares Semiconductor ETF",
   "name_cn": "半导体",
   "category": "Industries",
-  "updated_at": "2026-08-15T07:48:35.911704Z",
+  "updated_at": "2026-08-15T08:23:16.576582+00:00",
   "is_stale": false,
   "fallback_reason": null,
+  "data_source": "Yahoo Finance via yfinance",
   "chart": {
     "1W": [
       {
@@ -72,7 +73,7 @@
       },
       {
         "ts": "2026-07-29",
-        "close": 465
+        "close": 465.0
       },
       {
         "ts": "2026-07-30",
@@ -312,7 +313,7 @@
       },
       {
         "ts": "2026-02-25",
-        "close": 368
+        "close": 368.0
       },
       {
         "ts": "2026-02-26",
@@ -472,7 +473,7 @@
       },
       {
         "ts": "2026-04-23",
-        "close": 441
+        "close": 441.0
       },
       {
         "ts": "2026-04-24",
@@ -736,7 +737,7 @@
       },
       {
         "ts": "2026-07-29",
-        "close": 465
+        "close": 465.0
       },
       {
         "ts": "2026-07-30",
@@ -1034,7 +1035,7 @@
       },
       {
         "ts": "2025-11-10",
-        "close": 302
+        "close": 302.0
       },
       {
         "ts": "2025-11-11",
@@ -1322,7 +1323,7 @@
       },
       {
         "ts": "2026-02-25",
-        "close": 368
+        "close": 368.0
       },
       {
         "ts": "2026-02-26",
@@ -1482,7 +1483,7 @@
       },
       {
         "ts": "2026-04-23",
-        "close": 441
+        "close": 441.0
       },
       {
         "ts": "2026-04-24",
@@ -1746,7 +1747,7 @@
       },
       {
         "ts": "2026-07-29",
-        "close": 465
+        "close": 465.0
       },
       {
         "ts": "2026-07-30",
@@ -2512,11 +2513,11 @@
       },
       {
         "ts": "2024-08-06",
-        "close": 205
+        "close": 205.0
       },
       {
         "ts": "2024-08-12",
-        "close": 213
+        "close": 213.0
       },
       {
         "ts": "2024-08-16",
@@ -3006,22 +3007,18 @@
     "high_52w": 655.95,
     "low_52w": 237.1,
     "current_price": 550.42,
-    "drawdown_52w_pct": -16.09,
-    "avg_volume": 10485372,
-    "previous_close": 552.3,
+    "drawdown_52w_pct": -15.97,
+    "avg_volume": 10369810.0,
+    "previous_close": 550.74,
     "open_price": 549.58,
-    "bid_price": 531.12,
-    "bid_size": 1,
-    "ask_price": 532.24,
-    "ask_size": 1,
     "day_low": 542.93,
     "day_high": 552.89,
-    "volume": 4302100,
-    "net_assets": 44687323136,
-    "nav": 550.43,
-    "ytd_daily_total_return_pct": 67.59,
-    "beta_5y_monthly": 1.79,
-    "expense_ratio_net_pct": 33,
+    "volume": 4302100.0,
+    "net_assets": 44687323136.0,
+    "nav": 550.4338,
+    "ytd_daily_total_return_pct": 82.77,
+    "beta_5y_monthly": null,
+    "expense_ratio_net_pct": null,
     "yield_pct": 0.29
   },
   "profile": {
@@ -3039,62 +3036,62 @@
     {
       "symbol": "NVDA",
       "name": "NVIDIA Corp",
-      "name_cn": "英伟达",
-      "weight_pct": 8.69
+      "name_cn": null,
+      "weight_pct": 8.6853
     },
     {
       "symbol": "AMD",
       "name": "Advanced Micro Devices Inc",
-      "name_cn": "超威半导体",
-      "weight_pct": 8.43
+      "name_cn": null,
+      "weight_pct": 8.4278
     },
     {
       "symbol": "AVGO",
       "name": "Broadcom Inc",
-      "name_cn": "博通",
-      "weight_pct": 7.96
+      "name_cn": null,
+      "weight_pct": 7.9593
     },
     {
       "symbol": "MU",
       "name": "Micron Technology Inc",
-      "name_cn": "美光科技",
-      "weight_pct": 7.74
+      "name_cn": null,
+      "weight_pct": 7.7428
     },
     {
       "symbol": "INTC",
       "name": "Intel Corp",
-      "name_cn": "英特尔",
-      "weight_pct": 5.2
+      "name_cn": null,
+      "weight_pct": 5.1972
     },
     {
       "symbol": "AMAT",
       "name": "Applied Materials Inc",
-      "name_cn": "应用材料",
-      "weight_pct": 5.15
+      "name_cn": null,
+      "weight_pct": 5.1522
     },
     {
       "symbol": "TSM",
       "name": "Taiwan Semiconductor Manufacturing Co Ltd ADR",
-      "name_cn": "台积电",
-      "weight_pct": 4.59
+      "name_cn": null,
+      "weight_pct": 4.5869
     },
     {
       "symbol": "KLAC",
       "name": "KLA Corp",
-      "name_cn": "科磊",
-      "weight_pct": 4.35
+      "name_cn": null,
+      "weight_pct": 4.3451
     },
     {
       "symbol": "LRCX",
       "name": "Lam Research Corp",
-      "name_cn": "拉姆研究",
-      "weight_pct": 4.21
+      "name_cn": null,
+      "weight_pct": 4.2063
     },
     {
       "symbol": "MRVL",
       "name": "Marvell Technology Inc",
-      "name_cn": "迈威尔科技",
-      "weight_pct": 4.18
+      "name_cn": null,
+      "weight_pct": 4.179
     }
   ]
 }

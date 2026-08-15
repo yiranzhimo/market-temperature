@@ -1,11 +1,12 @@
 {
   "ticker": "XLY",
-  "name": "Consumer Disc.",
+  "name": "State Street Consumer Discretionary Select Sector SPDR ETF",
   "name_cn": "非必需品消费",
   "category": "Sectors",
-  "updated_at": "2026-08-15T07:48:33.180931Z",
+  "updated_at": "2026-08-15T08:23:16.389808+00:00",
   "is_stale": false,
   "fallback_reason": null,
+  "data_source": "Yahoo Finance via yfinance",
   "chart": {
     "1W": [
       {
@@ -32,7 +33,7 @@
     "30D": [
       {
         "ts": "2026-07-15",
-        "close": 117
+        "close": 117.0
       },
       {
         "ts": "2026-07-16",
@@ -696,7 +697,7 @@
       },
       {
         "ts": "2026-07-15",
-        "close": 117
+        "close": 117.0
       },
       {
         "ts": "2026-07-16",
@@ -1046,7 +1047,7 @@
       },
       {
         "ts": "2025-11-13",
-        "close": 116
+        "close": 116.0
       },
       {
         "ts": "2025-11-14",
@@ -1706,7 +1707,7 @@
       },
       {
         "ts": "2026-07-15",
-        "close": 117
+        "close": 117.0
       },
       {
         "ts": "2026-07-16",
@@ -1924,7 +1925,7 @@
       },
       {
         "ts": "2022-02-18",
-        "close": 90
+        "close": 90.0
       },
       {
         "ts": "2022-02-25",
@@ -1964,7 +1965,7 @@
       },
       {
         "ts": "2022-04-21",
-        "close": 90
+        "close": 90.0
       },
       {
         "ts": "2022-04-27",
@@ -2332,7 +2333,7 @@
       },
       {
         "ts": "2023-11-02",
-        "close": 79
+        "close": 79.0
       },
       {
         "ts": "2023-11-08",
@@ -2344,7 +2345,7 @@
       },
       {
         "ts": "2023-11-20",
-        "close": 84
+        "close": 84.0
       },
       {
         "ts": "2023-11-28",
@@ -2448,7 +2449,7 @@
       },
       {
         "ts": "2024-04-29",
-        "close": 90
+        "close": 90.0
       },
       {
         "ts": "2024-05-06",
@@ -3006,22 +3007,18 @@
     "high_52w": 125.01,
     "low_52w": 105.19,
     "current_price": 118.2,
-    "drawdown_52w_pct": -5.45,
-    "avg_volume": 7938881,
-    "previous_close": 118.51,
+    "drawdown_52w_pct": -5.08,
+    "avg_volume": 7913730.0,
+    "previous_close": 118.45,
     "open_price": 118.47,
-    "bid_price": 118.35,
-    "bid_size": 1800,
-    "ask_price": 118.34,
-    "ask_size": 1700,
     "day_low": 118.09,
     "day_high": 119.18,
-    "volume": 3839300,
-    "net_assets": 22456301568,
-    "nav": 118.44,
-    "ytd_daily_total_return_pct": -2.41,
-    "beta_5y_monthly": 1.22,
-    "expense_ratio_net_pct": 8,
+    "volume": 3839300.0,
+    "net_assets": 22456301568.0,
+    "nav": 118.441,
+    "ytd_daily_total_return_pct": -1.01,
+    "beta_5y_monthly": null,
+    "expense_ratio_net_pct": null,
     "yield_pct": 0.78
   },
   "profile": {
@@ -3039,62 +3036,62 @@
     {
       "symbol": "AMZN",
       "name": "Amazon.com Inc",
-      "name_cn": "亚马逊",
-      "weight_pct": 25.58
+      "name_cn": null,
+      "weight_pct": 25.5758
     },
     {
       "symbol": "TSLA",
       "name": "Tesla Inc",
-      "name_cn": "特斯拉",
-      "weight_pct": 14.68
+      "name_cn": null,
+      "weight_pct": 14.6786
     },
     {
       "symbol": "HD",
       "name": "The Home Depot Inc",
-      "name_cn": "家得宝",
-      "weight_pct": 5.54
+      "name_cn": null,
+      "weight_pct": 5.5394
     },
     {
       "symbol": "MCD",
       "name": "McDonald's Corp",
-      "name_cn": "麦当劳",
-      "weight_pct": 4.2
+      "name_cn": null,
+      "weight_pct": 4.2009
     },
     {
       "symbol": "TJX",
       "name": "TJX Companies Inc",
-      "name_cn": "TJX 集团",
-      "weight_pct": 4.12
+      "name_cn": null,
+      "weight_pct": 4.1153
     },
     {
       "symbol": "BKNG",
       "name": "Booking Holdings Inc",
-      "name_cn": "Booking",
-      "weight_pct": 3.76
+      "name_cn": null,
+      "weight_pct": 3.7566
     },
     {
       "symbol": "SBUX",
       "name": "Starbucks Corp",
-      "name_cn": "星巴克",
-      "weight_pct": 3.01
+      "name_cn": null,
+      "weight_pct": 3.0147
     },
     {
       "symbol": "LOW",
       "name": "Lowe's Companies Inc",
-      "name_cn": "劳氏",
-      "weight_pct": 2.93
+      "name_cn": null,
+      "weight_pct": 2.9251
     },
     {
       "symbol": "MAR",
       "name": "Marriott International Inc Class A",
-      "name_cn": "万豪",
-      "weight_pct": 2.05
+      "name_cn": null,
+      "weight_pct": 2.0508
     },
     {
       "symbol": "ROST",
       "name": "Ross Stores Inc",
-      "name_cn": "罗斯百货",
-      "weight_pct": 2.03
+      "name_cn": null,
+      "weight_pct": 2.0328
     }
   ]
 }

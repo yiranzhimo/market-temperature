@@ -1,11 +1,12 @@
 {
   "ticker": "QTUM",
-  "name": "Quantum",
+  "name": "Defiance Quantum ETF",
   "name_cn": "量子",
   "category": "Industries",
-  "updated_at": "2026-08-15T07:48:38.612263Z",
+  "updated_at": "2026-08-15T08:23:16.932918+00:00",
   "is_stale": false,
-  "fallback_reason": "Top holdings are unavailable from the current upstream source.",
+  "fallback_reason": null,
+  "data_source": "Yahoo Finance via yfinance",
   "chart": {
     "1W": [
       {
@@ -14,7 +15,7 @@
       },
       {
         "ts": "2026-08-11",
-        "close": 153
+        "close": 153.0
       },
       {
         "ts": "2026-08-12",
@@ -108,7 +109,7 @@
       },
       {
         "ts": "2026-08-11",
-        "close": 153
+        "close": 153.0
       },
       {
         "ts": "2026-08-12",
@@ -150,7 +151,7 @@
       },
       {
         "ts": "2026-08-11",
-        "close": 153
+        "close": 153.0
       },
       {
         "ts": "2026-08-12",
@@ -772,7 +773,7 @@
       },
       {
         "ts": "2026-08-11",
-        "close": 153
+        "close": 153.0
       },
       {
         "ts": "2026-08-12",
@@ -970,11 +971,11 @@
       },
       {
         "ts": "2025-10-17",
-        "close": 110
+        "close": 110.0
       },
       {
         "ts": "2025-10-20",
-        "close": 111
+        "close": 111.0
       },
       {
         "ts": "2025-10-21",
@@ -1098,7 +1099,7 @@
       },
       {
         "ts": "2025-12-03",
-        "close": 112
+        "close": 112.0
       },
       {
         "ts": "2025-12-04",
@@ -1110,7 +1111,7 @@
       },
       {
         "ts": "2025-12-08",
-        "close": 114
+        "close": 114.0
       },
       {
         "ts": "2025-12-09",
@@ -1782,7 +1783,7 @@
       },
       {
         "ts": "2026-08-11",
-        "close": 153
+        "close": 153.0
       },
       {
         "ts": "2026-08-12",
@@ -1996,7 +1997,7 @@
       },
       {
         "ts": "2022-06-09",
-        "close": 45
+        "close": 45.0
       },
       {
         "ts": "2022-06-15",
@@ -2268,7 +2269,7 @@
       },
       {
         "ts": "2023-07-31",
-        "close": 53
+        "close": 53.0
       },
       {
         "ts": "2023-08-04",
@@ -2508,7 +2509,7 @@
       },
       {
         "ts": "2024-07-30",
-        "close": 60
+        "close": 60.0
       },
       {
         "ts": "2024-08-06",
@@ -2800,7 +2801,7 @@
       },
       {
         "ts": "2025-10-17",
-        "close": 110
+        "close": 110.0
       },
       {
         "ts": "2025-10-24",
@@ -3003,29 +3004,25 @@
   "metrics": {
     "trailing_pe": 31.81,
     "forward_pe": null,
-    "high_52w": 170,
+    "high_52w": 170.0,
     "low_52w": 90.32,
     "current_price": 158.68,
-    "drawdown_52w_pct": -6.66,
-    "avg_volume": 395470,
+    "drawdown_52w_pct": -5.97,
+    "avg_volume": 679543.0,
     "previous_close": 158.24,
     "open_price": 158.56,
-    "bid_price": 149.19,
-    "bid_size": 2,
-    "ask_price": 150.72,
-    "ask_size": 2,
     "day_low": 157.7,
     "day_high": 159.49,
-    "volume": 442200,
-    "net_assets": 5221128200,
-    "nav": 158.68,
-    "ytd_daily_total_return_pct": 29.65,
-    "beta_5y_monthly": 1.34,
-    "expense_ratio_net_pct": 40,
-    "yield_pct": 83
+    "volume": 442200.0,
+    "net_assets": 5221128192.0,
+    "nav": 157.8849,
+    "ytd_daily_total_return_pct": 44.7,
+    "beta_5y_monthly": null,
+    "expense_ratio_net_pct": null,
+    "yield_pct": 0.83
   },
   "profile": {
-    "description": null,
+    "description": "The fund uses a “passive management” (or indexing) approach to track the total return performance, before fees and expenses, of the index. The index consists of a modified equal-weighted portfolio of the stock of companies that derive at least 50% of their annual revenue or operating activity from the development of quantum computing and machine learning technology.",
     "sector": null,
     "industry": null,
     "country": null,
@@ -3034,6 +3031,67 @@
     "market_cap": null,
     "quote_type": "ETF"
   },
-  "holdings_status": "unavailable",
-  "holdings_top10": []
+  "holdings_status": "available",
+  "holdings_top10": [
+    {
+      "symbol": "ARQQ",
+      "name": "Arqit Quantum Inc",
+      "name_cn": null,
+      "weight_pct": 1.621
+    },
+    {
+      "symbol": "NET",
+      "name": "Cloudflare Inc",
+      "name_cn": null,
+      "weight_pct": 1.5732
+    },
+    {
+      "symbol": "SNOW",
+      "name": "Snowflake Inc Ordinary Shares",
+      "name_cn": null,
+      "weight_pct": 1.5143
+    },
+    {
+      "symbol": "RTX",
+      "name": "RTX Corp",
+      "name_cn": null,
+      "weight_pct": 1.5027
+    },
+    {
+      "symbol": "HQ",
+      "name": "Horizon Quantum Holdings Ltd Class A",
+      "name_cn": null,
+      "weight_pct": 1.4948
+    },
+    {
+      "symbol": "6701.T",
+      "name": "NEC Corp",
+      "name_cn": null,
+      "weight_pct": 1.476
+    },
+    {
+      "symbol": "NTNX",
+      "name": "Nutanix Inc Class A",
+      "name_cn": null,
+      "weight_pct": 1.4719
+    },
+    {
+      "symbol": "MSFT",
+      "name": "Microsoft Corp",
+      "name_cn": null,
+      "weight_pct": 1.4487
+    },
+    {
+      "symbol": "AIR.PA",
+      "name": "Airbus SE",
+      "name_cn": null,
+      "weight_pct": 1.4257
+    },
+    {
+      "symbol": "AMZN",
+      "name": "Amazon.com Inc",
+      "name_cn": null,
+      "weight_pct": 1.4135
+    }
+  ]
 }
