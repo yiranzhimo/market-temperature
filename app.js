@@ -18,23 +18,31 @@ const categoryLabels = {
   Market: "主要指数",
   Sectors: "板块",
   Industries: "行业",
-  "Managed ETFs": "主题 ETF",
+  "Managed ETFs": "主题ETF",
   Macro: "宏观",
   Others: "商品与加密",
 };
 
-const categoryOrder = ["Market", "Sectors", "Industries", "Managed ETFs", "Macro", "Others"];
-const periodOptions = [
+const categoryOrder = ["Market", "Sectors", "Industries", "Managed ETFs", "Others", "Macro"];
+const performanceColumns = [
   ["change_1d", "1D"],
-  ["change_1w", "1W"],
-  ["change_1m", "1M"],
-  ["change_qtd", "QTD"],
   ["change_ytd", "YTD"],
-  ["change_1y", "1Y"],
+  ["change_qtd", "QTD"],
+  ["change_1w", "1周"],
+  ["change_1m", "1月"],
+  ["change_1y", "1年"],
+];
+const maColumns = [
+  ["sma_10", "10"],
+  ["sma_20", "20"],
+  ["sma_50", "50"],
+  ["sma_200", "200"],
+  ["sma_20_above_50", "20>50"],
+  ["sma_50_above_200", "50>200"],
 ];
 let detailTickers = [];
-let detailPeriod = "change_1m";
-let detailCategory = "all";
+let detailView = "table";
+const collapsedCategories = new Set();
 
 const $ = (selector, root = document) => root.querySelector(selector);
 
@@ -138,163 +146,226 @@ function renderIndices(tickers) {
   }
 }
 
-function detailSpark(values) {
-  if (!Array.isArray(values) || values.length < 2) return "";
-  const width = 108;
-  const height = 30;
+function detailSpark(values, width = 88, height = 31) {
+  if (!Array.isArray(values) || values.length < 2) return { line: "", area: "", rising: true };
   const min = Math.min(...values);
   const max = Math.max(...values);
   const spread = max - min || 1;
-  return values.map((value, index) => {
+  const line = values.map((value, index) => {
     const x = (index / (values.length - 1)) * width;
     const y = 2 + ((max - value) / spread) * (height - 4);
     return `${index ? "L" : "M"}${x.toFixed(1)},${y.toFixed(1)}`;
   }).join(" ");
+  return { line, area: `${line} L${width},${height} L0,${height} Z`, rising: values.at(-1) >= values[0] };
 }
 
-function heatStyle(value) {
+function performanceState(value) {
   const parsed = Number(value);
-  if (!Number.isFinite(parsed)) return "";
-  const alpha = Math.min(0.2, 0.055 + Math.abs(parsed) / 55);
-  return `background-color: ${parsed >= 0 ? `rgba(31,106,77,${alpha})` : `rgba(182,70,52,${alpha})`}`;
+  if (!Number.isFinite(parsed) || Math.abs(parsed) < 0.005) return "is-flat";
+  return parsed > 0 ? "is-positive" : "is-negative";
 }
 
-function makeButton(label, pressed, onClick) {
-  const button = document.createElement("button");
-  button.type = "button";
-  button.className = "control-button";
-  button.textContent = label;
-  button.setAttribute("aria-pressed", String(pressed));
-  button.addEventListener("click", onClick);
-  return button;
+function svgSpark(ticker, className = "market-spark", width = 88, height = 31) {
+  const paths = detailSpark(ticker.trend_30d, width, height);
+  const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+  svg.setAttribute("class", className);
+  svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+  svg.setAttribute("aria-label", `${ticker.ticker} 30日趋势`);
+  const area = document.createElementNS("http://www.w3.org/2000/svg", "path");
+  area.setAttribute("d", paths.area);
+  area.setAttribute("class", paths.rising ? "spark-area-up" : "spark-area-down");
+  const line = document.createElementNS("http://www.w3.org/2000/svg", "path");
+  line.setAttribute("d", paths.line);
+  line.setAttribute("class", paths.rising ? "spark-line-up" : "spark-line-down");
+  svg.append(area, line);
+  return { svg, rising: paths.rising };
 }
 
-function renderDetailControls() {
-  const categories = $("#category-controls");
-  categories.replaceChildren(
-    makeButton("全部", detailCategory === "all", () => { detailCategory = "all"; renderMarketDetail(); }),
-    ...categoryOrder.map((key) => makeButton(categoryLabels[key], detailCategory === key, () => {
-      detailCategory = key;
-      renderMarketDetail();
-    })),
-  );
-
-  const periods = $("#period-controls");
-  periods.replaceChildren(...periodOptions.map(([key, label]) => makeButton(label, detailPeriod === key, () => {
-    detailPeriod = key;
-    renderMarketDetail();
-  })));
+function toggleCategory(category) {
+  if (collapsedCategories.has(category)) collapsedCategories.delete(category);
+  else collapsedCategories.add(category);
+  renderMarketDetail();
 }
 
-function createDetailRow(ticker) {
+function createMarketRow(ticker) {
   const row = document.createElement("tr");
-  const values = [ticker.change_1d, ticker[detailPeriod], ticker.pct_from_52w_high];
-  const cells = Array.from({ length: 7 }, () => document.createElement("td"));
-
-  const asset = document.createElement("div");
-  asset.className = "asset-cell";
+  const asset = document.createElement("td");
+  asset.className = "market-asset";
+  const name = document.createElement("span");
+  name.className = "market-name";
+  name.textContent = ticker.name_cn || ticker.name || ticker.ticker;
   const symbol = document.createElement("span");
-  symbol.className = "asset-ticker";
+  symbol.className = "market-symbol";
   symbol.textContent = ticker.ticker;
-  const names = document.createElement("span");
-  const cn = document.createElement("span");
-  cn.className = "asset-name";
-  cn.textContent = ticker.name_cn || ticker.name || ticker.ticker;
-  const en = document.createElement("span");
-  en.className = "asset-name-en";
-  en.textContent = ticker.name || "";
-  names.append(cn, en);
-  asset.append(symbol, names);
-  cells[0].append(asset);
-  cells[1].textContent = number(ticker.price, 2);
+  asset.append(name, symbol);
 
-  values.forEach((value, index) => {
-    const badge = document.createElement("span");
-    badge.className = `heat-value ${trendClass(value)}`;
-    badge.textContent = signed(value);
-    badge.style.cssText = heatStyle(value);
-    cells[index + 2].append(badge);
-  });
+  const trend = document.createElement("td");
+  trend.className = "market-mini-chart";
+  trend.append(svgSpark(ticker).svg);
+  const close = document.createElement("td");
+  close.className = "market-close";
+  close.textContent = number(ticker.price, 2);
+  row.append(asset, trend, close);
 
-  const spark = document.createElementNS("http://www.w3.org/2000/svg", "svg");
-  spark.setAttribute("class", "detail-spark");
-  spark.setAttribute("viewBox", "0 0 108 30");
-  spark.setAttribute("aria-label", `${ticker.ticker} 30日趋势`);
-  const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
-  path.setAttribute("d", detailSpark(ticker.trend_30d));
-  spark.append(path);
-  cells[5].append(spark);
-
-  const smaList = document.createElement("div");
-  smaList.className = "sma-list";
-  for (const days of [10, 20, 50, 200]) {
-    const state = ticker.sma?.[`sma_${days}`];
-    const item = document.createElement("span");
-    item.className = `sma-dot ${state === "bullish" ? "is-bullish" : ""}`;
-    item.textContent = days;
-    item.title = `价格${state === "bullish" ? "高于" : "低于"}${days}日均线`;
-    smaList.append(item);
+  for (const [key] of performanceColumns) {
+    const cell = document.createElement("td");
+    const box = document.createElement("span");
+    box.className = `perf-box ${performanceState(ticker[key])}`;
+    box.textContent = signed(ticker[key]);
+    cell.append(box);
+    row.append(cell);
   }
-  cells[6].append(smaList);
-  row.append(...cells);
+
+  const high = document.createElement("td");
+  const highCell = document.createElement("div");
+  highCell.className = "high-cell";
+  const track = document.createElement("span");
+  track.className = "high-track";
+  const fill = document.createElement("span");
+  const distance = Number(ticker.pct_from_52w_high);
+  fill.className = `high-fill ${distance <= -20 ? "is-far" : distance <= -8 ? "is-mid" : ""}`;
+  fill.style.width = `${Math.max(4, Math.min(100, 100 + (Number.isFinite(distance) ? distance : -100)))}%`;
+  track.append(fill);
+  const label = document.createElement("span");
+  label.className = "high-label";
+  label.textContent = signed(ticker.pct_from_52w_high, 1);
+  highCell.append(track, label);
+  high.append(highCell);
+  row.append(high);
+
+  for (const [key] of maColumns) {
+    const cell = document.createElement("td");
+    const bullish = ticker.sma?.[key] === "bullish";
+    cell.className = `ma-state ${bullish ? "is-up" : "is-down"}`;
+    cell.textContent = bullish ? "▲" : "▼";
+    cell.title = `${key.replaceAll("_", " ")}：${bullish ? "多头" : "空头"}`;
+    row.append(cell);
+  }
   return row;
 }
 
-function renderMarketDetail() {
-  renderDetailControls();
-  const root = $("#detail-groups");
-  root.replaceChildren();
-  const periodLabel = periodOptions.find(([key]) => key === detailPeriod)?.[1] || "周期";
-  const visibleCategories = detailCategory === "all" ? categoryOrder : [detailCategory];
+function tableGroupRow(category) {
+  const row = document.createElement("tr");
+  row.className = "market-group-row";
+  const cell = document.createElement("td");
+  cell.colSpan = 16;
+  const button = document.createElement("button");
+  button.type = "button";
+  button.className = "market-group-button";
+  button.setAttribute("aria-expanded", String(!collapsedCategories.has(category)));
+  button.innerHTML = `<span>${collapsedCategories.has(category) ? "▶" : "▼"}</span>${categoryLabels[category] || category}`;
+  button.addEventListener("click", () => toggleCategory(category));
+  cell.append(button);
+  row.append(cell);
+  return row;
+}
 
-  for (const category of visibleCategories) {
+function renderTableView(root) {
+  const table = document.createElement("table");
+  table.className = "market-table";
+  table.innerHTML = `
+    <colgroup>
+      <col class="asset"><col class="trend"><col class="close">
+      ${performanceColumns.map(() => '<col class="performance">').join("")}
+      <col class="high">
+      ${maColumns.map(([, label]) => `<col class="${label.includes(">") ? "ma-cross" : "ma"}">`).join("")}
+    </colgroup>
+    <thead>
+      <tr class="super-head"><th colspan="3">市场</th><th colspan="6">表现</th><th>高点</th><th colspan="6">均线</th></tr>
+      <tr class="column-head"><th>名称 / 代码</th><th>⌁ 30日</th><th>收盘 ↕</th>${performanceColumns.map(([, label]) => `<th>${label} ↕</th>`).join("")}<th>52周高</th>${maColumns.map(([, label]) => `<th>${label}</th>`).join("")}</tr>
+    </thead>`;
+  const body = document.createElement("tbody");
+  for (const category of categoryOrder) {
+    const items = detailTickers.filter((item) => item.category === category);
+    if (!items.length) continue;
+    body.append(tableGroupRow(category));
+    if (!collapsedCategories.has(category)) body.append(...items.map(createMarketRow));
+  }
+  table.append(body);
+  root.append(table);
+}
+
+function tickerCard(ticker) {
+  const card = document.createElement("article");
+  const { svg, rising } = svgSpark(ticker, "market-spark", 240, 57);
+  card.className = "ticker-card-compact";
+  card.style.setProperty("--card-accent", rising ? "#438bc0" : "#c45550");
+  const kicker = document.createElement("span");
+  kicker.className = "ticker-card-kicker";
+  kicker.textContent = ticker.ticker;
+  const top = document.createElement("div");
+  top.className = "ticker-card-top";
+  const title = document.createElement("strong");
+  title.textContent = ticker.name_cn || ticker.name || ticker.ticker;
+  const change = document.createElement("span");
+  change.className = `ticker-card-change ${trendClass(ticker.change_1d)}`;
+  change.textContent = signed(ticker.change_1d);
+  top.append(title, change);
+  const chart = document.createElement("div");
+  chart.className = "ticker-card-chart";
+  chart.append(svg);
+  const foot = document.createElement("div");
+  foot.className = "ticker-card-foot";
+  const price = document.createElement("span");
+  price.className = "ticker-card-price";
+  price.textContent = number(ticker.price, 2);
+  const period = document.createElement("small");
+  period.textContent = `30日 ${signed(ticker.change_1m)}`;
+  foot.append(price, period);
+  card.append(kicker, top, chart, foot);
+  return card;
+}
+
+function renderCardView(root) {
+  const shell = document.createElement("div");
+  shell.className = "ticker-cards-shell";
+  for (const category of categoryOrder) {
     const items = detailTickers.filter((item) => item.category === category);
     if (!items.length) continue;
     const section = document.createElement("section");
-    section.className = "detail-group";
-    const header = document.createElement("div");
-    header.className = "detail-group-header";
-    const title = document.createElement("h3");
-    title.textContent = categoryLabels[category] || category;
-    const count = document.createElement("span");
-    count.textContent = `${items.length} ASSETS`;
-    header.append(title, count);
-
-    const wrap = document.createElement("div");
-    wrap.className = "detail-table-wrap";
-    const table = document.createElement("table");
-    table.className = "detail-table";
-    table.innerHTML = `<thead><tr><th>资产</th><th>收盘</th><th>1D</th><th>${periodLabel}</th><th>距52周高点</th><th>30日趋势</th><th>均线 10 / 20 / 50 / 200</th></tr></thead>`;
-    const body = document.createElement("tbody");
-    body.append(...items.map(createDetailRow));
-    table.append(body);
-    wrap.append(table);
-    section.append(header, wrap);
-    root.append(section);
+    section.className = "ticker-cards-section";
+    const divider = document.createElement("button");
+    divider.type = "button";
+    divider.className = "ticker-card-divider";
+    divider.innerHTML = `<span>${collapsedCategories.has(category) ? "▶" : "▼"}</span>${categoryLabels[category] || category}`;
+    divider.addEventListener("click", () => toggleCategory(category));
+    section.append(divider);
+    if (!collapsedCategories.has(category)) {
+      const grid = document.createElement("div");
+      grid.className = "ticker-cards-grid";
+      grid.append(...items.map(tickerCard));
+      section.append(grid);
+    }
+    shell.append(section);
   }
+  root.append(shell);
+}
 
-  if (!root.children.length) {
+function renderMarketDetail() {
+  const root = $("#detail-groups");
+  root.replaceChildren();
+  $("#view-table").setAttribute("aria-pressed", String(detailView === "table"));
+  $("#view-cards").setAttribute("aria-pressed", String(detailView === "cards"));
+  if (!detailTickers.length) {
     const empty = document.createElement("p");
     empty.className = "detail-empty";
-    empty.textContent = "当前分类暂无数据。";
+    empty.textContent = "暂无数据。";
     root.append(empty);
+    return;
   }
+  if (detailView === "cards") renderCardView(root);
+  else renderTableView(root);
 }
 
-function renderRiskStrip(data) {
-  const readings = [
-    ["VIX", data.vix, "指数隐含波动", "未来30天"],
-    ["DSPX", data.dspx, "个股离散度", "未来30天"],
-    ["COR1M", data.cor1m, "成分股同步性", "未来1个月"],
-    ["MOVE", data.move, "债券波动率", "未来30天"],
-  ];
-  $("#risk-strip").replaceChildren(...readings.map(([label, value, description, horizon]) => {
-    const cell = document.createElement("article");
-    cell.className = "risk-cell";
-    cell.innerHTML = `<div class="risk-cell-label"><span>${label}</span><span>${horizon}</span></div><strong>${number(value, 2)}</strong><p>${description}</p>`;
-    return cell;
-  }));
-}
+$("#view-table").addEventListener("click", () => {
+  detailView = "table";
+  renderMarketDetail();
+});
+
+$("#view-cards").addEventListener("click", () => {
+  detailView = "cards";
+  renderMarketDetail();
+});
 
 function render(data) {
   const score = Math.max(0, Math.min(100, Number(data.exposure_score) || 0));
@@ -334,8 +405,6 @@ function render(data) {
   renderBreadth(data.broad_market);
   renderIndices(data.tickers?.filter((item) => ["SPY", "QQQ", "DIA", "IWM"].includes(item.ticker)));
   detailTickers = data.tickers ?? [];
-  $("#detail-count").textContent = detailTickers.length;
-  renderRiskStrip(data);
   renderMarketDetail();
 }
 
