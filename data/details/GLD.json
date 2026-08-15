@@ -3,7 +3,7 @@
   "name": "SPDR Gold Shares",
   "name_cn": "黄金",
   "category": "Others",
-  "updated_at": "2026-08-15T08:23:17.259592+00:00",
+  "updated_at": "2026-08-15T08:45:23.242611+00:00",
   "is_stale": false,
   "fallback_reason": null,
   "data_source": "Yahoo Finance via yfinance",

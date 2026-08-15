@@ -3,7 +3,7 @@
   "name": "US 2Y Yield",
   "name_cn": "2年美债收益率",
   "category": "Macro",
-  "updated_at": "2026-08-15T08:23:17.467031+00:00",
+  "updated_at": "2026-08-15T08:45:23.451576+00:00",
   "is_stale": false,
   "fallback_reason": null,
   "data_source": "FRED DGS2",

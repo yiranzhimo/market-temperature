@@ -39,8 +39,17 @@ YAHOO_OVERRIDES = {
     "DSPX": "^DSPX",
     "COR1M": "^COR1M",
     "MOVE": "^MOVE",
+    "SOX": "^SOX",
     "US10Y": "^TNX",
 }
+
+ADDITIONAL_MARKET_ASSETS = [
+    {"ticker": "VTI", "name": "US Total Market", "name_cn": "美国全市场", "category": "Market"},
+    {"ticker": "IJR", "name": "S&P SmallCap 600", "name_cn": "标普小盘600", "category": "Market"},
+    {"ticker": "IWO", "name": "Russell 2000 Growth", "name_cn": "罗素2000成长", "category": "Market"},
+    {"ticker": "IWN", "name": "Russell 2000 Value", "name_cn": "罗素2000价值", "category": "Market"},
+    {"ticker": "SOX", "name": "PHLX Semiconductor", "name_cn": "费城半导体指数", "category": "Market"},
+]
 
 def utc_now() -> datetime:
     return datetime.now(timezone.utc)
@@ -510,6 +519,12 @@ def main() -> None:
         {key: item.get(key) for key in ("ticker", "name", "name_cn", "category")}
         for item in previous["tickers"]
     ]
+    existing_tickers = {item["ticker"] for item in universe}
+    additions = [item for item in ADDITIONAL_MARKET_ASSETS if item["ticker"] not in existing_tickers]
+    if additions:
+        market_positions = [index for index, item in enumerate(universe) if item["category"] == "Market"]
+        insert_at = market_positions[-1] + 1 if market_positions else 0
+        universe[insert_at:insert_at] = additions
     yahoo_symbols = [symbol for item in universe if (symbol := yahoo_symbol(item["ticker"]))]
     auxiliary_symbols = ["^COR1M"]
     histories = download_yahoo_histories(yahoo_symbols + auxiliary_symbols)
