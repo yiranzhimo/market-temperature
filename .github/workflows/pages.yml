@@ -31,6 +31,18 @@ jobs:
       - name: Refresh Yahoo-first market snapshot
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         run: python scripts/update_yahoo.py
+      - name: Send daily market email
+        if: (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && vars.EMAIL_ENABLED == 'true'
+        continue-on-error: true
+        env:
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USERNAME: ${{ secrets.SMTP_USERNAME }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          EMAIL_FROM: ${{ secrets.EMAIL_FROM }}
+          EMAIL_TO: ${{ secrets.EMAIL_TO }}
+          SITE_URL: ${{ vars.SITE_URL }}
+        run: python scripts/send_daily_email.py
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

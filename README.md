@@ -55,6 +55,17 @@ python3 -m http.server 8080
 3. 在 **Build and deployment** 中把 Source 设为 **GitHub Actions**。
 4. 首次 `push` 会发布仓库内快照；手动运行一次工作流可立即抓取 Yahoo 最新数据。以后每个美股交易日自动更新。
 
+## 每日邮件
+
+定时任务和手动运行可在数据更新后发送一封收盘摘要。邮件包含市场广度、主要指数、风格轮动、波动率、板块与行业领涨领跌，以及数据时效警告；普通 `push` 不发送邮件。
+
+在仓库 **Settings → Secrets and variables → Actions** 中配置：
+
+- Repository secrets：`SMTP_HOST`、`SMTP_PORT`、`SMTP_USERNAME`、`SMTP_PASSWORD`、`EMAIL_FROM`、`EMAIL_TO`
+- Repository variables：`EMAIL_ENABLED=true`、`SITE_URL=https://yiranzhimo.github.io/market-temperature/`
+
+端口 `465` 使用 SMTP over SSL；其他端口（通常为 `587`）使用 STARTTLS。可在本地运行 `python scripts/send_daily_email.py --preview` 预览正文，预览模式不需要邮箱密码，也不会发送邮件。
+
 ## 数据与方法边界
 
 - **事实**：本站直接通过 `yfinance` 读取 Yahoo Finance；MarketGrep 不再参与每日数据生成。
