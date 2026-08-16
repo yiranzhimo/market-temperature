@@ -4,8 +4,9 @@ on:
   push:
     branches: [main]
   schedule:
-    # 02:15 UTC Tuesday–Saturday: after the preceding US trading-day close.
-    - cron: "15 2 * * 2-6"
+    # 22:00 UTC Monday–Friday = 06:00 Hong Kong Tuesday–Saturday,
+    # after the preceding US trading-day close.
+    - cron: "0 22 * * 1-5"
   workflow_dispatch:
 
 permissions:
